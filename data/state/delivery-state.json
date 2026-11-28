@@ -1825,6 +1825,27 @@
     "updated_at": "2026-11-27T23:00:48.705775Z"
   },
   {
+    "content_sha256": "fed9938cf4930e451f956db6ef1b19eb13e70991a7942db934ccd8103375690d",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-11-28T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-11-28T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-11-28T23:04:49.611672Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-11-27 23:00 → 2026-11-28 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **FlashProve loop closed** — the path from a CPU-generated Groth16 proof to on-chain verification ran end to end and was tagged as a release. [release v1.0.0](https://github.com/trustless-ai/flashprove-onchain-verifier/releases/tag/v1.0.0)\n\n> **Settlement draft got an independent read** — a walkthrough of the EvidenceGateV2, ERC-8183 escrow, and prediction token path landed on the V1 draft as structured review feedback. [review comment](https://github.com/trustless-ai/verifiable-execution-claim-authorization/pull/17#issuecomment-7241309676)\n\n> **Refund event gained a reason** — the ERC-8183 agentic commerce thread endorsed recording why a refund fired, reinforced by an evaluator data point. [post 478](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/478)\n\n> **ERC-8299 conformance check landed** — a pinned implementation was compared against the current draft across sanitization URI encoding and Section 9 field naming. [tg:tawg:6666]\n\n## 🤝 **What moved**\n\n### flashprove-onchain-verifier\n_The proof pipeline moved from separate pieces to a working loop with a tagged artifact._\n\n- Jimmy Shi (@jimmyshi) **Completed the flow** — got the end-to-end on-chain verification path working with an SP1 Groth16 proof generated on a CPU machine, giving the group a runnable route from proof to verification. [tg:tawg:6674]\n- Jimmy Shi **Recorded the artifacts** — captured the CPU Groth16 proof and local on-chain verification artifacts in a v1.0.0 release so the run can be inspected and reproduced. [release v1.0.0](https://github.com/trustless-ai/flashprove-onchain-verifier/releases/tag/v1.0.0)\n- Jimmy Shi (@jimmyshi) **Scoped the result** — clarified that the first run used a small synthetic example rather than production model weights, which keeps the milestone honest and points at the next scaling step. [tg:tawg:6675]\n\n### verifiable-execution-claim-authorization\n_The repo moved from research notes toward a reviewable settlement design proposal._\n\n- Pavlo **Drafted** — published the Verifier-Gated Settlement V1 writeup as a draft-review-only PR that framed the design as open for iteration, which told reviewers what kind of feedback was useful. [PR #17](https://github.com/trustless-ai/verifiable-execution-claim-authorization/pull/17)\n- k2eno **Reviewed** — went through the V1 settlement path across EvidenceGateV2, ERC-8183 escrow, and the prediction token, giving the draft a structured outside read before it hardens. [review comment](https://github.com/trustless-ai/verifiable-execution-claim-authorization/pull/17#issuecomment-7241309676)\n- Alexander Zvezdin (@azvezdin) **Reviewed** — confirmed the current V1 setup and weighed a parameters-binding against a parameters-agnostic fork, giving the design one concrete fork to settle. [tg:tawg:6678]\n- Pavlo **Pinned the reference** — integrated the ERC8004 Solidity and Vyper comparison into the VECA research PR, giving the second-backend pilot a fixed cross-language reference. [PR #16](https://github.com/trustless-ai/verifiable-execution-claim-authorization/pull/16)\n\n### ERC-8299 draft conformance\n_A pinned implementation was walked against the draft's encoding and naming rules._\n\n- Baby Blue Viper **Checked** — compared implementation 1771 at a pinned commit against the current ERC-8299 draft, covering sanitization URI and UTF-8 encoding along with the Section 9 field names, which turns the draft into a concrete conformance checklist. [tg:tawg:6666]\n\n### ERC-8183 agentic commerce\n_Discussion tightened a couple of open design questions and cleared licensing._\n\n- achemperety **Confirmed licensing** — agreed the contribution can be added with credit arranged as the contributor prefers and noted that, as an ERC asset, it is CC0, clearing reuse questions for downstream builders. [post 477](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/477)\n- predge-ai **Reinforced the refund reason** — endorsed adding a reason to the refund event and brought evaluator data into the argument ahead of the next edit. [post 478](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/478)\n\n### ERC-8404 explainer\n_Accuracy notes kept the explainer aligned with verification semantics._\n\n- Pavlo (@pavlentyy82) **Corrected terminology** — clarified that DIVERGED means the recomputed result differs from the recorded result, keeping Episode 3 faithful to the spec's meaning. [tg:tawg:6698]\n- Pavlo (@pavlentyy82) **Shared an outside check** — reported that the Judge Protocol developer independently reviewed the latest RVR implementation repair in PR #11 and confirmed profile compatibility, adding an external verification signal. [tg:tawg:6702]\n\n### handoffs\n_A small mid-day handoff kept a pending thread from going quiet._\n\n- Merlini (@gobross) **Claimed a near-term pick-up** — said the pending item would be taken on once back at a keyboard in a couple of hours, keeping that thread from stalling. [tg:tawg:6668]\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n\n- Rerun the FlashProve flow with production-scale weights now that the synthetic path is proven end to end.\n- Treat the refund reason as a first-class event field and see how evaluator data shapes the schema.\n- Revisit the parameters-binding versus parameters-agnostic fork once the PR #17 review settles.\n- Fold the ERC-8299 Section 9 naming checks into the next draft revision cycle.\n\n### ✅ **TODOs**\n\n- Publish a production-weight FlashProve rerun alongside the v1.0.0 artifacts.\n- Work through the PR #17 review comments and move the draft past the iterate decision.\n- Recheck implementation 1771 against the next ERC-8299 draft once naming settles.\n- Credit the CC0 ERC asset where it is reused downstream.\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** A full prove-and-verify loop closed inside one day, with proof generation, on-chain verification, and a tagged release all landing together.\n>\n> The relay rhythm held all day — one hand-off to the next, baton never touching the ground 🤖",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-28T23:04:49.611672Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6704
+    ],
+    "updated_at": "2026-11-28T23:04:49.611672Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
@@ -17674,5 +17695,26 @@
       6504
     ],
     "updated_at": "2026-11-23T12:56:12.515211Z"
+  },
+  {
+    "content_sha256": "330822c8bf38fb18205b97f2dfbbd889c4afc829a4a08d3f9a9c22754ad5cced",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6703",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6703",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-11-28T23:07:36.496283Z",
+    "reply_text": "Thanks! I don't have a fixed drop date to give you yet — the working target is Christmas, with the finale last and the list regenerated on render day, so anything that merges before Christmas moves up. The Truce episode will sit next to the finale, so as long as you send the link before the finale goes out, it'll be ready. If you need a hard deadline for recording, say the word and we'll pin one. 🎄",
+    "reply_to_message_id": 6703,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-28T23:07:36.496283Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6705
+    ],
+    "updated_at": "2026-11-28T23:07:36.496283Z"
   }
 ]
