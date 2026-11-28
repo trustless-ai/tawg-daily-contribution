@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:0d80476bfec3c9b73f9a3300",
-    "kind": "pr_merged",
-    "number": 4,
-    "occurred_at": "2026-11-28T12:24:50Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: record completed CPU Groth16 end-to-end run"
   }
 ]
