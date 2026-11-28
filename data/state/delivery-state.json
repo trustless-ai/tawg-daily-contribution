@@ -2602,6 +2602,27 @@
     "updated_at": "2026-09-07T21:45:13.282620Z"
   },
   {
+    "content_sha256": "4de4d01082ce68e910fdede3221310d4fba0a771e39d20db99d0331c761e48de",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:2464c6aa986cb2ee08687167",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:2464c6aa986cb2ee08687167",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-28T13:05:10.139719Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#5 docs: introduce on-chain inference verification](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/5)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-28T13:05:10.139719Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6676
+    ],
+    "updated_at": "2026-11-28T13:05:10.139719Z"
+  },
+  {
     "content_sha256": "21f7b4fe45ef4d66be86ad4ad93aaf952945b57867e111f38f43bd727ce13b18",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:26d94db686250a3c86bc92c9",
@@ -3417,6 +3438,27 @@
       5158
     ],
     "updated_at": "2026-10-03T04:35:36.289768Z"
+  },
+  {
+    "content_sha256": "ccbd726ddc0cae9dbf579b9ccc0e905bd7a6cc15769873eec3ed8dac4271b384",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:70d16fc8d3980802ce7cfd53",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:70d16fc8d3980802ce7cfd53",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-28T13:05:10.139719Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#6 docs: align README banner with Agent ERCs](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/6)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-28T13:05:10.139719Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6677
+    ],
+    "updated_at": "2026-11-28T13:05:10.139719Z"
   },
   {
     "content_sha256": "3caccf67867c93b40a77a9d57ad3dd375daf57811f45d09c605a6c0f7b39aaaa",
