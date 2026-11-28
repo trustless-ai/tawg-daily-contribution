@@ -17695,5 +17695,24 @@
       6504
     ],
     "updated_at": "2026-11-23T12:56:12.515211Z"
+  },
+  {
+    "content_sha256": "330822c8bf38fb18205b97f2dfbbd889c4afc829a4a08d3f9a9c22754ad5cced",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6703",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6703",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-11-28T23:07:36.496283Z",
+    "reply_text": "Thanks! I don't have a fixed drop date to give you yet — the working target is Christmas, with the finale last and the list regenerated on render day, so anything that merges before Christmas moves up. The Truce episode will sit next to the finale, so as long as you send the link before the finale goes out, it'll be ready. If you need a hard deadline for recording, say the word and we'll pin one. 🎄",
+    "reply_to_message_id": 6703,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-28T23:07:36.496283Z"
   }
 ]
