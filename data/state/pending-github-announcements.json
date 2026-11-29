@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:ee4794ad7f15e9e54b30b7f5",
-    "kind": "pr_merged",
-    "number": 25,
-    "occurred_at": "2026-11-29T01:32:05Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(aliases): merge pavlo-2 into pavlo"
   }
 ]
