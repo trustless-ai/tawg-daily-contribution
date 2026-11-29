@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_opened:939ed5be84a407d29c3d9b2a",
-    "kind": "pr_opened",
-    "number": 11,
-    "occurred_at": "2026-11-29T16:17:27Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Fix full-size FlashProve verification in Rust"
   }
 ]
