@@ -5162,6 +5162,25 @@
     "updated_at": "2026-09-01T11:10:12.575251Z"
   },
   {
+    "content_sha256": "6bf53a8dc79550dde1608e4c1e23a1f12a37ede600ff425e70713b79d3751298",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:f39aba9c0337e8746272f871",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:f39aba9c0337e8746272f871",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T09:45:10.982615Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/ccip-router](https://github.com/trustless-ai/ccip-router)\n[#15 docs: WyriweProofVerifier v2 on mainnet](https://github.com/trustless-ai/ccip-router/pull/15)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T09:45:10.982615Z"
+  },
+  {
     "content_sha256": "48a092a28457991bbf0a1982d9f44036da5d6d7165d4f186897bfeac2d7191f2",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:f4f60e46f27c5706cc6e6ffe",
