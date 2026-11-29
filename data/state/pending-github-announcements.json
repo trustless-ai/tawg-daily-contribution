@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_merged:65f7024b22bd872c64599a3c",
-    "kind": "pr_merged",
-    "number": 10,
-    "occurred_at": "2026-11-29T15:52:16Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: GPU Groth16 run of the 128-byte guest (A100, 66 min, 312,803 gas)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:6e96964e962a2503b667f18f",
     "kind": "pr_updated",
     "number": 90,
