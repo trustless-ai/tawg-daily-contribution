@@ -2434,6 +2434,25 @@
     "updated_at": "2026-11-27T11:20:13.010422Z"
   },
   {
+    "content_sha256": "815aae843563254576a270c0e0955b0bc5088da47999967bed334a5f7340ebc4",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:12c02e69e63f90c7b86f2075",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:12c02e69e63f90c7b86f2075",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T22:10:09.045019Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#91 pq-key-binding-v1: refuse pre\\_baseline at or after the consumer cutoff](https://github.com/trustless-ai/recompute-kit/pull/91)\nCongratulations, [TMerlini](https://github.com/TMerlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T22:10:09.045019Z"
+  },
+  {
     "content_sha256": "382d9ccc3082025b58e209b78841e42c1ab547c93117a22cc6a4d7f7bd5a0285",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:12db88347751a953d0b848a1",
