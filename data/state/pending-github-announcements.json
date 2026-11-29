@@ -8,5 +8,15 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:e67c0f9fbefdfae3c6277330",
+    "kind": "pr_merged",
+    "number": 8,
+    "occurred_at": "2026-11-29T12:00:59Z",
+    "repository": "trustless-ai/flashprove-onchain-verifier",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "guest: commit only the 128-byte FPV1 block as public values"
   }
 ]
