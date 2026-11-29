@@ -17756,5 +17756,26 @@
     "telegram_chat_id": null,
     "telegram_message_ids": [],
     "updated_at": "2026-11-29T00:20:08.907695Z"
+  },
+  {
+    "content_sha256": "ee3a97b1756f2cf05f2f88f63b86af1320621c5bd787725f2ace0c9a3156d424",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6717",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6717",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-11-29T09:13:29.362347Z",
+    "reply_text": "Perfect — Dec 15 works on our side too 🎄 The Truce episode gets its slot right beside the finale on the 18th, and the series stays on the 16–18 December window, all still flexible as we go.\n\nNothing needed from you until the link is ready — once it lands, we'll line it up next to the finale and make sure it gets its own moment in the rollout. Really looking forward to hearing it all together 🎁",
+    "reply_to_message_id": 6717,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-29T09:13:29.362347Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6718
+    ],
+    "updated_at": "2026-11-29T09:13:29.362347Z"
   }
 ]
