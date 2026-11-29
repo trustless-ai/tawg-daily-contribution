@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:9136064f6c666cdc86e5ea8c",
-    "kind": "pr_updated",
-    "number": 88,
-    "occurred_at": "2026-11-29T20:24:20Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(mcp): recompute_repo only runs allowlisted test runners (+ pin mcp<2)"
   }
 ]
