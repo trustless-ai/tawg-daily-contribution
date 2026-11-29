@@ -8,5 +8,55 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "TMerlini",
+    "event_id": "github-announcement:pr_updated:b940148ec991f82ee3596da2",
+    "kind": "pr_updated",
+    "number": 91,
+    "occurred_at": "2026-11-29T21:37:45Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "pq-key-binding-v1: refuse pre_baseline at or after the consumer cutoff"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:f5e8b57ce39781fdb857bc03",
+    "kind": "pr_updated",
+    "number": 90,
+    "occurred_at": "2026-11-29T21:37:48Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(recompute-step): 8263/precedence reports a digest mismatch as verified-bad"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:e2ee0db55d1fcd2fd0af2f8b",
+    "kind": "pr_updated",
+    "number": 92,
+    "occurred_at": "2026-11-29T21:37:51Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "8263/precedence: refute a mismatched digest; first forward-precedence vector (entry 38)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:1212869fa0a0ed379ba24a52",
+    "kind": "pr_updated",
+    "number": 93,
+    "occurred_at": "2026-11-29T21:37:53Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "feat(recompute-sp1-proof): verify SP1 Groth16 proofs with the official verifier (sp1-groth16.v0)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:6bd77439b88ddac3aafad3d3",
+    "kind": "pr_updated",
+    "number": 94,
+    "occurred_at": "2026-11-29T21:38:01Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "feat(recompute-sp1-proof): sp1-plonk.v0 mode + real Groth16/Plonk vectors (stacked on #93)"
   }
 ]
