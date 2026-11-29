@@ -8,5 +8,15 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:f39aba9c0337e8746272f871",
+    "kind": "pr_merged",
+    "number": 15,
+    "occurred_at": "2026-11-29T09:32:53Z",
+    "repository": "trustless-ai/ccip-router",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: WyriweProofVerifier v2 on mainnet"
   }
 ]
