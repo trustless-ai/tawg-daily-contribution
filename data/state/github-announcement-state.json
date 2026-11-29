@@ -2,7 +2,7 @@
   "initialized_at": "2026-08-29T15:45:00Z",
   "repositories": [
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/.github",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/FlashProve",
       "initialized_at": "2026-11-04T17:00:29.136107Z",
       "issue_numbers": [],
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/agent-contracts-examples",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/agent-ercs",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/agent-sdk",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -186,7 +186,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/ccip-router",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -294,21 +294,21 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/collapsed-state-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/composed-attestation-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/cross-reference-console",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -358,14 +358,14 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/eip7702-rescue",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/flashprove-onchain-verifier",
       "initialized_at": "2026-11-06T00:35:11.777930Z",
       "issue_numbers": [],
@@ -462,18 +462,18 @@
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "fd9a16b232e54e16fd3dc53e025024318352e243",
-          "merge_commit_sha": null,
-          "merged_at": null,
+          "head_sha": "fecc3583a6d012b12e35ec5eaa777feb281f175f",
+          "merge_commit_sha": "fecc3583a6d012b12e35ec5eaa777feb281f175f",
+          "merged_at": "2026-11-29T15:52:16Z",
           "number": 10,
-          "state": "open",
+          "state": "merged",
           "title": "docs: GPU Groth16 run of the 128-byte guest (A100, 66 min, 312,803 gas)",
-          "updated_at": "2026-11-29T15:18:41Z"
+          "updated_at": "2026-11-29T15:52:16Z"
         }
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/observation-conditions-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -482,14 +482,14 @@
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/pq-agent-binding",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/primitives",
       "initialized_at": "2026-09-03T20:45:07.910077Z",
       "issue_numbers": [],
@@ -507,7 +507,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/recompute-kit",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -516,7 +516,8 @@
         72,
         74,
         76,
-        79
+        79,
+        95
       ],
       "pulls": [
         {
@@ -1091,13 +1092,13 @@
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "6c1acce0a583af31f690f25c89d769139baf1df6",
+          "head_sha": "92f4e0d0da6a2a576fba3ca6d45f0b6ef75a6f51",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 90,
           "state": "open",
           "title": "fix(recompute-step): 8263/precedence reports a digest mismatch as verified-bad",
-          "updated_at": "2026-11-29T12:49:44Z"
+          "updated_at": "2026-11-29T15:56:47Z"
         },
         {
           "author_login": "TMerlini",
@@ -1111,38 +1112,38 @@
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "ad81065227b7a1d6b0e8fbdab4b40328537c6c28",
+          "head_sha": "b09f0549b3cb9e5c332f4a79426cb3e21cf5bd08",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 92,
           "state": "open",
           "title": "8263/precedence: refute a mismatched digest; first forward-precedence vector (entry 38)",
-          "updated_at": "2026-11-29T12:50:05Z"
+          "updated_at": "2026-11-29T15:57:01Z"
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "8d86e2a2e635033fbe5834fdb26a3cca4d3b9603",
+          "head_sha": "d0e464d8744d57d47de67472a614abbb84ace8fb",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 93,
           "state": "open",
           "title": "feat(recompute-sp1-proof): verify SP1 Groth16 proofs with the official verifier (sp1-groth16.v0)",
-          "updated_at": "2026-11-29T13:33:30Z"
+          "updated_at": "2026-11-29T16:13:32Z"
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "4cba0042b305764a72885e6a304d59c184b1a753",
+          "head_sha": "67f203944dd29cd5069eabc897940a6fc9cce596",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 94,
           "state": "open",
           "title": "feat(recompute-sp1-proof): sp1-plonk.v0 mode + real Groth16/Plonk vectors (stacked on #93)",
-          "updated_at": "2026-11-29T15:24:02Z"
+          "updated_at": "2026-11-29T16:13:17Z"
         }
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/recompute-lens",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1160,7 +1161,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/semantic-abi",
       "initialized_at": "2026-09-05T13:50:18.716472Z",
       "issue_numbers": [],
@@ -1248,7 +1249,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/tawg-daily-contribution",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1426,14 +1427,14 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/trustless-agent-substrate",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/trustless-ai-landing",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1561,7 +1562,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/verifiable-execution-claim-authorization",
       "initialized_at": "2026-10-21T22:10:18.061702Z",
       "issue_numbers": [],
@@ -1659,14 +1660,14 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/verify-layer",
       "initialized_at": "2026-09-03T15:10:15.931759Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/wyriwe-signing",
       "initialized_at": "2026-10-30T14:46:59.871185Z",
       "issue_numbers": [
@@ -1686,7 +1687,7 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T15:45:10.310112Z",
+      "checked_at": "2026-11-29T16:15:14.024262Z",
       "full_name": "trustless-ai/zkIE",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
