@@ -2161,6 +2161,25 @@
     "updated_at": "2026-09-30T21:30:17.046070Z"
   },
   {
+    "content_sha256": "a01514cc40246b14bbdad531766bda9658ee0e4a4dd802e4371e973829e9fc3a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:issue_opened:decbf7ded8965cc781d1d81b",
+    "destination": "tawg",
+    "job_id": "github-announcement:issue_opened:decbf7ded8965cc781d1d81b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T16:15:14.024262Z",
+    "reply_text": "🆕 **New issue** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#95 recompute-step 8263/precedence: a non-numeric outcome timestamp exits 1 \\(verified-bad\\) with a traceback](https://github.com/trustless-ai/recompute-kit/issues/95)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T16:15:14.024262Z"
+  },
+  {
     "content_sha256": "9d4ca8ba9480eba01145ffbabcdd7a2426f5b7b0b6ab2f5c5a19ae512223f016",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:issue_opened:e197badcc48c12b495565a2a",
