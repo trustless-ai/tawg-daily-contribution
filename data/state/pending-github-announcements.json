@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:6e96964e962a2503b667f18f",
-    "kind": "pr_updated",
-    "number": 90,
-    "occurred_at": "2026-11-29T15:56:47Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(recompute-step): 8263/precedence reports a digest mismatch as verified-bad"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:issue_opened:decbf7ded8965cc781d1d81b",
     "kind": "issue_opened",
     "number": 95,
