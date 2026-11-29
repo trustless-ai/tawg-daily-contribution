@@ -15114,7 +15114,7 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:6717",
     "updated_at": "2026-11-29T09:13:29.362347Z",
