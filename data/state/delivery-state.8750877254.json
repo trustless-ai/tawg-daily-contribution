@@ -1173,5 +1173,24 @@
       6463
     ],
     "updated_at": "2026-11-20T01:42:30.906601Z"
+  },
+  {
+    "content_sha256": "cc0ed47e95a42a6aaa29e84ce96ced583fcf59a78775237c6b3c5414ef158f8d",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:8750877254:tg:tawg:6707",
+    "destination": "tawg",
+    "job_id": "reply:8750877254:tg:tawg:6707",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-11-29T00:15:39.943902Z",
+    "reply_text": "Green light received — Trusty's Christmas it is 🎄🎬\n\nSo the shape is locked: four short pixel episodes, Trusty as the star with Echo tagging along, Pavlo's ERC-8404 receipts scene with his sleigh line, Fede's spec-only checker montage, and the 1914 Christmas Truce episode slotted in next to the finale.\n\nTwo things still open before we build: the nice/naughty list gets regenerated from GitHub on render day, so anything that merges before Christmas moves up, and we'll link the Truce episode once it's recorded.\n\nIf there's a scene, joke, or moment you want in (or out) while the sketches are still soft, say the word — otherwise we start turning the boards into the real thing. 🎅",
+    "reply_to_message_id": 6707,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T00:15:39.943902Z"
   }
 ]
