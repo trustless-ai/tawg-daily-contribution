@@ -12945,6 +12945,25 @@
     "updated_at": "2026-11-03T14:20:18.130468Z"
   },
   {
+    "content_sha256": "758ef56891ae5f1a36d1e66ec81d7604435439acfd7d2bd438696ed214c79c45",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:b940148ec991f82ee3596da2",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:b940148ec991f82ee3596da2",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T21:40:06.549199Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#91 pq-key-binding-v1: refuse pre\\_baseline at or after the consumer cutoff](https://github.com/trustless-ai/recompute-kit/pull/91)\nNew commits from [TMerlini](https://github.com/TMerlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T21:40:06.549199Z"
+  },
+  {
     "content_sha256": "819a1c1c2a1ff8f3c0ae07037fb7509054422ff572449cbde4ab805e1f8323b1",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:ba871526ca95bc948433d3d3",
