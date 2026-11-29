@@ -7094,6 +7094,25 @@
     "updated_at": "2026-09-23T16:15:37.299010Z"
   },
   {
+    "content_sha256": "3e1acde6705f5991ae7449c1500991cc98e869c06e03b57f39554cb1ded59835",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:939ed5be84a407d29c3d9b2a",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:939ed5be84a407d29c3d9b2a",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T16:50:14.370887Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#11 Fix full-size FlashProve verification in Rust](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/11)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T16:50:14.370887Z"
+  },
+  {
     "content_sha256": "0a82163713f6d6ceca5e81bf8093ef975fe16bb8048e6c467b8c4b351ff47c08",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:961b3f4a443c94799fc239ed",
