@@ -10,16 +10,6 @@
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
   },
   {
-    "author_login": "TMerlini",
-    "event_id": "github-announcement:pr_updated:b940148ec991f82ee3596da2",
-    "kind": "pr_updated",
-    "number": 91,
-    "occurred_at": "2026-11-29T21:37:45Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "pq-key-binding-v1: refuse pre_baseline at or after the consumer cutoff"
-  },
-  {
     "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:f5e8b57ce39781fdb857bc03",
     "kind": "pr_updated",
