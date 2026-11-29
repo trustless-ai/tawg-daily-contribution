@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:7936e59f992c72e53fc71762",
-    "kind": "pr_updated",
-    "number": 92,
-    "occurred_at": "2026-11-29T15:57:01Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "8263/precedence: refute a mismatched digest; first forward-precedence vector (entry 38)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:ba871526ca95bc948433d3d3",
     "kind": "pr_updated",
     "number": 94,
