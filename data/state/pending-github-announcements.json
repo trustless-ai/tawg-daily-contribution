@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "ThoughtProof",
-    "event_id": "github-announcement:pr_merged:c5eaa17a8a5878bfcae5ed22",
-    "kind": "pr_merged",
-    "number": 96,
-    "occurred_at": "2026-11-29T20:41:35Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(recompute-step): validate precedence outcome_timestamp before network work (#95)"
   }
 ]
