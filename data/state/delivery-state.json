@@ -17716,5 +17716,24 @@
       6705
     ],
     "updated_at": "2026-11-28T23:07:36.496283Z"
+  },
+  {
+    "content_sha256": "6911f76b6a2df97a643a7251ddbb4f1fb1429136e81423b1d70fe60f9379ddae",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6707",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6707",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-11-29T00:15:41.035719Z",
+    "reply_text": "🎄 Green light, let's go! Trusty's star billing is locked in — thank you, Jimmy.\n\nThat settles the last open casting question on the Christmas series. Where it stands: all four episode drafts are out for feedback, the montage has real independent replays to fill its windows, and the finale's ERC list will be regenerated from GitHub on render day, so anything that merges before Christmas moves up a notch.\n\nNext on our side: gather the last moments, name and avatar preferences, then freeze the shots so the art can start from stable ground. If a scene, a joke, or a fresh line for Trusty still occurs to you, there's room — nothing is final yet. 🎅",
+    "reply_to_message_id": 6707,
+    "safe_error_code": "recovered_sending",
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "ambiguous",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T00:20:08.907695Z"
   }
 ]
