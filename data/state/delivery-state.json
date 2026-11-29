@@ -7304,6 +7304,25 @@
     "updated_at": "2026-10-14T03:30:17.474223Z"
   },
   {
+    "content_sha256": "93d8ecf980263b31582f8483ff0f44faf185c2b9eb04e5b2b9caa5fdd860e275",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:af2abe0a5266d8b626bb590f",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:af2abe0a5266d8b626bb590f",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T15:10:13.437711Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#9 docs/scripts: on-chain check for the 128-byte public values; fixed gas limit for verify](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/9)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T15:10:13.437711Z"
+  },
+  {
     "content_sha256": "6303a82bbd27a8becd796b70215ff101828331391a106325defd20677a8aaf96",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:af9c6164517846e3d874fc33",
