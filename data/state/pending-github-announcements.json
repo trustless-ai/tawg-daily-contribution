@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:23bce2714a2a3f498adb82fc",
-    "kind": "pr_opened",
-    "number": 10,
-    "occurred_at": "2026-11-29T15:07:59Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: GPU Groth16 run of the 128-byte guest (A100, 66 min, 312,803 gas)"
   }
 ]
