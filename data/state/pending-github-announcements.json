@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_merged:0b4dea4c51f30c8c1cbc4010",
-    "kind": "pr_merged",
-    "number": 9,
-    "occurred_at": "2026-11-29T15:19:47Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs/scripts: on-chain check for the 128-byte public values; fixed gas limit for verify"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_opened:9e08ec12a5c7c660bf9c0657",
     "kind": "pr_opened",
     "number": 94,
