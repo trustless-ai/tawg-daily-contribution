@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:ba871526ca95bc948433d3d3",
-    "kind": "pr_updated",
-    "number": 94,
-    "occurred_at": "2026-11-29T16:13:17Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "feat(recompute-sp1-proof): sp1-plonk.v0 mode + real Groth16/Plonk vectors (stacked on #93)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:0456db2bc8eaf8908a198200",
     "kind": "pr_updated",
     "number": 93,
