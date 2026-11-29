@@ -8,5 +8,65 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:65f7024b22bd872c64599a3c",
+    "kind": "pr_merged",
+    "number": 10,
+    "occurred_at": "2026-11-29T15:52:16Z",
+    "repository": "trustless-ai/flashprove-onchain-verifier",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: GPU Groth16 run of the 128-byte guest (A100, 66 min, 312,803 gas)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:6e96964e962a2503b667f18f",
+    "kind": "pr_updated",
+    "number": 90,
+    "occurred_at": "2026-11-29T15:56:47Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(recompute-step): 8263/precedence reports a digest mismatch as verified-bad"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:issue_opened:decbf7ded8965cc781d1d81b",
+    "kind": "issue_opened",
+    "number": 95,
+    "occurred_at": "2026-11-29T15:56:49Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "recompute-step 8263/precedence: a non-numeric outcome timestamp exits 1 (verified-bad) with a traceback"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:7936e59f992c72e53fc71762",
+    "kind": "pr_updated",
+    "number": 92,
+    "occurred_at": "2026-11-29T15:57:01Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "8263/precedence: refute a mismatched digest; first forward-precedence vector (entry 38)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:ba871526ca95bc948433d3d3",
+    "kind": "pr_updated",
+    "number": 94,
+    "occurred_at": "2026-11-29T16:13:17Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "feat(recompute-sp1-proof): sp1-plonk.v0 mode + real Groth16/Plonk vectors (stacked on #93)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:0456db2bc8eaf8908a198200",
+    "kind": "pr_updated",
+    "number": 93,
+    "occurred_at": "2026-11-29T16:13:32Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "feat(recompute-sp1-proof): verify SP1 Groth16 proofs with the official verifier (sp1-groth16.v0)"
   }
 ]
