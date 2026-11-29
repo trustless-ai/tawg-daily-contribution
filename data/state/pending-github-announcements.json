@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:issue_opened:decbf7ded8965cc781d1d81b",
-    "kind": "issue_opened",
-    "number": 95,
-    "occurred_at": "2026-11-29T15:56:49Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "recompute-step 8263/precedence: a non-numeric outcome timestamp exits 1 (verified-bad) with a traceback"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:7936e59f992c72e53fc71762",
     "kind": "pr_updated",
     "number": 92,
