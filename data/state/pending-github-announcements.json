@@ -11,16 +11,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:5d5ba6a0f820257d8870d2a6",
-    "kind": "pr_updated",
-    "number": 93,
-    "occurred_at": "2026-11-29T19:28:29Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "feat(recompute-sp1-proof): verify SP1 Groth16 proofs with the official verifier (sp1-groth16.v0)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:4727db94b26024c964de05b2",
     "kind": "pr_updated",
     "number": 94,
