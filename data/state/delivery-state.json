@@ -3503,6 +3503,25 @@
     "updated_at": "2026-11-29T10:15:14.956959Z"
   },
   {
+    "content_sha256": "135bdc5efc292a915ab2b1afadccb5e7f80c02d3964a745fdd0825624bd803b8",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:6880a6f19614d3f24e4bb055",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:6880a6f19614d3f24e4bb055",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T22:10:09.045019Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#90 fix\\(recompute-step\\): 8263/precedence reports a digest mismatch as verified-bad](https://github.com/trustless-ai/recompute-kit/pull/90)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T22:10:09.045019Z"
+  },
+  {
     "content_sha256": "5c69dba972e497072245d8d1aa37539d9e4ec5f500ca4aaafc50b21e3710f1cb",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:6a2a1c0494aa82068ee7fc5a",
