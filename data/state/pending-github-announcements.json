@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:9e08ec12a5c7c660bf9c0657",
-    "kind": "pr_opened",
-    "number": 94,
-    "occurred_at": "2026-11-29T15:24:02Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "feat(recompute-sp1-proof): sp1-plonk.v0 mode + real Groth16/Plonk vectors (stacked on #93)"
   }
 ]
