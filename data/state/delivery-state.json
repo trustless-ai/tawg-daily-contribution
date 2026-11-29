@@ -3419,6 +3419,25 @@
     "updated_at": "2026-10-11T00:00:25.867607Z"
   },
   {
+    "content_sha256": "676acfe6d98c0e5efa8a176181fe69c32bc9ab78c7e56adc5c3cadf89862d119",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:661b2a825ea6c83ca8686684",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:661b2a825ea6c83ca8686684",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-29T10:15:14.956959Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#7 fix: align vkey record with released guest ELF](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/7)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-29T10:15:14.956959Z"
+  },
+  {
     "content_sha256": "5c69dba972e497072245d8d1aa37539d9e4ec5f500ca4aaafc50b21e3710f1cb",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:6a2a1c0494aa82068ee7fc5a",
