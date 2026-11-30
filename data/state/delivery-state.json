@@ -4049,6 +4049,25 @@
     "updated_at": "2026-09-07T16:15:16.980303Z"
   },
   {
+    "content_sha256": "b289bd25ad03be5c8bda63c048df5c41488a00f172484c97e05a1164f537b295",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:87ec70df45c0e63e5d1bb227",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:87ec70df45c0e63e5d1bb227",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-30T11:10:12.983479Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#48 Add field-element proof-size sizer for ShardDagProof \\(+ GPT-2 example\\)](https://github.com/trustless-ai/zkIE/pull/48)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-30T11:10:12.983479Z"
+  },
+  {
     "content_sha256": "980d3699a586e20b11ab1c443027dde75efe99eda2c81a5f9e026bc8f75bcd46",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:8bb4afcdfa57c1c3a41b4dcc",
