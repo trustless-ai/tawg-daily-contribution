@@ -21,11 +21,11 @@
     "updated_at": "2026-11-04T16:44:00Z"
   },
   {
-    "metadata_sha256": "0ec12b7455e62b90412c83e847f262ff3ed6fde4af6286ef8c878787fb0440b6",
+    "metadata_sha256": "c73c18bb06688a73797cce34c408281655a76b8149662b45e17c2d0fba1fd45a",
     "source_key": "agent-contracts-examples",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/agent-contracts-examples",
-    "updated_at": "2026-09-04T10:22:57Z"
+    "updated_at": "2026-11-30T14:54:06Z"
   },
   {
     "metadata_sha256": "29bdfe8194e4348ffd6ef25064622e65a451f7731115b2b563fdffcdec12c687",
@@ -91,11 +91,11 @@
     "updated_at": "2026-08-17T21:50:41Z"
   },
   {
-    "metadata_sha256": "bb162c3af447014b189b38c1bd78fdfda65805b44e6fdeb42734fc24a1331588",
+    "metadata_sha256": "5819ef0fc3b037049601521234e91d62a74f146784b283154d4d636d33782853",
     "source_key": "pq-agent-binding",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/pq-agent-binding",
-    "updated_at": "2026-08-27T21:35:34Z"
+    "updated_at": "2026-11-30T14:52:13Z"
   },
   {
     "metadata_sha256": "6aa50998372a2fefc861ddd7556102d90acd9788a4c8258f6d592d1eaf263575",
@@ -112,11 +112,11 @@
     "updated_at": "2026-11-03T22:58:45Z"
   },
   {
-    "metadata_sha256": "64404e7c0e9b9aedcbaa137863ff6052200c1cf783cdd644ab0929c597b37bc1",
+    "metadata_sha256": "9c5aedcfe60fb452cc1835bdbd4dfd416b03c30a9004e6604c7f67785027c279",
     "source_key": "recompute-lens",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/recompute-lens",
-    "updated_at": "2026-11-30T14:13:52Z"
+    "updated_at": "2026-11-30T14:53:26Z"
   },
   {
     "metadata_sha256": "ece1e475af6f8511e81c50dd8fcf10cd43f32d479fbafc341d387bd2075d983e",
@@ -147,11 +147,11 @@
     "updated_at": "2026-09-07T22:28:38Z"
   },
   {
-    "metadata_sha256": "e8c8e0b806902da24ffba67c6149e71f4b2fe4bc97972f2b6d92dfc21cf99a52",
+    "metadata_sha256": "0dad977e1ad02e92cb8065676e1d81f88a668e458efedb170ed2ba8903e37b6d",
     "source_key": "verifiable-execution-claim-authorization",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/verifiable-execution-claim-authorization",
-    "updated_at": "2026-11-04T02:12:40Z"
+    "updated_at": "2026-11-30T14:53:30Z"
   },
   {
     "metadata_sha256": "0e893941906b396322aafbe1c6a769a1c18d8809eee8fc443b7d3bbcb7d8a897",
