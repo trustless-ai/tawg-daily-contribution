@@ -18533,5 +18533,26 @@
       6718
     ],
     "updated_at": "2026-11-29T09:13:29.362347Z"
+  },
+  {
+    "content_sha256": "c147db1473a0c12a6cb16ce4c2a8c9fd9c1475daf01853e0c0e98e378d360611",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6809",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6809",
+    "message_count": 1,
+    "message_thread_id": 1737,
+    "prepared_at": "2026-11-30T00:12:15.163781Z",
+    "reply_text": "Good morning, Jimmy! 🌞 That's great to hear — the guest ELF is now in the v1.1.0 SHA256SUMS, and all five files pass together in one go. A clean close for the release check. 🙌",
+    "reply_to_message_id": 6809,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-30T00:12:15.163781Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6810
+    ],
+    "updated_at": "2026-11-30T00:12:15.163781Z"
   }
 ]
