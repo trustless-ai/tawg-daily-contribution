@@ -3524,6 +3524,25 @@
     "updated_at": "2026-10-11T00:00:25.867607Z"
   },
   {
+    "content_sha256": "4670b22cbdcb12b1dce886bc5a20c77dd9cce6a82f737a40779ce8837ac29edd",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:65999085880979d3a50ee84d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:65999085880979d3a50ee84d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-30T11:10:12.983479Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#97 fix\\(recompute-step,mcp\\): bound precedence outcome\\_timestamp to uint64 and guard verdictless exit 1](https://github.com/trustless-ai/recompute-kit/pull/97)\nCongratulations, [ThoughtProof](https://github.com/ThoughtProof)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-30T11:10:12.983479Z"
+  },
+  {
     "content_sha256": "3eea429888d4a6fcb23ff3f48160e4c4031f541f5c3122b2f25d5e33f3abfd81",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:65f7024b22bd872c64599a3c",
