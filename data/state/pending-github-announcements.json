@@ -8,5 +8,25 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "ThoughtProof",
+    "event_id": "github-announcement:pr_merged:65999085880979d3a50ee84d",
+    "kind": "pr_merged",
+    "number": 97,
+    "occurred_at": "2026-11-30T10:42:19Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(recompute-step,mcp): bound precedence outcome_timestamp to uint64 and guard verdictless exit 1"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:87ec70df45c0e63e5d1bb227",
+    "kind": "pr_merged",
+    "number": 48,
+    "occurred_at": "2026-11-30T11:07:11Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Add field-element proof-size sizer for ShardDagProof (+ GPT-2 example)"
   }
 ]
