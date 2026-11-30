@@ -15501,6 +15501,25 @@
     "updated_at": "2026-11-02T11:20:25.789122Z"
   },
   {
+    "content_sha256": "ff3aef14f481faf715b027783a6079b0e705f051e5baac1a224c16d2f5b13bca",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-introduction:chuggie-t",
+    "destination": "tawg",
+    "job_id": "member-introduction:chuggie-t",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-11-30T23:25:06.721542Z",
+    "reply_text": "@chuggieotis so glad you found your way in! 🙌\n\nTrustless AI didn't start as a formal org — it grew organically out of people scattered around the world who crossed paths through open-source work and ERC discussions. Builders, researchers, reviewers, EIP authors, curious folks who just kept bumping into each other and decided the conversations were too good to leave scattered across threads. Over time that turned into something shared: helping ideas travel the full distance from a rough thought to real research, standards, reviews, and working implementations.\n\nThe thread tying it all together is simple — moving away from \"just trust me\" and toward AI and blockchain results that anyone can independently inspect, verify, or recompute for themselves. That's the direction people here are pushing on, from a lot of different angles.\n\nAnd honestly, there's no on-ramp ritual. You can jump into a conversation, ask a half-formed question, pitch an idea that's still messy, or just quietly pick up something interesting and start pulling on it. Curiosity counts as participation. Looking forward to seeing what you bring to the mix! 🚀",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-11-30T23:25:06.721542Z"
+  },
+  {
     "content_sha256": "a880fc247735647465e9d64d90c7132f81756f601f7397c7f96a3d805b9e458e",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-introduction:filip-blagojević",
