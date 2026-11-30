@@ -4910,6 +4910,27 @@
     "updated_at": "2026-10-05T01:40:24.550223Z"
   },
   {
+    "content_sha256": "29f4b1b375817b29df0804c51bac4e059825a628168a0844af4aecf73561fa5d",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:cb6312e797e08e300e9e44da",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:cb6312e797e08e300e9e44da",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-11-30T13:15:18.817439Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-lens](https://github.com/trustless-ai/recompute-lens)\n[#2 feat: agent action and anchor proof browser recipes v0](https://github.com/trustless-ai/recompute-lens/pull/2)\nCongratulations, [pipavlo82](https://github.com/pipavlo82)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-11-30T13:15:18.817439Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6820
+    ],
+    "updated_at": "2026-11-30T13:15:18.817439Z"
+  },
+  {
     "content_sha256": "40c55cf625ed27b1a139d41b11d1001d15152614f7998a9d134813e50a5c6fcb",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:cb866d5ef1cc281bba964b5a",
