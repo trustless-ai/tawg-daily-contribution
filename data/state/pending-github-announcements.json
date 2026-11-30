@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "ThoughtProof",
-    "event_id": "github-announcement:pr_opened:08da6705b46f25309e43495c",
-    "kind": "pr_opened",
-    "number": 97,
-    "occurred_at": "2026-11-30T06:50:25Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(recompute-step,mcp): bound precedence outcome_timestamp to uint64 and guard verdictless exit 1"
   }
 ]
