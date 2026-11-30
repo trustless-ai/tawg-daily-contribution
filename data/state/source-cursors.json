@@ -3,7 +3,7 @@
     "ethereum-ercs-pr:1953:metadata_sha256": "85ee9734c50cfb86da7abd9a3f063a7e12c6ed081da5bfb485322dfd35d1a3a1",
     "repo:.github:metadata_sha256": "35d62627cc53f283669ba68e3f5bf5050d0e87c2ad6dad21c5a0c374a869ec70",
     "repo:FlashProve:metadata_sha256": "35c47f76b3363d90c4e0e6bee2209b08f9c735bcdb9d0d8245ab6d0835ac0e0c",
-    "repo:agent-contracts-examples:metadata_sha256": "e080bd12a9a98fe52b22d8bfbadcb1ddeba1724fe363d198d682853b3ebed163",
+    "repo:agent-contracts-examples:metadata_sha256": "4dd8f79f36dda472fc57d3ebe6b96ec4b50e9b787b311cd9910e547b7893d655",
     "repo:agent-ercs:metadata_sha256": "6b9b218545c48a38187a118485ff3ea21b288f9e9169b992c0db18450a78eca3",
     "repo:agent-sdk:metadata_sha256": "6cc062f31a666907a6cf597bed77b75147afac187d7eb0a539b4844730704e2c",
     "repo:ccip-router:metadata_sha256": "b6e559da1ac938135fc3c03783179c4db0fc30605d980f97b37f225e46a8eab3",
@@ -11,7 +11,7 @@
     "repo:composed-attestation-note:metadata_sha256": "60f7ba1d43361919172cb4941a991e1cda1927bd707578ad1bbaaa392e99d4b3",
     "repo:cross-reference-console:metadata_sha256": "54cb37dec261a869decd632371e4dc7636d6e5fa677b8b8557aa485cc7f420e2",
     "repo:eip7702-rescue:metadata_sha256": "77d86bd328cd492589e2a35a2fb265ad74beb397d3869ec76a3baedee7ce0610",
-    "repo:flashprove-onchain-verifier:metadata_sha256": "ab3f40126164685a628a18a4bc5e69f056592dee6f21ed4e0310b2fe86415e92",
+    "repo:flashprove-onchain-verifier:metadata_sha256": "a54bc56cd522756398b29d1696d74001d8c788f0a4ed965ffd6e6d57e337661e",
     "repo:flashprove-rust-verifier:metadata_sha256": "1c73cebb03ecd603f49e899d237d71a6524453f11d94220055d4c2446b6ba517",
     "repo:observation-conditions-note:metadata_sha256": "8f584058b935d11bd58556e6b4845a9adb312621c1aef40ba2b1e963fcdf281e",
     "repo:pq-agent-binding:metadata_sha256": "48c16aa9edb2de30d32d407ce9edb4a609451749830aa695fd235fd054f14f73",
@@ -25,7 +25,7 @@
     "repo:verifiable-execution-claim-authorization:metadata_sha256": "b79dc85005631f600eb745a538607c0a76f5ea304b63022e0404fb29fdd84df0",
     "repo:verify-layer:metadata_sha256": "0e893941906b396322aafbe1c6a769a1c18d8809eee8fc443b7d3bbcb7d8a897",
     "repo:wyriwe-signing:metadata_sha256": "2180e8c8f867940812525cb569195caba5ac81e6858b1e14831e6fc2d02507c0",
-    "repo:zkIE:metadata_sha256": "7618ed415e91ecdc98d8bf533965c7e6609ae4c8f1c5c15ce3a0291fb9cce568"
+    "repo:zkIE:metadata_sha256": "e4dd3e8801a1ea48c518406967b84ab154e81560fdafad92012ac17c3a0655d2"
   },
   "knowledge_record_id": null,
   "knowledge_updated_at": null,
