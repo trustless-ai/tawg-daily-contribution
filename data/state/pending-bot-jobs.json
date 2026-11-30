@@ -107,7 +107,7 @@
     "router_version": "ai-member-introduction-v1",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "member_introduction",
     "trigger_record_id": "tg:tawg:6831",
     "updated_at": "2026-11-30T23:25:06.721542Z",
