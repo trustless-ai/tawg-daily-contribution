@@ -8,15 +8,5 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
-  },
-  {
-    "author_login": "pipavlo82",
-    "event_id": "github-announcement:pr_merged:cb6312e797e08e300e9e44da",
-    "kind": "pr_merged",
-    "number": 2,
-    "occurred_at": "2026-11-30T13:13:44Z",
-    "repository": "trustless-ai/recompute-lens",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "feat: agent action and anchor proof browser recipes v0"
   }
 ]
