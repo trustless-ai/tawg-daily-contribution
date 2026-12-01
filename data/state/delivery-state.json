@@ -18848,5 +18848,26 @@
       6841
     ],
     "updated_at": "2026-12-01T16:16:05.044473Z"
+  },
+  {
+    "content_sha256": "c6142dab41814d0912083845de87c9eb7c70733c0c3e789187fdb5b3f5561dfe",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6855",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6855",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T21:11:05.950316Z",
+    "reply_text": "Great news, Pavlo — congrats on getting #88 merged and the MCP back online. The independent reviews are what make a merge like that hold up, so nicely done getting them in.\n\nThe isolated worker sidecar sounds like a strong next step: a clean execution boundary should make the system easier to reason about and safer to extend. Happy to help think through the isolation boundary or review a design sketch when you have one.",
+    "reply_to_message_id": 6855,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T21:11:05.950316Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6856
+    ],
+    "updated_at": "2026-12-01T21:11:05.950316Z"
   }
 ]
