@@ -1215,5 +1215,24 @@
       6842
     ],
     "updated_at": "2026-12-01T16:16:09.144755Z"
+  },
+  {
+    "content_sha256": "38df57613777537ab703c556c666f01208772986bed191b7bf269575431ec71a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:8750877254:tg:tawg:6863",
+    "destination": "tawg",
+    "job_id": "reply:8750877254:tg:tawg:6863",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T23:30:01.681943Z",
+    "reply_text": "Thanks, Jimmy — that's a clean framing. Sharing only the three row files keeps the corroboration scoped to the authors' stored example, and a short note on the on-chain verifier can sit beside it without blurring the C++ benchmark numbers. Calling out that the full-size parity check was native-only is exactly the right caveat. Good to see the FlashProve side filed and checked.",
+    "reply_to_message_id": 6863,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-01T23:30:01.681943Z"
   }
 ]
