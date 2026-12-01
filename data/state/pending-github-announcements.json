@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:a0f95b25619d1e5bc17b68c9",
-    "kind": "pr_merged",
-    "number": 11,
-    "occurred_at": "2026-12-01T23:17:58Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Fix full-size FlashProve verification in Rust"
-  }
-]
+[]
