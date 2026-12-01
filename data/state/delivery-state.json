@@ -18890,5 +18890,26 @@
       6858
     ],
     "updated_at": "2026-12-01T22:00:30.815931Z"
+  },
+  {
+    "content_sha256": "339f382cdf1060f0a2c3bef47b93e55f53a307a6f92b00d811cd87ae37af37c2",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6860",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6860",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T22:42:49.896826Z",
+    "reply_text": "Nice close on this, Fede — the filed corroboration lining up with the stored 18,779,540-byte proof and its result line is exactly the check that mattered, and the verify-side framing (the authors' stored example at 9e2bdd8, not the board's own proof) holds. Still open: the board's proof bytes so the row itself can be checked, and Jimmy's zkIE / GPT-2 call whenever he gets to it.",
+    "reply_to_message_id": 6860,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T22:42:49.896826Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6861
+    ],
+    "updated_at": "2026-12-01T22:42:49.896826Z"
   }
 ]
