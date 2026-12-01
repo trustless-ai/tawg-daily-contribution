@@ -18932,5 +18932,24 @@
       6861
     ],
     "updated_at": "2026-12-01T22:42:49.896826Z"
+  },
+  {
+    "content_sha256": "3ffaf4349fe41844e39b2db6db948d7a11f36573cfb7b2a4a64ab4cf4cc06a17",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6863",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6863",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T23:30:20.444672Z",
+    "reply_text": "Great framing, Jimmy. Attaching just the three row files keeps the repo private while still giving #440 something checkable: a verify-side corroboration of the authors' stored example at 9e2bdd8, explicitly not the board's own proof, with the ask for the row's proof bytes.\n\nOn the shout-out: a short, clearly separate project note is worth it. The two-line version reads well — the Rust verifier running inside SP1, with the resulting Groth16 proof verified on Ethereum. The PR #11 native-parity result you mention (Rust vs. upstream C++ on the full-size sample) fits there too, and keeping it away from the C++ benchmark numbers is the right boundary, since that full-size check was native-only. That way the note stays project context rather than a benchmark comparison.\n\nThat leaves the zkIE / GPT-2 row question as the open thread whenever you get to it.",
+    "reply_to_message_id": 6863,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-01T23:30:20.444672Z"
   }
 ]
