@@ -591,6 +591,43 @@ async def test_ordinary_chatter_without_needs_reply_or_bot_address_is_silent(
 
 
 @pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("route", "decision"), [("coordination", "reply"), ("ignore", "ignore")]
+)
+async def test_thanks_to_reviewers_without_bot_address_is_silent(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    route: str,
+    decision: str,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(
+            update_id=30,
+            message_id=210,
+            text=(
+                "Great to see #88 merged and the MCP back online! "
+                "Thanks for the independent reviews. "
+                "Looking forward to working on the isolated worker sidecar next."
+            ),
+        ),
+    )
+    ai = FakeAi(route=route, decision=decision, addressed_to_bot=False)
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="tawg_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:210"]
+    assert report.ai_calls == 1
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is BotRoute.IGNORE
+    assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
 async def test_ordinary_explicit_ignore_decision_is_silent(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
