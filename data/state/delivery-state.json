@@ -7010,6 +7010,25 @@
     "updated_at": "2026-10-12T01:45:27.102356Z"
   },
   {
+    "content_sha256": "30efbadbc022cd0c7442c274e963709b1187ae7effac818a70f03ed0ab8a9675",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:7ab64bdd254242063e763c93",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:7ab64bdd254242063e763c93",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T17:15:11.179681Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#98 conformance: re-review live exclusions \\(communication-chain-v0, ens-write-v0\\)](https://github.com/trustless-ai/recompute-kit/pull/98)\nOpened by [babyblueviper1](https://github.com/babyblueviper1)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-01T17:15:11.179681Z"
+  },
+  {
     "content_sha256": "4b0522abd3b0865fdf75572835185126933bb983bb815539a0be5a40d3426042",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:7e43cdb47c47348bcd1893a4",
