@@ -8,5 +8,15 @@
     "repository": "trustless-ai/tawg-daily-contribution",
     "schema_version": "tawg.github-announcement.v1",
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
+  },
+  {
+    "author_login": "babyblueviper1",
+    "event_id": "github-announcement:pr_opened:7ab64bdd254242063e763c93",
+    "kind": "pr_opened",
+    "number": 98,
+    "occurred_at": "2026-12-01T16:49:41Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: re-review live exclusions (communication-chain-v0, ens-write-v0)"
   }
 ]
