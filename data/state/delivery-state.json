@@ -2938,6 +2938,27 @@
     "updated_at": "2026-11-18T23:50:58.989953Z"
   },
   {
+    "content_sha256": "aaf5d00fe8fb24f95fcdc61d14a9a2d0bf3bdd42ce8a436cad539881e43377ab",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:2e7b2eb6df48525bda6cfc23",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:2e7b2eb6df48525bda6cfc23",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T23:40:19.180119Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#26 chore: discard stale ambiguous reply jobs and ack stuck announcement](https://github.com/trustless-ai/tawg-daily-contribution/pull/26)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T23:40:19.180119Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6868
+    ],
+    "updated_at": "2026-12-01T23:40:19.180119Z"
+  },
+  {
     "content_sha256": "bab48aaea1b5fc6df44f1fcf3fab2b558a137dcee3d00fd37768b6c6ece53d78",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:2eb9bde87aa68b73ead64040",
@@ -4404,6 +4425,27 @@
       4397
     ],
     "updated_at": "2026-09-07T10:05:13.367264Z"
+  },
+  {
+    "content_sha256": "13050d8ab7c2cb687fad8e53236e8061727805cfe05e0495dbb3ef9be2e7065c",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:a0f95b25619d1e5bc17b68c9",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:a0f95b25619d1e5bc17b68c9",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T23:40:19.180119Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#11 Fix full-size FlashProve verification in Rust](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/11)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T23:40:19.180119Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6869
+    ],
+    "updated_at": "2026-12-01T23:40:19.180119Z"
   },
   {
     "content_sha256": "9c875c6536664b3830f3cb2cce6dba78089e803de06b7be446af976dafe33050",
