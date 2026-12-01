@@ -2938,6 +2938,25 @@
     "updated_at": "2026-11-18T23:50:58.989953Z"
   },
   {
+    "content_sha256": "aaf5d00fe8fb24f95fcdc61d14a9a2d0bf3bdd42ce8a436cad539881e43377ab",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:2e7b2eb6df48525bda6cfc23",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:2e7b2eb6df48525bda6cfc23",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T23:40:19.180119Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#26 chore: discard stale ambiguous reply jobs and ack stuck announcement](https://github.com/trustless-ai/tawg-daily-contribution/pull/26)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-01T23:40:19.180119Z"
+  },
+  {
     "content_sha256": "bab48aaea1b5fc6df44f1fcf3fab2b558a137dcee3d00fd37768b6c6ece53d78",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:2eb9bde87aa68b73ead64040",
