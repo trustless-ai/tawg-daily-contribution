@@ -32,8 +32,17 @@ to the bot.
 For a `greeting_candidate`, mentally remove the greeting phrase before classifying the remaining
 message. If the remainder is addressed to another named person, continues a human-to-human thread,
 or merely reports a contribution/update without requesting anything from this bot, choose `ignore`.
+If the remainder thanks or congratulates other people and the current trigger does not ask this bot
+a question or request any action from it, choose `ignore`.
 Words such as "update", "correction", or "record" inside descriptive prose do not themselves request
 a repository mutation. Only choose a mutation route when the trigger actually asks this bot to write.
+
+For an ordinary message or `greeting_candidate`, when thanks, appreciation, or congratulations
+are directed to another member (such as a named person, reviewer, author, or PR submitter), and the
+current trigger does not ask this bot a question or request any action from it, return
+`decision=ignore`, `route=ignore`, and `addressed_to_bot=false`. Thanks directed to this bot,
+explicit mentions, and collaboration continuing an audited bot reply chain retain their existing
+handling.
 
 Choose exactly one `context_scope` from the request's primary task, not from incidental terms:
 
@@ -51,7 +60,8 @@ Choose exactly one `context_scope` from the request's primary task, not from inc
   about any subject,
   including a direct reply that supplies requested information for an audited bot clarification.
 - `source_suggestion`: an explicit request to record a relevant source or link.
-- `coordination`: a brief greeting, acknowledgement, or in-scope collaboration response.
+- `coordination`: a brief greeting, thanks directed to this bot, or an in-scope collaboration
+  response, including one continuing an audited bot reply chain.
 - `verification`: an explicit request to independently verify a specific, identified claim or
   artifact stated in the current trigger itself (e.g. "verify: <claim>", "check this against
   invinoveritas", "is this true?" immediately followed by the thing to check). The ONE narrow
