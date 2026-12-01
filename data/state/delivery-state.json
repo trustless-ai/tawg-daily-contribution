@@ -4112,6 +4112,27 @@
     "updated_at": "2026-11-27T12:25:11.301308Z"
   },
   {
+    "content_sha256": "b7006c96cd203df9128ae46381f27d80c54924dd014450784eae71201c7f6a84",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:916456bcc3e3f1dbe1481690",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:916456bcc3e3f1dbe1481690",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T19:20:16.893109Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#98 conformance: re-review live exclusions \\(communication-chain-v0, ens-write-v0\\)](https://github.com/trustless-ai/recompute-kit/pull/98)\nCongratulations, [babyblueviper1](https://github.com/babyblueviper1)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T19:20:16.893109Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6850
+    ],
+    "updated_at": "2026-12-01T19:20:16.893109Z"
+  },
+  {
     "content_sha256": "ccf00308d7ceac291208cb38b5de924d322708ada1c1cb34906f8ad2c5a87c6b",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:91659e823ae7885cac926b5e",
@@ -13468,6 +13489,27 @@
       6013
     ],
     "updated_at": "2026-11-03T04:30:19.752881Z"
+  },
+  {
+    "content_sha256": "3ba9533633ad56e804151061d132a6fce4d143a467158d78f57b56685da8dde3",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:c1793015f86fb056f545a19c",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:c1793015f86fb056f545a19c",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-01T19:20:16.893109Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#88 fix\\(mcp\\): recompute\\_repo only runs allowlisted test runners \\(+ pin mcp\\<2\\)](https://github.com/trustless-ai/recompute-kit/pull/88)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T19:20:16.893109Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6849
+    ],
+    "updated_at": "2026-12-01T19:20:16.893109Z"
   },
   {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
