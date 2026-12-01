@@ -18869,5 +18869,26 @@
       6856
     ],
     "updated_at": "2026-12-01T21:11:05.950316Z"
+  },
+  {
+    "content_sha256": "e960195abce8c68563f4ca688bfdb90fdb04368f34012d43a7ef6ef764579588",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6857",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6857",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T22:00:30.815931Z",
+    "reply_text": "Thanks, Fede — attaching the three row files is the cleaner option: the repo stays private, and Tiago still gets a concrete verify-side corroboration of the authors' stored example at 9e2bdd8, explicitly not the board's own proof. Two things still open from here: Jimmy's OK on the row-files approach, and his call on whether zkIE goes forward for the GPT-2 row.",
+    "reply_to_message_id": 6857,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-01T22:00:30.815931Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6858
+    ],
+    "updated_at": "2026-12-01T22:00:30.815931Z"
   }
 ]
