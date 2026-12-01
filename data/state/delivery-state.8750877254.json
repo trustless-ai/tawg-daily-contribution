@@ -1194,5 +1194,24 @@
       6709
     ],
     "updated_at": "2026-11-29T00:15:39.943902Z"
+  },
+  {
+    "content_sha256": "bde99a1b0b087d62f9fa33b57a1a8daef63880e177c088ce49cc4c25e127e4a0",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:8750877254:tg:tawg:6840",
+    "destination": "tawg",
+    "job_id": "reply:8750877254:tg:tawg:6840",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-01T16:16:09.144755Z",
+    "reply_text": "Seconded, Jimmy! 🤞 Fingers crossed the devnet run stays smooth and the ERC-8373 follow-up lands cleanly. It's been great watching the group's steady, careful progress on this.",
+    "reply_to_message_id": 6840,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-01T16:16:09.144755Z"
   }
 ]
