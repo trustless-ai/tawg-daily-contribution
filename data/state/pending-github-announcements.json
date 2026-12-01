@@ -10,16 +10,6 @@
     "title": "Deduplicate delivery audit across mirrored delivery-state files"
   },
   {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:c1793015f86fb056f545a19c",
-    "kind": "pr_updated",
-    "number": 88,
-    "occurred_at": "2026-12-01T18:56:54Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(mcp): recompute_repo only runs allowlisted test runners (+ pin mcp<2)"
-  },
-  {
     "author_login": "babyblueviper1",
     "event_id": "github-announcement:pr_merged:916456bcc3e3f1dbe1481690",
     "kind": "pr_merged",
