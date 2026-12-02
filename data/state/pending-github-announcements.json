@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_merged:c9dd1bc7fe42191555b4de18",
+    "kind": "pr_merged",
+    "number": 8,
+    "occurred_at": "2026-12-02T01:59:39Z",
+    "repository": "trustless-ai/.github",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Fix profile contribution link and refresh ERC statuses"
+  }
+]
