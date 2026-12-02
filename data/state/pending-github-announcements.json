@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_merged:a13f2eabd11980d2758ed824",
+    "kind": "pr_merged",
+    "number": 27,
+    "occurred_at": "2026-12-01T23:45:10Z",
+    "repository": "trustless-ai/tawg-daily-contribution",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(entry): silence human-to-human thanks and congratulations"
+  }
+]
