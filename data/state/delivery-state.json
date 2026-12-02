@@ -19163,5 +19163,24 @@
       6892
     ],
     "updated_at": "2026-12-02T02:03:50.085213Z"
+  },
+  {
+    "content_sha256": "83fd3b3960740955db9e6b64eb6ca089399551aece876101b4462a05ade9f232",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6953",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6953",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-12-02T15:15:59.160927Z",
+    "reply_text": "Sounds good, Alexander — see you tomorrow! We'll keep everything ready so your review can pick up right where it left off. Enjoy the rest of your day 🙂",
+    "reply_to_message_id": 6953,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-02T15:15:59.160927Z"
   }
 ]
