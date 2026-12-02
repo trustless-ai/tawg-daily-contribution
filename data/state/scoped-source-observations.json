@@ -196,11 +196,11 @@
     "updated_at": "2026-11-16T17:23:41.656000Z"
   },
   {
-    "metadata_sha256": "98be34ed80675aeb23430d48387068061d62aedee8ce0b5cb57c2eac638c1c99",
+    "metadata_sha256": "7ddc663085a222d5d886ac81cf3ba75d80193db0e0634a73b50ea86c15179a83",
     "source_key": "magicians-28920",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8323-source-token-agent-binding-for-erc-8004/28920",
-    "updated_at": "2026-08-06T00:28:58.582000Z"
+    "updated_at": "2026-12-02T00:18:51.832000Z"
   },
   {
     "metadata_sha256": "a603c44e43fe38d374c4be35dfcc4f3c846618c7547947ab20d611935ee8825c",
