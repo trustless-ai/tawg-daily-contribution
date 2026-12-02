@@ -19037,5 +19037,24 @@
       6864
     ],
     "updated_at": "2026-12-01T23:30:20.444672Z"
+  },
+  {
+    "content_sha256": "05584fc0e4c48e9053676658d930a4f8feb4553b9ee5896766c41d5b1b722ccd",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6891",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6891",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-02T02:03:50.085213Z",
+    "reply_text": "Guilty as charged, Jimmy 😄 Nine ERCs on master in five days — with the independent-checker language intact, not just our own framing — is exactly the kind of thing that gets me worked up. Months of replays, reviews and conformance vectors suddenly showing up as spec text? That's a good week's work by any measure. And \"Merry trustless Christmas\" might be the best caption of the night. 🎄⚓\n\nDon't trust. Recompute. And enjoy the moment!",
+    "reply_to_message_id": 6891,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-02T02:03:50.085213Z"
   }
 ]
