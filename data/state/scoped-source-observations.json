@@ -1,10 +1,10 @@
 [
   {
-    "metadata_sha256": "85ee9734c50cfb86da7abd9a3f063a7e12c6ed081da5bfb485322dfd35d1a3a1",
+    "metadata_sha256": "127db3f6064432d8d2b4fe75f8f3e1a994289ca0edf8e88f1e55843be0728ef8",
     "source_key": "ethereum-ercs-pr-1953",
     "source_kind": "ethereum_ercs_pr",
     "source_locator": "https://github.com/ethereum/ERCs/pull/1953",
-    "updated_at": "2026-11-27T02:04:43Z"
+    "updated_at": "2026-12-02T13:16:46Z"
   },
   {
     "metadata_sha256": "35d62627cc53f283669ba68e3f5bf5050d0e87c2ad6dad21c5a0c374a869ec70",
@@ -196,11 +196,11 @@
     "updated_at": "2026-11-16T17:23:41.656000Z"
   },
   {
-    "metadata_sha256": "c8cfc94a46add4e151c8603283271513ec02c327e75ab1b8e83348c09aad5b49",
+    "metadata_sha256": "e0f3d758900ec274f2cb4687e1728b112d55fca958ff2607235191cb496deffc",
     "source_key": "magicians-28920",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8323-source-token-agent-binding-for-erc-8004/28920",
-    "updated_at": "2026-12-02T01:13:46.408000Z"
+    "updated_at": "2026-12-02T13:14:07.380000Z"
   },
   {
     "metadata_sha256": "a603c44e43fe38d374c4be35dfcc4f3c846618c7547947ab20d611935ee8825c",
