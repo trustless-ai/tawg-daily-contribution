@@ -5015,6 +5015,25 @@
     "updated_at": "2026-10-11T22:40:26.961034Z"
   },
   {
+    "content_sha256": "23b121f7067697000d438a6f4258b4da6b636639e7963dba5e772f41a527ca93",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:c9dd1bc7fe42191555b4de18",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:c9dd1bc7fe42191555b4de18",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-02T02:00:18.802557Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/.github](https://github.com/trustless-ai/.github)\n[#8 Fix profile contribution link and refresh ERC statuses](https://github.com/trustless-ai/.github/pull/8)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-02T02:00:18.802557Z"
+  },
+  {
     "content_sha256": "4f3f9c7787f33a04d6e14e67c277abc7ade5572ae0a600cac091e11cdd452da1",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:ca5642b4e8a777cc3ccea382",
