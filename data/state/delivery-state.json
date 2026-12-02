@@ -16005,6 +16005,25 @@
     "updated_at": "2026-11-30T23:23:28.174079Z"
   },
   {
+    "content_sha256": "c2c9bd543421d9ea35e03c70dc06d9b83a2b825b991b3ca3f7b3452574143e5c",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-welcome:cryptogeekpt",
+    "destination": "tawg",
+    "job_id": "member-welcome:cryptogeekpt",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-02T16:55:50.495004Z",
+    "reply_text": "@CryptoGeekPT Welcome to Trustless AI! 👋",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-02T16:55:50.495004Z"
+  },
+  {
     "content_sha256": "ebfea3d16c6abc72e8ed2bb99d638e6cbab192ff136b816211c28077daef2627",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-welcome:filip-blagojević",
