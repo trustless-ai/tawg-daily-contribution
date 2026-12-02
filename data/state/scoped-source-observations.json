@@ -1,10 +1,10 @@
 [
   {
-    "metadata_sha256": "127db3f6064432d8d2b4fe75f8f3e1a994289ca0edf8e88f1e55843be0728ef8",
+    "metadata_sha256": "a7d9f090f4e26f582900022e6d0812286368c983fef2044c3ea57779ea22ca88",
     "source_key": "ethereum-ercs-pr-1953",
     "source_kind": "ethereum_ercs_pr",
     "source_locator": "https://github.com/ethereum/ERCs/pull/1953",
-    "updated_at": "2026-12-02T13:16:46Z"
+    "updated_at": "2026-12-02T13:55:08Z"
   },
   {
     "metadata_sha256": "35d62627cc53f283669ba68e3f5bf5050d0e87c2ad6dad21c5a0c374a869ec70",
