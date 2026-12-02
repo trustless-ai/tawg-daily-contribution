@@ -63,6 +63,27 @@
     "updated_at": "2026-11-04T13:05:07.523248Z"
   },
   {
+    "content_sha256": "9f69c4f47908fdaa089ad6a8bfc65470c5b0c7da11ef00a1eb51a9e5d02b774e",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "busy-question:1796217303",
+    "destination": "tawg",
+    "job_id": "busy-question:1796217303",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-02T13:15:03.353283Z",
+    "reply_text": "@Tmerlini_bot Looks like it's been a lively couple of hours in here — mind giving me the quick version of what I missed?",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-02T13:15:03.353283Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6947
+    ],
+    "updated_at": "2026-12-02T13:15:03.353283Z"
+  },
+  {
     "content_sha256": "3779840f614dcaaa89f4a4b609fe085e0a757084162028d4a3cab8ad6cec9cf8",
     "delivery_id": "daily:2026-08-24T23:00:00Z",
     "destination": "tawg",
