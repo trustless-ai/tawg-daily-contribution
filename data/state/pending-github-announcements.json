@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_merged:ec5995c869d4e9ec1610a51f",
+    "kind": "pr_merged",
+    "number": 12,
+    "occurred_at": "2026-12-02T12:51:50Z",
+    "repository": "trustless-ai/flashprove-onchain-verifier",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: credit Deucalion for the GPU proof run"
+  }
+]
