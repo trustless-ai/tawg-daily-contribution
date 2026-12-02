@@ -1,6 +1,6 @@
 {
   "github": {
-    "ethereum-ercs-pr:1953:metadata_sha256": "85ee9734c50cfb86da7abd9a3f063a7e12c6ed081da5bfb485322dfd35d1a3a1",
+    "ethereum-ercs-pr:1953:metadata_sha256": "127db3f6064432d8d2b4fe75f8f3e1a994289ca0edf8e88f1e55843be0728ef8",
     "repo:.github:metadata_sha256": "35d62627cc53f283669ba68e3f5bf5050d0e87c2ad6dad21c5a0c374a869ec70",
     "repo:FlashProve:metadata_sha256": "35c47f76b3363d90c4e0e6bee2209b08f9c735bcdb9d0d8245ab6d0835ac0e0c",
     "repo:agent-contracts-examples:metadata_sha256": "4dd8f79f36dda472fc57d3ebe6b96ec4b50e9b787b311cd9910e547b7893d655",
@@ -33,7 +33,7 @@
     "topic:25098:metadata_sha256": "3ab6d9ee1a130e2f6eda82829ed7c7ee17bb5b0a99258a599605ce26d0da2987",
     "topic:27902:metadata_sha256": "98cc16304bc601b4358c639254e844e23854267169ef19c5bb6ab49301ed4df5",
     "topic:28851:metadata_sha256": "877cdce1850c48442db647f2b04e9a4d5286e6e04434b4aca1fb7eda1ab88f1a",
-    "topic:28920:metadata_sha256": "c8cfc94a46add4e151c8603283271513ec02c327e75ab1b8e83348c09aad5b49",
+    "topic:28920:metadata_sha256": "e0f3d758900ec274f2cb4687e1728b112d55fca958ff2607235191cb496deffc",
     "topic:29274:metadata_sha256": "a603c44e43fe38d374c4be35dfcc4f3c846618c7547947ab20d611935ee8825c"
   },
   "schema_version": "tawg.source-cursors.v1",
