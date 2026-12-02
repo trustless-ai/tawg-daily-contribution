@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_opened:5adaa204c42f92921bfe8702",
+    "kind": "pr_opened",
+    "number": 24,
+    "occurred_at": "2026-12-02T10:40:03Z",
+    "repository": "trustless-ai/agent-ercs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs(erc8281): sync with the merged Draft (CC0 header, README)"
+  }
+]
