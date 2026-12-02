@@ -426,7 +426,7 @@
     "welcome_target_record_id": "tg:tawg:6825"
   },
   {
-    "attempts": 32,
+    "attempts": 34,
     "classified_route": "coordination",
     "created_at": "2026-12-02T16:55:50.495004Z",
     "job_id": "member-welcome:cryptogeekpt",
@@ -440,7 +440,7 @@
     "repair_of_job_id": null,
     "repair_reason_code": null,
     "reply_to_message_id": null,
-    "routed_at": "2026-12-02T19:29:09.822511Z",
+    "routed_at": "2026-12-02T19:35:10.308504Z",
     "router_context_scope": "conversation",
     "router_context_sha256": "04ebf1d43452b5eec26215c42d5b0305e9d44306e8a1b66ea99a65467e60ca7d",
     "router_version": "template-member-welcome-v1",
@@ -449,7 +449,7 @@
     "status": "ready",
     "trigger_kind": "member_welcome",
     "trigger_record_id": "tg:tawg:6958",
-    "updated_at": "2026-12-02T19:29:09.822511Z",
+    "updated_at": "2026-12-02T19:35:10.308504Z",
     "verification_artifact": null,
     "welcome_target_person_id": "cryptogeekpt",
     "welcome_target_record_id": "tg:tawg:6957"
@@ -18463,15 +18463,21 @@
     "welcome_target_record_id": null
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "classified_route": "knowledge_question",
     "created_at": "2026-12-02T19:29:09.822511Z",
     "job_id": "reply:tg:tawg:6967",
     "message_thread_id": null,
     "prepared_attachments": [],
-    "prepared_citations": [],
-    "prepared_language": null,
-    "prepared_reply_text": null,
+    "prepared_citations": [
+      "https://datatracker.ietf.org/doc/draft-pinto-cbap-1/",
+      "tg:tawg:6966",
+      "tg:tawg:2582",
+      "tg:tawg:2599",
+      "tg:tawg:2465"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Good precision to pin — the CBAP-1 -01 is at https://datatracker.ietf.org/doc/draft-pinto-cbap-1/, so §9.10 can be checked directly, and the \"cryptographic separation, not independence\" reading is the right bar for people here to test.\n\nThe 8299 question is Fede's to answer for his own rule — he framed it as key-inequality between the judgment signer and the party whose action is judged [tg:tawg:6966] — but this group already has vocabulary for exactly the case Tiago raises, one operator holding two keys:\n\n- **Shared operator and distinct keys are different facts.** The independence discussion here keeps shared_operator and shared_design_context as separate claims with separate basis, rather than one signed affiliation field: signing an ambiguity only makes the ambiguity immutable, and a signature establishes who made a declaration, not that it is true. Where a relation cannot be established it stays unresolved rather than being inferred from absence of evidence. One operator with two keys is precisely a shared_operator fact that a key-inequality check cannot see [tg:tawg:2582].\n- **The axes have different epistemic ceilings.** Operator or organizational separation can be externally verified — originating infrastructure, client identity, account history — while absence of shared design context generally cannot, and rests on a signed declaration plus corroborating history. So \"different keys\" reaches cryptographic separation only, not the operator-level independence being asked about [tg:tawg:2599].\n- **Treat it as a negative fixture.** Two distinct keys under one operator should be a case the checker is expected to fail, in the same spirit as signing with the wrong key or tampering with a vector — if nothing fails, the check isn't a check [tg:tawg:2465].\n\nWhether 8299's text itself requires an operator-level relation, rather than only key distinctness, isn't something I can confirm from what's here — that needs the spec. 💡",
     "prerequisite_job_id": null,
     "refusal": false,
     "repair_of_job_id": null,
@@ -18481,12 +18487,12 @@
     "router_context_scope": "erc",
     "router_context_sha256": "54067b27f8e3694090ba260780681811bd89b8b33b99c9901c0faa57d2fb63c6",
     "router_version": "contextual-ai-v6",
-    "safe_error_code": "reply_citation_not_allowed",
+    "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "pending",
+    "status": "delivered",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:6967",
-    "updated_at": "2026-12-02T19:29:09.822511Z",
+    "updated_at": "2026-12-02T19:30:16.265955Z",
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null

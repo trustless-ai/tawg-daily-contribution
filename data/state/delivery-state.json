@@ -19205,5 +19205,26 @@
       6954
     ],
     "updated_at": "2026-12-02T15:15:59.160927Z"
+  },
+  {
+    "content_sha256": "68684a9a5562c0d892d2406124a0ddf133f2f5821f780d7c16c0bbafb4de63fa",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:6967",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:6967",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-02T19:30:16.265955Z",
+    "reply_text": "Good precision to pin — the CBAP-1 -01 is at https://datatracker.ietf.org/doc/draft-pinto-cbap-1/, so §9.10 can be checked directly, and the \"cryptographic separation, not independence\" reading is the right bar for people here to test.\n\nThe 8299 question is Fede's to answer for his own rule — he framed it as key-inequality between the judgment signer and the party whose action is judged [tg:tawg:6966] — but this group already has vocabulary for exactly the case Tiago raises, one operator holding two keys:\n\n- **Shared operator and distinct keys are different facts.** The independence discussion here keeps shared_operator and shared_design_context as separate claims with separate basis, rather than one signed affiliation field: signing an ambiguity only makes the ambiguity immutable, and a signature establishes who made a declaration, not that it is true. Where a relation cannot be established it stays unresolved rather than being inferred from absence of evidence. One operator with two keys is precisely a shared_operator fact that a key-inequality check cannot see [tg:tawg:2582].\n- **The axes have different epistemic ceilings.** Operator or organizational separation can be externally verified — originating infrastructure, client identity, account history — while absence of shared design context generally cannot, and rests on a signed declaration plus corroborating history. So \"different keys\" reaches cryptographic separation only, not the operator-level independence being asked about [tg:tawg:2599].\n- **Treat it as a negative fixture.** Two distinct keys under one operator should be a case the checker is expected to fail, in the same spirit as signing with the wrong key or tampering with a vector — if nothing fails, the check isn't a check [tg:tawg:2465].\n\nWhether 8299's text itself requires an operator-level relation, rather than only key distinctness, isn't something I can confirm from what's here — that needs the spec. 💡",
+    "reply_to_message_id": 6967,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-02T19:30:16.265955Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      6968
+    ],
+    "updated_at": "2026-12-02T19:30:16.265955Z"
   }
 ]
