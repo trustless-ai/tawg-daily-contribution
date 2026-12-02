@@ -175,11 +175,11 @@
     "updated_at": "2026-11-30T16:30:53Z"
   },
   {
-    "metadata_sha256": "2c49cb43757e148e898ed1011e96c34df122f1ffb01404a55e4bb618d1f2121d",
+    "metadata_sha256": "ed1b87f3c892da1e2f138450e16b1d34e7b3e0ba4576d358caabecf4015548be",
     "source_key": "magicians-25098",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098",
-    "updated_at": "2026-12-01T19:47:37.522000Z"
+    "updated_at": "2026-12-02T01:13:52.975000Z"
   },
   {
     "metadata_sha256": "21f1ebd0522fb7bc80a379f64681ebce58ed43e7262ded8ab0a821d96f642242",
@@ -196,11 +196,11 @@
     "updated_at": "2026-11-16T17:23:41.656000Z"
   },
   {
-    "metadata_sha256": "7ddc663085a222d5d886ac81cf3ba75d80193db0e0634a73b50ea86c15179a83",
+    "metadata_sha256": "c8cfc94a46add4e151c8603283271513ec02c327e75ab1b8e83348c09aad5b49",
     "source_key": "magicians-28920",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8323-source-token-agent-binding-for-erc-8004/28920",
-    "updated_at": "2026-12-02T00:18:51.832000Z"
+    "updated_at": "2026-12-02T01:13:46.408000Z"
   },
   {
     "metadata_sha256": "a603c44e43fe38d374c4be35dfcc4f3c846618c7547947ab20d611935ee8825c",
