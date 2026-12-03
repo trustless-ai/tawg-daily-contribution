@@ -8606,6 +8606,27 @@
     "updated_at": "2026-10-22T02:30:19.520522Z"
   },
   {
+    "content_sha256": "e53a9f1376b1a1727da021806f9dc44a7d737381774121a858dcba112e37662b",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:e50637af1b41d906fc0d8ed6",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:e50637af1b41d906fc0d8ed6",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-03T23:45:09.652407Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#100 documented identifiers: PINNED requires a substitution control, not membership \\(#81\\)](https://github.com/trustless-ai/recompute-kit/pull/100)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-03T23:45:09.652407Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      7076
+    ],
+    "updated_at": "2026-12-03T23:45:09.652407Z"
+  },
+  {
     "content_sha256": "e5966761379417100bac182aadf59da6fb1531d46e9a54d01af6b00f94aa575f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:eb7b2ef83b80a5b2f500371e",
@@ -12653,6 +12674,27 @@
     "updated_at": "2026-10-09T11:20:37.076670Z"
   },
   {
+    "content_sha256": "18a28f8c8343dd06966e92a152d39e2dc28bd70326654fded9ff20619d7a697a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:959980735fac0d0ac2c7eff7",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:959980735fac0d0ac2c7eff7",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-03T23:45:09.652407Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#89 Harden CI and container \\(pin actions, lockfile, non-root\\)](https://github.com/trustless-ai/recompute-kit/pull/89)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-03T23:45:09.652407Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      7077
+    ],
+    "updated_at": "2026-12-03T23:45:09.652407Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:960b21762d41cfcdcf7c0b8d",
@@ -13092,6 +13134,27 @@
       5452
     ],
     "updated_at": "2026-10-12T20:20:45.143114Z"
+  },
+  {
+    "content_sha256": "c5efed8f08d5adea290729d132295a62624345ee222ef9a5282694881c0f5b74",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:a5aecfc7e819b8143322347d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:a5aecfc7e819b8143322347d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-03T23:45:09.652407Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#99 mutation-survival: attribute kills to this run, observe content not metadata \\(#17, #70\\)](https://github.com/trustless-ai/recompute-kit/pull/99)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-03T23:45:09.652407Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      7078
+    ],
+    "updated_at": "2026-12-03T23:45:09.652407Z"
   },
   {
     "content_sha256": "58b0c1bb786897e4c1be1dac49a389b4a2c6595af3a0d21e2e3cfc7fa174d170",
