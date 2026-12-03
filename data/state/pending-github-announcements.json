@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:00a3bcb396d0eb0939ad7334",
-    "kind": "pr_merged",
-    "number": 28,
-    "occurred_at": "2026-12-03T00:55:37Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(delivery): converge jobs whose delivered attempt was reverted"
-  }
-]
+[]
