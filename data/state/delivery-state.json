@@ -8123,6 +8123,25 @@
     "updated_at": "2026-10-03T00:30:28.408858Z"
   },
   {
+    "content_sha256": "d2809fd3df0f039bb2b2c8ac1ff038f8e8c93aaac8026ae698f8fef0af74a7c2",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:bb05f160d9cafc257b50bb81",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:bb05f160d9cafc257b50bb81",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-03T21:30:33.718421Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#13 docs: record step9 main Groth16 run](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/13)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-03T21:30:33.718421Z"
+  },
+  {
     "content_sha256": "d8fe3643da89832e749cda69b0f18511edb6d1b1b061c345975b85f80be56df9",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:be21df552fcd3d15476c1e81",
