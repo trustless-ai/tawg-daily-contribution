@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_opened:bb05f160d9cafc257b50bb81",
-    "kind": "pr_opened",
-    "number": 13,
-    "occurred_at": "2026-12-03T21:30:40Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: record step9 main Groth16 run"
-  }
-]
+[]
