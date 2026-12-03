@@ -426,10 +426,15 @@
     "welcome_target_record_id": "tg:tawg:6825"
   },
   {
-    "attempts": 98,
+    "attempts": 99,
     "classified_route": "coordination",
     "created_at": "2026-12-02T16:55:50.495004Z",
     "job_id": "member-welcome:cryptogeekpt",
+    "knowledge_mutation_paths": [
+      "knowledge/acknowledgements/cryptogeekpt.md",
+      "knowledge/index.md"
+    ],
+    "knowledge_mutation_trigger_sha256": "db9ca84c264e8c5b2fd63079c501de86f255d6dbdf88f51402c1bacd53dd7e74",
     "message_thread_id": null,
     "prepared_attachments": [],
     "prepared_citations": [],
@@ -440,16 +445,16 @@
     "repair_of_job_id": null,
     "repair_reason_code": null,
     "reply_to_message_id": null,
-    "routed_at": "2026-12-03T00:55:09.099019Z",
+    "routed_at": "2026-12-03T01:00:17.692114Z",
     "router_context_scope": "conversation",
     "router_context_sha256": "04ebf1d43452b5eec26215c42d5b0305e9d44306e8a1b66ea99a65467e60ca7d",
     "router_version": "template-member-welcome-v1",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "member_welcome",
     "trigger_record_id": "tg:tawg:6958",
-    "updated_at": "2026-12-03T00:55:09.099019Z",
+    "updated_at": "2026-12-02T16:55:50.495004Z",
     "verification_artifact": null,
     "welcome_target_person_id": "cryptogeekpt",
     "welcome_target_record_id": "tg:tawg:6957"
