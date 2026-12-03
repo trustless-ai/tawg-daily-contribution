@@ -298,6 +298,40 @@ class InboxDrainReport:
     needs_attention: int = 0
 
 
+_TERMINAL_JOB_STATUSES = frozenset(
+    {JobStatus.DELIVERED, JobStatus.IGNORED, JobStatus.CANCELLED}
+)
+
+
+def merge_restored_jobs(
+    by_id: dict[str, PendingBotJob],
+    payloads: tuple[dict[str, object], ...],
+) -> bool:
+    """Merge a stored inbox job snapshot without regressing retired jobs.
+
+    A webhook inbox entry carries the whole job table as it looked when the envelope
+    was processed. Replaying that entry later used to overwrite jobs that had advanced
+    meanwhile, so a delivery checkpoint could be undone by an unrelated retry. Terminal
+    jobs therefore win over non-terminal snapshots; everything else still restores.
+    """
+
+    changed = False
+    for payload in payloads:
+        job = PendingBotJob.model_validate(payload)
+        current = by_id.get(job.job_id)
+        if (
+            current is not None
+            and current.status in _TERMINAL_JOB_STATUSES
+            and job.status not in _TERMINAL_JOB_STATUSES
+        ):
+            continue
+        if current == job:
+            continue
+        by_id[job.job_id] = job
+        changed = True
+    return changed
+
+
 class ProductionRuntime:
     def __init__(self, root: Path, *, checkpoint: DeliveryCheckpoint) -> None:
         self.root = root.resolve()
@@ -876,9 +910,8 @@ class ProductionRuntime:
             job.job_id: job
             for job in (PendingBotJob.model_validate(item) for item in existing)
         }
-        for payload in payloads:
-            job = PendingBotJob.model_validate(payload)
-            by_id[job.job_id] = job
+        if not merge_restored_jobs(by_id, payloads):
+            return
         path.write_text(
             json.dumps(
                 [by_id[job_id].persistence_payload() for job_id in sorted(by_id)],

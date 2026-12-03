@@ -13,7 +13,11 @@ from pydantic import ValidationError
 
 from tawg_bot.aliases import AliasRegistry
 from tawg_bot.bot_identity import delivery_state_relative_path
-from tawg_bot.member_welcome import member_welcome_is_expired, stage_member_profile
+from tawg_bot.member_welcome import (
+    member_profile_path,
+    member_welcome_is_expired,
+    stage_member_profile,
+)
 from tawg_bot.models import (
     DeliveryAttempt,
     DeliveryStatus,
@@ -85,6 +89,9 @@ class DeliveryService:
     _TELEGRAM_LIMIT = 32768
     _MAX_MESSAGES = 2
     _MEMBER_JOB_PREFIXES = ("member-welcome:", "member-introduction:")
+    _RECONCILABLE_JOB_STATUSES = frozenset(
+        {JobStatus.PENDING, JobStatus.PROCESSING, JobStatus.READY}
+    )
 
     def __init__(
         self,
@@ -135,6 +142,7 @@ class DeliveryService:
         if existing is not None and existing.content_sha256 not in {None, content_sha}:
             raise DeliveryFailed("delivery job content changed after intent was recorded")
         if existing is not None and existing.status is DeliveryStatus.DELIVERED:
+            self._reconcile_delivered_job(existing)
             return existing
         jobs = self._load_jobs_if_present()
         tracked_job = jobs.get(job_id)
@@ -497,6 +505,69 @@ class DeliveryService:
                 [jobs[job_id].persistence_payload() for job_id in sorted(jobs)],
             )
         uow.publish()
+
+    def _reconcile_delivered_job(self, delivered: DeliveryAttempt) -> None:
+        """Converge a tracked job whose delivery already succeeded.
+
+        A checkpoint that republishes ``pending-bot-jobs.json`` from a snapshot taken
+        before this delivery can drop the ``delivered`` transition (lost update). The
+        delivery attempt is the durable evidence of what happened in Telegram, so
+        re-assert the job status from it instead of letting every later tick re-prepare
+        a job that has nothing left to send.
+        """
+
+        if not (self.root / self._JOBS_PATH).exists():
+            return
+        jobs = self._load_jobs_if_present()
+        job = jobs.get(delivered.job_id)
+        if job is None or job.status not in self._RECONCILABLE_JOB_STATUSES:
+            return
+        mutation: dict[str, object] = {}
+        if job.trigger_kind is TriggerKind.MEMBER_WELCOME:
+            paths, trigger_sha256 = self._member_mutation_evidence(job)
+            if paths and trigger_sha256 is not None:
+                mutation = {
+                    "knowledge_mutation_paths": paths,
+                    "knowledge_mutation_trigger_sha256": trigger_sha256,
+                }
+        payload = job.model_dump(mode="json")
+        payload.update(
+            {
+                "status": JobStatus.DELIVERED,
+                "updated_at": max(delivered.updated_at, job.created_at),
+                "safe_error_code": None,
+            }
+        )
+        payload.update(mutation)
+        jobs[delivered.job_id] = PendingBotJob.model_validate(payload)
+        uow = RepositoryUnitOfWork(
+            self.root,
+            operation_id=safe_operation_id(f"delivery:{delivered.job_id}:reconciled"),
+        )
+        uow.register_external_evidence(())
+        uow.stage_json(
+            self._JOBS_PATH,
+            [jobs[job_id].persistence_payload() for job_id in sorted(jobs)],
+        )
+        uow.publish()
+
+    def _member_mutation_evidence(
+        self, job: PendingBotJob
+    ) -> tuple[list[str], str | None]:
+        """Recover the knowledge mutation receipt a member welcome already published."""
+
+        person_id = job.welcome_target_person_id
+        if person_id is None:
+            return [], None
+        profile = member_profile_path(person_id)
+        if not (self.root / profile).is_file():
+            return [], None
+        records = {
+            record.record_id: record for record in SourceQuery(self.root).records()
+        }
+        trigger = records.get(job.trigger_record_id)
+        sha = trigger.content_sha256 if trigger is not None else None
+        return [profile, "knowledge/index.md"], sha
 
     def _require_active_member_intent(
         self,
