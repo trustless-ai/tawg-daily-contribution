@@ -1,16 +1,6 @@
 [
   {
     "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:e50637af1b41d906fc0d8ed6",
-    "kind": "pr_opened",
-    "number": 100,
-    "occurred_at": "2026-12-03T23:16:49Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:959980735fac0d0ac2c7eff7",
     "kind": "pr_updated",
     "number": 89,
