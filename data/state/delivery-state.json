@@ -2434,6 +2434,25 @@
     "updated_at": "2026-09-01T00:15:13.547461Z"
   },
   {
+    "content_sha256": "6fc716d9f1f40bbe56f3f1521120a8e27e94980b485d27291a15531c7d224324",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:02d78954e8bfa36e2a79a2cb",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:02d78954e8bfa36e2a79a2cb",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-04T13:00:32.049479Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#105 README: catch up with main \\(MCP tool count, eas/precedence, receipt converters\\)](https://github.com/trustless-ai/recompute-kit/pull/105)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-04T13:00:32.049479Z"
+  },
+  {
     "content_sha256": "ee5da1f8b856cfb0a85192ea55743405633bc2c3d57919c000ab11ff1fd83cd0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:04db50cea481fb91a4c41779",
