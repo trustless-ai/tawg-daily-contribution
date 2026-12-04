@@ -20997,7 +20997,7 @@
     "welcome_target_record_id": null
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "classified_route": "knowledge_question",
     "created_at": "2026-12-04T10:35:15.819648Z",
     "job_id": "reply:tg:tawg:7109",
@@ -21020,7 +21020,7 @@
     "status": "pending",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:7109",
-    "updated_at": "2026-12-04T10:35:15.819648Z",
+    "updated_at": "2026-12-04T10:40:20.426652Z",
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
