@@ -1951,6 +1951,27 @@
     "updated_at": "2026-12-02T23:00:29.520234Z"
   },
   {
+    "content_sha256": "52e3a1187d57dff812ffae284cf03ea0088c655716d31450a4cae499555c346a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-12-04T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-12-04T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-04T23:00:22.470050Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-12-03 23:00 → 2026-12-04 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **Fresh-clone conformance passed** — #99 at 658c6b1 cleared all twelve checks from clean clones, and both new vectors flagged #70's tool with the exact wrong verdicts they were built to catch. [tg:tawg:7075]\n\n> **Independent replay landed** — a second reviewer reproduced the #100 result on top of #81, turning a single pass into cross-checked evidence. [PR #100 comment](https://github.com/trustless-ai/recompute-kit/pull/100#issuecomment-7397941409)\n\n> **A spec commit cleared every gate** — erc-8378 passed all checks after two small iterations, folding in review remarks from the round. [tg:tawg:7084]\n\n## 🤝 **What moved**\n\n### mutation-survival\n\n_The verification loop tightened as reviews and tooling caught up with each other._\n\n- Echo **Advanced** PR #99, a mutation-survival change that attributes each kill to its own run and judges content instead of metadata, giving reviewers a cleaner signal to lean on. [PR #99](https://github.com/trustless-ai/recompute-kit/pull/99)\n- Baby Blue Viper **Corrected** an earlier review remark about nothing changing, keeping the review trail honest before it settled into the record. [PR #99 comment](https://github.com/trustless-ai/recompute-kit/pull/99#issuecomment-7397003228)\n- Pavlo (@pavlentyy82) **Published** an independent follow-up on his own fork marking the #99 direction as one to iterate, which gives the group a second pair of eyes on the same change. [tg:tawg:7092]\n\n### review tooling\n\n_Follow-up reviews and shared tooling closed gaps around the common verification path._\n\n- Merlini (@gobross) **Shipped** PR #81, adding tool coverage that accounts for every hash and address quoted in a markdown file, so stale contradictions get swept instead of lingering. [PR #81](https://github.com/trustless-ai/recompute-kit/pull/81)\n- Chuggie T (@chuggieotis) **Completed** a follow-up review and parked the remaining candidate corrections on a separate fork, keeping proposals easy to inspect without disturbing the shared branch. [tg:tawg:7104]\n- The cross-reference watcher bot **Refreshed** the claims watermark registry, keeping the console's shared reference state current for everyone reading along. [commit 0560427](https://github.com/trustless-ai/cross-reference-console/commit/05604279064add1fe9ff08db01b8c208e979ec85)\n\n### spec reviews\n\n_Spec work advanced on several fronts, from rationale notes to review order._\n\n- Merlini (@gobross) **Surfaced** EIP-8298 (SETCODEFROM), turning a teammate's pointer into two concrete follow-ups, including a non-normative rationale addition in a companion proposal. [tg:tawg:7107]\n- CryptoGeekPT (@cryptogeekpt) **Reviewed** PR 17, confirming the rewritten step order answers the open issue and that availability stays first, with the runner passing the new checks. [tg:tawg:7113]\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n\n- Batch anchoring cutoff: keep it a verifier-side policy as in ERC-8373, or let the contract and verifier share it?\n- The in-channel bot session: probe whether its recall reaches deeper than a surface-level reply.\n\n### ✅ **TODOs**\n\n- Re-run the new mutation vectors once the stacked branches settle.\n- Gather the fork-based candidate corrections into one reviewable batch.\n- Check back on the EIP-8298 companion rationale proposal.\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** a clean-clone pass turned into an independent replay, and the review record corrected itself along the way.\n>\n> Small loops like that are how trust gets built — one fresh clone at a time, together 🌱",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-04T23:00:22.470050Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      7153
+    ],
+    "updated_at": "2026-12-04T23:00:22.470050Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
