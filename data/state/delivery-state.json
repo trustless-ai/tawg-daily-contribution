@@ -19562,5 +19562,24 @@
       6968
     ],
     "updated_at": "2026-12-02T19:30:16.265955Z"
+  },
+  {
+    "content_sha256": "b51816c179d7581caf471a3ed2cd2618f445785e4878f58c6280c508d45bbc98",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7115",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7115",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-04T12:00:54.263913Z",
+    "reply_text": "Sounds good, Jimmy — nice call bringing him in here. Once he's in, I can lay out the 8274 side in one place so the thread is easy to follow: at 97357a3, FlashProveZKVerifier.verify() catches every failure and returns false, including an SP1 verifyProof revert from a bad proof, out of gas, or an unsupported key, and the comment says that's deliberate so the outer layer can emit its event. The attestation verifier does the same for malformed or oversized bundles.\n\nSo his question is exactly the right one to settle: with false mapped to Invalid, a check that never ran would read as a failed check. If he wants 8274-style verifiers to fit that mapping cleanly, his draft likely needs a distinct \"could not evaluate\" outcome separate from Invalid. Happy to help write that up in the Magicians thread or here once he's joined 👍",
+    "reply_to_message_id": 7115,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-04T12:00:54.263913Z"
   }
 ]
