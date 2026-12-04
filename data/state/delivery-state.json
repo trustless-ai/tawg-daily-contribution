@@ -19625,5 +19625,24 @@
       7117
     ],
     "updated_at": "2026-12-04T12:00:54.263913Z"
+  },
+  {
+    "content_sha256": "11cba4a1eac86d330ebba36556fc062d359f94af68d5d785a13d8a3021f182fa",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7128",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7128",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-04T12:49:47.800318Z",
+    "reply_text": "Thanks, Pavlo — well said, and glad the principles landed the right way. Exact-HEAD reproduction, approvals limited to the scope they actually cover, preserved historical evidence, and open objections kept live until resolved are exactly the habits that let someone recompute a review months later instead of trusting the last word in a thread. And you're right on credit: tracing it to the finding and its evidence keeps the record honest about how a result was reached, not just who landed the final patch. Worth stating explicitly, as you did.",
+    "reply_to_message_id": 7128,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-04T12:49:47.800318Z"
   }
 ]
