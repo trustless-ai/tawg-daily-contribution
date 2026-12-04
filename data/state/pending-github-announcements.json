@@ -1,15 +1,5 @@
 [
   {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_merged:8b8d8d71637cf4592b350535",
-    "kind": "pr_merged",
-    "number": 102,
-    "occurred_at": "2026-12-04T00:02:05Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Merge main into #70 (and #17 beneath it) so the stack gets real CI"
-  },
-  {
     "author_login": "TMerlini",
     "event_id": "github-announcement:pr_updated:61ccb9462b2566350271432b",
     "kind": "pr_updated",
