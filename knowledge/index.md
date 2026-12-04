@@ -79,6 +79,7 @@ This vault compiles current, source-cited knowledge for the Daily Contribution a
 - [[acknowledgements/jimmy-shi|Jimmy Shi]]
 - [[acknowledgements/jinx-thepoktopus|Jinx | @thepoktopus]]
 - [[acknowledgements/j|J]]
+- [[acknowledgements/lan|Lan]]
 - [[acknowledgements/logan-verdict|Logan Verdict]]
 - [[acknowledgements/m-blockbird|M @Blockbird]]
 - [[acknowledgements/merlini|Merlini]]
