@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:92d0f471d9bab3f149ce8a95",
-    "kind": "pr_updated",
-    "number": 99,
-    "occurred_at": "2026-12-04T10:02:25Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "mutation-survival: attribute kills to this run, observe content not metadata (#17, #70)"
-  }
-]
+[]
