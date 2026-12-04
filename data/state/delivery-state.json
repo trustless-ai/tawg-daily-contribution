@@ -11372,6 +11372,25 @@
     "updated_at": "2026-09-08T21:50:21.010469Z"
   },
   {
+    "content_sha256": "93d783742febd6dacefde41c26ca8344cddad1f1bc61146195df55093aae93bd",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:61ccb9462b2566350271432b",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:61ccb9462b2566350271432b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-04T00:15:17.662797Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#70 mutation-survival: observation control, all-probe inventories, and refutation over absence](https://github.com/trustless-ai/recompute-kit/pull/70)\nNew commits from [TMerlini](https://github.com/TMerlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-04T00:15:17.662797Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:61f40cbce96ab87e339abf8c",
