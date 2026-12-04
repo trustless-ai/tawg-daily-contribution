@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:b25bbe88cbde28184d09a71b",
-    "kind": "pr_opened",
-    "number": 105,
-    "occurred_at": "2026-12-04T12:19:26Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "README: catch up with main (MCP tool count, eas/precedence, receipt converters)"
-  }
-]
+[]
