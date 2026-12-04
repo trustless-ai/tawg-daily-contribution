@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:8b8d8d71637cf4592b350535",
+    "kind": "pr_merged",
+    "number": 102,
+    "occurred_at": "2026-12-04T00:02:05Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Merge main into #70 (and #17 beneath it) so the stack gets real CI"
+  },
+  {
+    "author_login": "TMerlini",
+    "event_id": "github-announcement:pr_updated:61ccb9462b2566350271432b",
+    "kind": "pr_updated",
+    "number": 70,
+    "occurred_at": "2026-12-04T00:02:07Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "mutation-survival: observation control, all-probe inventories, and refutation over absence"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:f49b6d86d1ec374a50aff076",
+    "kind": "pr_updated",
+    "number": 99,
+    "occurred_at": "2026-12-04T00:09:16Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "mutation-survival: attribute kills to this run, observe content not metadata (#17, #70)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:8cc87f0e926f40b32cccc7e2",
+    "kind": "pr_merged",
+    "number": 103,
+    "occurred_at": "2026-12-04T00:14:59Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Merge main into #81 (fix/documented-identifier-sweep) so #100 gets real CI"
+  },
+  {
+    "author_login": "TMerlini",
+    "event_id": "github-announcement:pr_updated:0778842598c30a9c05375377",
+    "kind": "pr_updated",
+    "number": 81,
+    "occurred_at": "2026-12-04T00:15:01Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "tools: account for every hash and address quoted in a .md"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:257c32b19ad5d26e9397abc5",
+    "kind": "pr_updated",
+    "number": 100,
+    "occurred_at": "2026-12-04T00:15:29Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)"
+  }
+]

@@ -2,7 +2,7 @@
   "initialized_at": "2026-08-29T15:45:00Z",
   "repositories": [
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/.github",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/FlashProve",
       "initialized_at": "2026-11-04T17:00:29.136107Z",
       "issue_numbers": [],
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/agent-contracts-examples",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/agent-ercs",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/agent-sdk",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -206,7 +206,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/ccip-router",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -324,21 +324,21 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/collapsed-state-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/composed-attestation-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/cross-reference-console",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -388,14 +388,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/eip7702-rescue",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/flashprove-onchain-verifier",
       "initialized_at": "2026-11-06T00:35:11.777930Z",
       "issue_numbers": [],
@@ -533,7 +533,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/observation-conditions-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -542,14 +542,14 @@
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/pq-agent-binding",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/primitives",
       "initialized_at": "2026-09-03T20:45:07.910077Z",
       "issue_numbers": [],
@@ -567,7 +567,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/recompute-kit",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -992,13 +992,13 @@
         },
         {
           "author_login": "TMerlini",
-          "head_sha": "33c00027aefe91975bac247e25e2ee754808d2b7",
+          "head_sha": "9f41eac8ef4d572efc159938bc6b65a0b1819e19",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 70,
           "state": "open",
           "title": "mutation-survival: observation control, all-probe inventories, and refutation over absence",
-          "updated_at": "2026-10-14T12:56:47Z"
+          "updated_at": "2026-12-04T00:02:07Z"
         },
         {
           "author_login": "zexoverz",
@@ -1062,13 +1062,13 @@
         },
         {
           "author_login": "TMerlini",
-          "head_sha": "83afb9882458c073fd23b1aa0a674c8bd88b5063",
+          "head_sha": "9c8fe03027e6bb26531ada7ba4ea102d85dd842e",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 81,
           "state": "open",
           "title": "tools: account for every hash and address quoted in a .md",
-          "updated_at": "2026-11-03T23:04:12Z"
+          "updated_at": "2026-12-04T00:15:01Z"
         },
         {
           "author_login": "babyblueviper1",
@@ -1232,28 +1232,58 @@
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "77e14eed36038021661d7cd76a1fe021e0cdc529",
+          "head_sha": "a237a83dacf88c1fb3934673884e39c50c9cb6bf",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 99,
           "state": "open",
           "title": "mutation-survival: attribute kills to this run, observe content not metadata (#17, #70)",
-          "updated_at": "2026-12-03T23:42:18Z"
+          "updated_at": "2026-12-04T00:09:16Z"
         },
         {
           "author_login": "Echo-Merlini",
-          "head_sha": "4c5ee3e2d99a3744d5b308a9644be4480d523a75",
+          "head_sha": "f10a65fb26d4e8466efef672ca57953add1a4fbf",
           "merge_commit_sha": null,
           "merged_at": null,
           "number": 100,
           "state": "open",
           "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)",
-          "updated_at": "2026-12-03T23:42:20Z"
+          "updated_at": "2026-12-04T00:15:29Z"
+        },
+        {
+          "author_login": "Echo-Merlini",
+          "head_sha": "7a4565ebfa02acbdd6ac628926440bd12aa1d0aa",
+          "merge_commit_sha": null,
+          "merged_at": null,
+          "number": 101,
+          "state": "closed",
+          "title": "Merge main into #17 (feat/mutation-survival-gate) so the stack gets real CI",
+          "updated_at": "2026-12-04T00:10:35Z"
+        },
+        {
+          "author_login": "Echo-Merlini",
+          "head_sha": "17ccdbffd4db2b5b03532b5fdefc293bcd06e0fb",
+          "merge_commit_sha": "17ccdbffd4db2b5b03532b5fdefc293bcd06e0fb",
+          "merged_at": "2026-12-04T00:02:05Z",
+          "number": 102,
+          "state": "merged",
+          "title": "Merge main into #70 (and #17 beneath it) so the stack gets real CI",
+          "updated_at": "2026-12-04T00:02:05Z"
+        },
+        {
+          "author_login": "Echo-Merlini",
+          "head_sha": "8f176a61d623565cfa899d2b51a05419da1a2064",
+          "merge_commit_sha": "8f176a61d623565cfa899d2b51a05419da1a2064",
+          "merged_at": "2026-12-04T00:14:59Z",
+          "number": 103,
+          "state": "merged",
+          "title": "Merge main into #81 (fix/documented-identifier-sweep) so #100 gets real CI",
+          "updated_at": "2026-12-04T00:14:59Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/recompute-lens",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1271,7 +1301,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/semantic-abi",
       "initialized_at": "2026-09-05T13:50:18.716472Z",
       "issue_numbers": [],
@@ -1359,7 +1389,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/tawg-daily-contribution",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1567,14 +1597,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/trustless-agent-substrate",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/trustless-ai-landing",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1702,7 +1732,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/verifiable-execution-claim-authorization",
       "initialized_at": "2026-10-21T22:10:18.061702Z",
       "issue_numbers": [],
@@ -1800,14 +1830,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/verify-layer",
       "initialized_at": "2026-09-03T15:10:15.931759Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/wyriwe-signing",
       "initialized_at": "2026-10-30T14:46:59.871185Z",
       "issue_numbers": [
@@ -1827,7 +1857,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-03T23:45:09.652407Z",
+      "checked_at": "2026-12-04T00:15:17.662797Z",
       "full_name": "trustless-ai/zkIE",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
