@@ -1,15 +1,5 @@
 [
   {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_merged:8cc87f0e926f40b32cccc7e2",
-    "kind": "pr_merged",
-    "number": 103,
-    "occurred_at": "2026-12-04T00:14:59Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Merge main into #81 (fix/documented-identifier-sweep) so #100 gets real CI"
-  },
-  {
     "author_login": "TMerlini",
     "event_id": "github-announcement:pr_updated:0778842598c30a9c05375377",
     "kind": "pr_updated",
