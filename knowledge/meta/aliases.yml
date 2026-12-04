@@ -89,6 +89,12 @@ people:
     display_names:
     - Jinx | @thepoktopus
     handles: {}
+  lan:
+    display_names:
+    - Lan
+    handles:
+      telegram:
+      - krasn108
   logan-verdict:
     display_names:
     - Logan Verdict
