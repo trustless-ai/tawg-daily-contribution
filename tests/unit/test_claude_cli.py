@@ -69,6 +69,46 @@ async def test_cli_classifies_errors_without_exposing_backend_output(
 
 
 @pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("stderr", "kind"),
+    [
+        (b"authentication error secret-token", "auth"),
+        (b"insufficient credit secret-token", "credit"),
+        (b"budget exceeded secret-token", "budget"),
+        (b"[claude-code:unrecognized_model] secret-token", "model_unrecognized"),
+        (b"schema validation failed secret-token", "schema"),
+        (b"tool_use failed secret-token", "tool_use"),
+        (b"rate limit secret-token", "rate_limit"),
+        (b"network connection failed secret-token", "network"),
+        (b"request timed out secret-token", "timeout"),
+        (b"unknown problem secret-token", "other"),
+        (b"", "other"),
+        (b"\n  \nunknown secret-token\nauthentication error", "other"),
+    ],
+)
+async def test_cli_stderr_diagnostics_are_classified_and_private(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str], stderr: bytes, kind: str
+) -> None:
+    class ErrorRunner(CapturingRunner):
+        async def run(self, **kwargs):
+            return CompletedProcess(1, b"secret-stdout", stderr)
+
+    cli = ClaudeCli(root=ROOT, runner=ErrorRunner({}), runtime_root=tmp_path)
+    with pytest.raises(ClaudeCliError) as caught:
+        await cli.run(
+            job_type="route", context_pack="{}", operation_id="test", max_budget_usd="0.1"
+        )
+
+    output = capsys.readouterr()
+    assert caught.value.kind == kind
+    assert f"stderr_kind={kind}" in output.out
+    assert "returncode=1" in output.out
+    assert f"stderr_bytes={len(stderr)}" in output.out
+    assert "stdout_bytes=13" in output.out
+    assert "secret" not in output.out + output.err + str(caught.value)
+
+
+@pytest.mark.asyncio
 async def test_process_timeout_terminates_the_cli_process_group(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
