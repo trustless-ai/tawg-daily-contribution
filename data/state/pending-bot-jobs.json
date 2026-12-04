@@ -20997,7 +20997,7 @@
     "welcome_target_record_id": null
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "classified_route": "knowledge_question",
     "created_at": "2026-12-04T10:35:15.819648Z",
     "job_id": "reply:tg:tawg:7109",
@@ -21017,10 +21017,10 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": "reply_knowledge_citation_missing",
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "pending",
+    "status": "cancelled",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:7109",
-    "updated_at": "2026-12-04T10:40:20.426652Z",
+    "updated_at": "2026-12-04T10:41:08.478430Z",
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
