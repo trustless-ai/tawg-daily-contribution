@@ -111,6 +111,17 @@
   },
   {
     "bucket": "normative_spec",
+    "erc_number": 8288,
+    "first_observed_at": "2026-12-04T10:35:15.819648Z",
+    "gap_key": "gap:erc-8288:status:normative_spec:unregistered",
+    "intent": "status",
+    "last_observed_at": "2026-12-04T10:35:15.819648Z",
+    "safe_error_code": "unregistered_source",
+    "schema_version": "tawg.knowledge-gap.v1",
+    "source_key": null
+  },
+  {
+    "bucket": "normative_spec",
     "erc_number": 8299,
     "first_observed_at": "2026-08-23T06:55:28.909924Z",
     "gap_key": "gap:erc-8299:implementation:normative_spec:unregistered",
