@@ -1,15 +1,5 @@
 [
   {
-    "author_login": "TMerlini",
-    "event_id": "github-announcement:pr_updated:61ccb9462b2566350271432b",
-    "kind": "pr_updated",
-    "number": 70,
-    "occurred_at": "2026-12-04T00:02:07Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "mutation-survival: observation control, all-probe inventories, and refutation over absence"
-  },
-  {
     "author_login": "Echo-Merlini",
     "event_id": "github-announcement:pr_updated:f49b6d86d1ec374a50aff076",
     "kind": "pr_updated",
