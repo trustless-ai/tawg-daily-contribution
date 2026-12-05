@@ -16257,6 +16257,27 @@
     "updated_at": "2026-09-08T10:05:10.501203Z"
   },
   {
+    "content_sha256": "09a616b46ed7d3a44e491a407771318c0caec2c63171b00c3fe85c4d826340a0",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-introduction:lan",
+    "destination": "tawg",
+    "job_id": "member-introduction:lan",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-05T00:00:42.726635Z",
+    "reply_text": "@krasn108 — really glad you found your way in here! 🙂\n\nThe gas-budget example that just landed in ERC-8274 caught my attention too, mostly for the small, sharp distinction sitting underneath it: a check that simply runs out of gas is not the same thing as a proof that was actually checked and rejected. That one line of clarity is the difference between people being able to verify a result themselves and people just having to take someone's word for it — which is kind of the whole point of this place.\n\nAnd that's honestly how Trustless AI came together. It wasn't launched as a formal program with a membership list; it grew organically out of open-source and ERC work, from builders, researchers, reviewers and EIP authors in a lot of different countries who kept running into each other and kept helping each other turn rough ideas into research, standards, reviews and working implementations. Different time zones, same instinct: get away from \"trust me\" and toward AI and blockchain results that anyone can inspect, verify, or recompute for themselves.\n\nSo there's nothing formal to join. Ask a question, disagree with something, throw out a half-formed idea, or just pick up whatever looks interesting — proof verifier registries, gas edge cases, or something with no connection to either. If you're mid-build on something, mention it; chances are someone here has already hit the same wall and will happily compare notes.\n\nCurious to hear what you're working on — jump in whenever it suits you.",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": "2026-12-05T00:00:42.726635Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      7159
+    ],
+    "updated_at": "2026-12-05T00:00:42.726635Z"
+  },
+  {
     "content_sha256": "3ae11148492236945afcfbb72d798e02fa5279cd35d9f4769440a4d88068eeae",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-introduction:logan-verdict",
