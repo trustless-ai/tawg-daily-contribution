@@ -4658,6 +4658,25 @@
     "updated_at": "2026-12-02T00:15:11.546983Z"
   },
   {
+    "content_sha256": "fed50d8b91ae5d9ecb9a926a2e184f23d9364ee7a58c35a5da73a4a38622d64d",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:a22b5bcc3f818d206a187eca",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:a22b5bcc3f818d206a187eca",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-05T16:50:20.504445Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#30 chore: remove the proactive busy-question easter egg](https://github.com/trustless-ai/tawg-daily-contribution/pull/30)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-05T16:50:20.504445Z"
+  },
+  {
     "content_sha256": "9c875c6536664b3830f3cb2cce6dba78089e803de06b7be446af976dafe33050",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:a3fb82a4cc50b7ec5236885e",
