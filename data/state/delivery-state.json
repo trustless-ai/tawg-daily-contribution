@@ -6695,6 +6695,25 @@
     "updated_at": "2026-09-16T22:25:11.581109Z"
   },
   {
+    "content_sha256": "2aec3fe2bf922af21397ec8e63a4b4318543fca0e3ab5d1769b1d2d4ebd47446",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:35fbd783a43fc553ef268d21",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:35fbd783a43fc553ef268d21",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-05T20:05:17.100080Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-sdk](https://github.com/trustless-ai/agent-sdk)\n[#30 fix\\(erc8301\\): sync clients, recompute, and testkit mock with operationId ABI](https://github.com/trustless-ai/agent-sdk/pull/30)\nOpened by [ThoughtProof](https://github.com/ThoughtProof)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-05T20:05:17.100080Z"
+  },
+  {
     "content_sha256": "2a045c3e1065f46e2a12b719bfb99f9f10a725e6e250a1adcd9acabc6801ac4c",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:36a1954a1cd5e5b61fdbcf8b",
