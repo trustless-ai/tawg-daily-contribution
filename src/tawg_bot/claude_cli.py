@@ -206,9 +206,16 @@ class ClaudeCli:
         finally:
             policy_path.unlink(missing_ok=True)
         if completed.returncode != 0:
+            stderr_kind = self._stderr_error_kind(completed.stderr)
+            print(
+                "tawg_event=claude_cli_process_failed "
+                f"returncode={completed.returncode} stderr_kind={stderr_kind} "
+                f"stderr_bytes={len(completed.stderr)} stdout_bytes={len(completed.stdout)}",
+                flush=True,
+            )
             raise ClaudeCliError(
                 f"Claude Code failed with exit status {completed.returncode}",
-                kind=self._process_error_kind(completed.stdout),
+                kind=self._process_error_kind(completed.stdout, completed.stderr),
             )
         if len(completed.stdout) > self._MAX_OUTPUT_BYTES:
             raise ClaudeCliError("Claude Code output exceeded its size limit")
@@ -252,7 +259,36 @@ class ClaudeCli:
         return sanitized
 
     @staticmethod
-    def _process_error_kind(stdout: bytes) -> str | None:
+    def _stderr_error_kind(stderr: bytes) -> str:
+        # Only inspect the first nonempty line and return fixed labels, never its content.
+        line = next((line.strip().lower() for line in stderr.splitlines() if line.strip()), b"")
+        categories = (
+            ("auth", (b"authentication", b"unauthorized", b"invalid api key", b"http 401")),
+            ("credit", (b"insufficient credit", b"insufficient balance", b"http 402")),
+            ("budget", (b"budget",)),
+            (
+                "model_unrecognized",
+                (
+                    b"unrecognized_model", b"unrecognized model",
+                    b"model not found", b"invalid model",
+                ),
+            ),
+            ("schema", (b"schema",)),
+            ("tool_use", (b"tool_use", b"tool use")),
+            ("rate_limit", (b"rate limit", b"rate_limit", b"http 429")),
+            ("network", (b"network", b"connection", b"dns", b"econnreset", b"econnrefused")),
+            ("timeout", (b"timeout", b"timed out")),
+        )
+        return next(
+            (kind for kind, markers in categories if any(m in line for m in markers)), "other"
+        )
+
+    @staticmethod
+    def _process_error_kind(stdout: bytes, stderr: bytes) -> str:
+        return ClaudeCli._stdout_error_kind(stdout) or ClaudeCli._stderr_error_kind(stderr)
+
+    @staticmethod
+    def _stdout_error_kind(stdout: bytes) -> str | None:
         # The CLI often reports API errors in stdout, which may contain secrets or
         # untrusted prompt data. Only persist fixed categories, never the text.
         if len(stdout) > ClaudeCli._MAX_OUTPUT_BYTES:
