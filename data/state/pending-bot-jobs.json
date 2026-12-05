@@ -21870,5 +21870,39 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-05T00:26:40.119474Z",
+    "job_id": "reply:tg:tawg:7160",
+    "message_thread_id": 7034,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:1896",
+      "tg:tawg:2398",
+      "tg:tawg:2655",
+      "tg:tawg:4711"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Short answer: yes — max(signed date, anchor time) is better than discarding the holder date in the late case. It separates when the holder says the key stops governing from when the world can prove that statement, and makes the verdict depend on the later of the two. That's the right split.\n\nWhy it holds up:\n\n- Early anchor: the binding is provable, but the cutover waits for the declared date. The holder gets exactly the schedule it asked for.\n- Late anchor: the cutover becomes the anchor — the first moment a third party could establish that the binding existed. Artifacts before that are untouched, so nothing is re-judged retroactively, and the statement doesn't need re-signing just because inclusion was delayed. Re-signing would change the committed statement and put signature timing back into the verdict, which is exactly what anchor-time governance is there to prevent [tg:tawg:1896].\n- It satisfies the time-T test in the direction that matters: a verdict at T uses only bindings that were provable by T, so one landing later can't rewrite T [tg:tawg:2398].\n\nConcretely I'd write it as: a binding that carries a holder date commits S inside the preimage both keys sign; call its earliest verified anchor A. Its stop is D = max(S, A). For an artifact anchored at T, the old key is out of force under that binding when T ≥ D. The verifier cutoff V stays separate and local, so acceptance runs while T < min(V, D) — the holder date can only tighten relative to V, never push past it. Early anchor gives D = S; late anchor gives D = A. The S→A window stays under the old key; that's not a defect of the rule, it's the only answer consistent with anchor-time governance, because before A no verifier could establish the binding existed. Nor does it hand the holder a new lever: a late anchor gains nothing over declaring the cutoff at the moment of anchoring.\n\nTwo conditions, or you're back to the v0 issue where the anchor time moves the verdict without being part of what was committed: S has to be a declared cutoff inside the signed statement, not reconstructed from signature timestamps, and A has to come from the verified anchor inclusion rather than a stored, mutable row field — otherwise the same leaf and anchor proof can still produce different verdicts depending on storage state [tg:tawg:2655]. Define A as the earliest valid inclusion, and pin the grain and the inclusive/exclusive boundary on both sides so every resolver computes the same comparison.\n\nOne loose end worth pinning down: successive bindings. If the resolver takes the latest eligible binding, a later binding with a later declared date can move the holder cutoff back and revive the old key even after an earlier anchored binding had retired it — useful for correcting a bad date, dangerous if the earlier cutoff was already relied on. If that's not intended, accumulate the cutoff as a minimum over bindings anchored at or before T instead of reading it off the latest one: the holder can tighten, never loosen. Either policy is defensible; the resolver just needs to say which one it implements.\n\nAnd wherever the binding is consumed as consent for an irreversible step, evaluate the cutoff on that event path, atomically with the use — a periodic \"still in force\" check can't stand in [tg:tawg:4711].\n\nLast thing: if the holder's real worry is compromise, the binding is the wrong tool for the S→A gap. That's a revocation, forward-acting from its own anchor. An anchor can prove when a binding became publicly checkable; it can't manufacture an earlier effective date. 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 7160,
+    "routed_at": "2026-12-05T00:26:40.119474Z",
+    "router_context_scope": "erc",
+    "router_context_sha256": "55706e3edf2b370497123b9c5504de5f2c6e08de086b399fe69ced842ca81607",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "message_candidate",
+    "trigger_record_id": "tg:tawg:7160",
+    "updated_at": "2026-12-05T00:26:40.119474Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
