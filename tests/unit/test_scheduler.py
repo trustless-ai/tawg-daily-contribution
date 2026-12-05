@@ -49,10 +49,6 @@ class Pipeline:
     async def telegram_delivery(self) -> None:
         await self._event("delivery")
 
-    async def maybe_ask_busy_question(self, now: datetime) -> None:
-        del now
-        await self._event("busy_question")
-
 
 def scheduler(root: Path, pipeline: Pipeline, success: LayerSuccess) -> Scheduler:
     state = root / "data/state"
@@ -111,7 +107,6 @@ async def test_daily_tick_prioritizes_current_daily_over_deferred_heavy_work(
         "validate",
         "daily",
         "repo_publish",
-        "busy_question",
         "delivery",
     ]
 
@@ -134,7 +129,6 @@ async def test_failed_source_is_logged_safely_and_later_work_continues(
         "telegram",
         "source_check",
         "repo_publish",
-        "busy_question",
         "delivery",
     ]
     captured = capsys.readouterr().out
@@ -184,7 +178,6 @@ async def test_failed_daily_stays_retryable_but_replies_can_still_deliver(
         "validate",
         "daily",
         "repo_publish",
-        "busy_question",
         "delivery",
     ]
 
@@ -203,7 +196,6 @@ async def test_l2_and_l3_runs_each_do_only_their_bounded_heavy_phase(tmp_path: P
         "telegram",
         "source_check",
         "repo_publish",
-        "busy_question",
         "delivery",
     ]
 
@@ -219,7 +211,6 @@ async def test_l2_and_l3_runs_each_do_only_their_bounded_heavy_phase(tmp_path: P
         "knowledge",
         "validate",
         "repo_publish",
-        "busy_question",
         "delivery",
     ]
 
@@ -242,7 +233,7 @@ async def test_observe_only_keeps_daily_window_retryable(tmp_path: Path) -> None
     [
         (
             LayerSuccess(l1=NOW, l2=NOW, l3=NOW, l4=NOW),
-            ["repo_publish", "busy_question", "delivery"],
+            ["repo_publish", "delivery"],
         ),
         (
             LayerSuccess(
@@ -251,7 +242,7 @@ async def test_observe_only_keeps_daily_window_retryable(tmp_path: Path) -> None
                 l3=NOW,
                 l4=NOW,
             ),
-            ["source_check", "repo_publish", "busy_question", "delivery"],
+            ["source_check", "repo_publish", "delivery"],
         ),
         (
             LayerSuccess(
@@ -260,7 +251,7 @@ async def test_observe_only_keeps_daily_window_retryable(tmp_path: Path) -> None
                 l3=NOW - timedelta(hours=2, seconds=1),
                 l4=NOW,
             ),
-            ["knowledge", "validate", "repo_publish", "busy_question", "delivery"],
+            ["knowledge", "validate", "repo_publish", "delivery"],
         ),
         (
             LayerSuccess(
@@ -269,7 +260,7 @@ async def test_observe_only_keeps_daily_window_retryable(tmp_path: Path) -> None
                 l3=NOW,
                 l4=datetime(2026, 8, 22, 23, tzinfo=UTC),
             ),
-            ["validate", "daily", "repo_publish", "busy_question", "delivery"],
+            ["validate", "daily", "repo_publish", "delivery"],
         ),
     ],
 )
