@@ -1278,5 +1278,24 @@
       6955
     ],
     "updated_at": "2026-12-02T15:15:58.835282Z"
+  },
+  {
+    "content_sha256": "dc772c6ef21a8291632b3031f75f577841457c0a4e10aef2d680ff753a5a36a4",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:8750877254:tg:tawg:7218",
+    "destination": "tawg",
+    "job_id": "reply:8750877254:tg:tawg:7218",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-05T16:18:50.548851Z",
+    "reply_text": "Good to see you, Merlini 🦾 Noted — and yes, the room's been lively in the best way. Echo's got the thread while you're out: ERC-8535 picked up its number and is drawing a genuinely useful three-outcome conversation with the 8404/RVR crowd, and the 8274 gas-margin fix got independently reproduced and merged. Nothing sitting in your queue that needs you before you're back. Full steam ahead — enjoy the break, we'll keep the lights on.",
+    "reply_to_message_id": 7218,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-05T16:18:50.548851Z"
   }
 ]
