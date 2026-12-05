@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:a22b5bcc3f818d206a187eca",
-    "kind": "pr_merged",
-    "number": 30,
-    "occurred_at": "2026-12-05T16:42:41Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "chore: remove the proactive busy-question easter egg"
-  }
-]
+[]
