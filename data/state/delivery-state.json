@@ -19772,5 +19772,24 @@
       7161
     ],
     "updated_at": "2026-12-05T00:26:40.119474Z"
+  },
+  {
+    "content_sha256": "fc5712262da3edd255f052bdaf18875e4b2d15380e2c9f69dad8b76533b6662a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7218",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7218",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-05T16:18:48.742500Z",
+    "reply_text": "Noted, Merlini 🦾 Good to hear the room is lively while you're away — Echo's holding the day down. I'll keep an eye on the threads and have the notes ready for you when you're back. Full steam ahead.",
+    "reply_to_message_id": 7218,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-05T16:18:48.742500Z"
   }
 ]
