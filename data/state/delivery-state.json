@@ -5204,6 +5204,25 @@
     "updated_at": "2026-10-11T22:40:26.961034Z"
   },
   {
+    "content_sha256": "1e3b1233b67b66bd0e085a5d18ee2c4f033b49e47c5a286479124a2220ff2a7a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:c88d3caec23cad015fdae593",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:c88d3caec23cad015fdae593",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-05T16:50:20.504445Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#29 fix\\(cli\\): classify Claude CLI failures instead of losing stderr](https://github.com/trustless-ai/tawg-daily-contribution/pull/29)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-05T16:50:20.504445Z"
+  },
+  {
     "content_sha256": "23b121f7067697000d438a6f4258b4da6b636639e7963dba5e772f41a527ca93",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:c9dd1bc7fe42191555b4de18",
