@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "babyblueviper1",
-    "event_id": "github-announcement:pr_opened:195aba610233734675df1cf5",
-    "kind": "pr_opened",
-    "number": 14,
-    "occurred_at": "2026-12-06T01:36:58Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "examples: AnchoredAgentVerifier (commitment-ID compare + isAnchored side by side) + forge test CI"
-  }
-]
+[]
