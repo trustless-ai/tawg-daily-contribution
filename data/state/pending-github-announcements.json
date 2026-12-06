@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "zexoverz",
-    "event_id": "github-announcement:pr_opened:c3c51d9e7e1df529093c3565",
-    "kind": "pr_opened",
-    "number": 107,
-    "occurred_at": "2026-12-06T13:51:31Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "conformance: ERC-8301 reply-hash, reply-digest and operation-key vectors"
-  }
-]
+[]
