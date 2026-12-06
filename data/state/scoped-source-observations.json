@@ -175,11 +175,11 @@
     "updated_at": "2026-11-30T16:30:53Z"
   },
   {
-    "metadata_sha256": "feb883c418e6bd91fcf28b3ea2cf7b5163162553f1cd91c02e44c94ade37ae1a",
+    "metadata_sha256": "b4354bba988c8246c4791e1ca097ddfdc378f31adaa0cbda9eef92b40a5464c9",
     "source_key": "magicians-25098",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098",
-    "updated_at": "2026-12-06T19:58:26.940000Z"
+    "updated_at": "2026-12-06T21:53:52.567000Z"
   },
   {
     "metadata_sha256": "4c01602cc5e189b28d0d1d0c33707186a9da4859d0d73a908d59afd6d843800c",
