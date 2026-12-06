@@ -9488,6 +9488,25 @@
     "updated_at": "2026-10-21T00:55:13.364802Z"
   },
   {
+    "content_sha256": "863b2195112df1a1f1a4bbf7e6555cb0cdb76c73d975326396aacc9e708d351a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:14d0616c5596e0d402a92d29",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:14d0616c5596e0d402a92d29",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-06T15:25:14.841095Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#104 docs: how review and credit work here; add CONTRIBUTORS.md](https://github.com/trustless-ai/recompute-kit/pull/104)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-06T15:25:14.841095Z"
+  },
+  {
     "content_sha256": "6bfb89225b9c8c5392677a11ae288612e1ab3ac31589fdde717a6a29be3bc3b4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:1737dc004764faa6f0143647",
