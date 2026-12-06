@@ -4238,6 +4238,25 @@
     "updated_at": "2026-09-06T17:40:14.303109Z"
   },
   {
+    "content_sha256": "41de2d2c18ab322ac3755c3389efae34b07463db315fe6e62b6c88f3c7a1291e",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:8567f8f47b0bd38fd1b69057",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:8567f8f47b0bd38fd1b69057",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-06T17:35:16.355664Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#106 pq-key-binding-v1: R \\< B makes the chain malformed \\(ERC-8373 #2317\\)](https://github.com/trustless-ai/recompute-kit/pull/106)\nCongratulations, [zexoverz](https://github.com/zexoverz)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-06T17:35:16.355664Z"
+  },
+  {
     "content_sha256": "6c8ee10cbaaf29aa5a15211201c6f49093a7aac677297ff1e6ec2b0ae1a2c8e3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:85c1144ea53791c2d327bcd3",
