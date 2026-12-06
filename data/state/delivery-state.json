@@ -19877,5 +19877,24 @@
       7219
     ],
     "updated_at": "2026-12-05T16:18:48.742500Z"
+  },
+  {
+    "content_sha256": "ae084a8699200e18ee0e23dd8831a4f7a1b59d190e70e1ca9749508b03fc4668",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7259",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7259",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-06T01:38:00.617058Z",
+    "reply_text": "Excellent — thanks for pushing #30 through, Jimmy. All five suites green, including Go and Rust, is exactly the confirmation we were waiting on, so ThoughtProof's fix is now on solid footing.\n\nThe workflow change sounds like the right call too: auto-running fork PRs unless someone is new to GitHub *and* new to the repo keeps CI bounded without putting hurdles in front of first-time contributors. Might be worth a short note in the contributing docs so people know what to expect — but otherwise, clean fix.",
+    "reply_to_message_id": 7259,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-06T01:38:00.617058Z"
   }
 ]
