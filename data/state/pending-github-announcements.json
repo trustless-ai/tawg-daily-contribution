@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "author_login": "zexoverz",
+    "event_id": "github-announcement:pr_opened:f9f128fdc379661555d8c08f",
+    "kind": "pr_opened",
+    "number": 106,
+    "occurred_at": "2026-12-06T13:51:02Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "pq-key-binding-v1: R < B makes the chain malformed (ERC-8373 #2317)"
+  },
+  {
+    "author_login": "zexoverz",
+    "event_id": "github-announcement:pr_opened:66f6995d1ab3b4a90bf45226",
+    "kind": "pr_opened",
+    "number": 25,
+    "occurred_at": "2026-12-06T13:51:26Z",
+    "repository": "trustless-ai/agent-ercs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Sync ERC-8301 with the merged Draft (RunStatus.NotFound, replyDigest)"
+  },
+  {
+    "author_login": "zexoverz",
+    "event_id": "github-announcement:pr_opened:c3c51d9e7e1df529093c3565",
+    "kind": "pr_opened",
+    "number": 107,
+    "occurred_at": "2026-12-06T13:51:31Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: ERC-8301 reply-hash, reply-digest and operation-key vectors"
+  }
+]

@@ -2,7 +2,7 @@
   "initialized_at": "2026-08-29T15:45:00Z",
   "repositories": [
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/.github",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/FlashProve",
       "initialized_at": "2026-11-04T17:00:29.136107Z",
       "issue_numbers": [],
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/agent-contracts-examples",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/agent-ercs",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -152,11 +152,21 @@
           "state": "merged",
           "title": "docs(erc8281): sync with the merged Draft (CC0 header, README)",
           "updated_at": "2026-12-02T11:41:39Z"
+        },
+        {
+          "author_login": "zexoverz",
+          "head_sha": "fa0ffe9f380c44b03ef86eb59f8b0d08668a0bc3",
+          "merge_commit_sha": null,
+          "merged_at": null,
+          "number": 25,
+          "state": "open",
+          "title": "Sync ERC-8301 with the merged Draft (RunStatus.NotFound, replyDigest)",
+          "updated_at": "2026-12-06T13:51:26Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/agent-sdk",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -211,12 +221,12 @@
           "number": 30,
           "state": "open",
           "title": "fix(erc8301): sync clients, recompute, and testkit mock with operationId ABI",
-          "updated_at": "2026-12-06T13:18:05Z"
+          "updated_at": "2026-12-06T13:52:27Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/ccip-router",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -329,26 +339,26 @@
           "number": 17,
           "state": "open",
           "title": "docs: stop labelling the ERC-8263 anchor path as ERC-8281",
-          "updated_at": "2026-12-02T11:31:14Z"
+          "updated_at": "2026-12-06T13:52:44Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/collapsed-state-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/composed-attestation-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/cross-reference-console",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -398,14 +408,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/eip7702-rescue",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/flashprove-onchain-verifier",
       "initialized_at": "2026-11-06T00:35:11.777930Z",
       "issue_numbers": [],
@@ -548,12 +558,12 @@
           "number": 14,
           "state": "open",
           "title": "examples: AnchoredAgentVerifier (commitment-ID compare + isAnchored side by side) + forge test CI",
-          "updated_at": "2026-12-06T01:36:58Z"
+          "updated_at": "2026-12-06T13:52:42Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/observation-conditions-note",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -562,14 +572,14 @@
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/pq-agent-binding",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/primitives",
       "initialized_at": "2026-09-03T20:45:07.910077Z",
       "issue_numbers": [],
@@ -582,12 +592,12 @@
           "number": 1,
           "state": "open",
           "title": "fix: distinguish recipe packages from runner declarations",
-          "updated_at": "2026-10-02T02:28:20Z"
+          "updated_at": "2026-12-06T13:52:48Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/recompute-kit",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -1088,7 +1098,7 @@
           "number": 81,
           "state": "open",
           "title": "tools: account for every hash and address quoted in a .md",
-          "updated_at": "2026-12-04T00:15:01Z"
+          "updated_at": "2026-12-06T13:52:37Z"
         },
         {
           "author_login": "babyblueviper1",
@@ -1168,7 +1178,7 @@
           "number": 89,
           "state": "open",
           "title": "Harden CI and container (pin actions, lockfile, non-root)",
-          "updated_at": "2026-12-03T23:23:51Z"
+          "updated_at": "2026-12-06T13:52:29Z"
         },
         {
           "author_login": "Echo-Merlini",
@@ -1258,7 +1268,7 @@
           "number": 99,
           "state": "open",
           "title": "mutation-survival: attribute kills to this run, observe content not metadata (#17, #70)",
-          "updated_at": "2026-12-04T12:32:40Z"
+          "updated_at": "2026-12-06T13:52:32Z"
         },
         {
           "author_login": "Echo-Merlini",
@@ -1268,7 +1278,7 @@
           "number": 100,
           "state": "open",
           "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)",
-          "updated_at": "2026-12-04T09:56:30Z"
+          "updated_at": "2026-12-06T13:52:34Z"
         },
         {
           "author_login": "Echo-Merlini",
@@ -1308,7 +1318,7 @@
           "number": 104,
           "state": "open",
           "title": "docs: how review and credit work here; add CONTRIBUTORS.md",
-          "updated_at": "2026-12-04T12:19:22Z"
+          "updated_at": "2026-12-06T13:52:39Z"
         },
         {
           "author_login": "Echo-Merlini",
@@ -1319,11 +1329,31 @@
           "state": "merged",
           "title": "README: catch up with main (MCP tool count, eas/precedence, receipt converters)",
           "updated_at": "2026-12-04T12:45:13Z"
+        },
+        {
+          "author_login": "zexoverz",
+          "head_sha": "bf36d367fa65a5331a80a73e22786bee9bd0c372",
+          "merge_commit_sha": null,
+          "merged_at": null,
+          "number": 106,
+          "state": "open",
+          "title": "pq-key-binding-v1: R < B makes the chain malformed (ERC-8373 #2317)",
+          "updated_at": "2026-12-06T14:19:52Z"
+        },
+        {
+          "author_login": "zexoverz",
+          "head_sha": "c8fec44613c581a714c4f5f1f4dc19edfa9c41bb",
+          "merge_commit_sha": null,
+          "merged_at": null,
+          "number": 107,
+          "state": "open",
+          "title": "conformance: ERC-8301 reply-hash, reply-digest and operation-key vectors",
+          "updated_at": "2026-12-06T13:51:31Z"
         }
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/recompute-lens",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1341,7 +1371,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/semantic-abi",
       "initialized_at": "2026-09-05T13:50:18.716472Z",
       "issue_numbers": [],
@@ -1429,7 +1459,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/tawg-daily-contribution",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1657,14 +1687,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/trustless-agent-substrate",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/trustless-ai-landing",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [],
@@ -1792,7 +1822,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/verifiable-execution-claim-authorization",
       "initialized_at": "2026-10-21T22:10:18.061702Z",
       "issue_numbers": [],
@@ -1890,14 +1920,14 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/verify-layer",
       "initialized_at": "2026-09-03T15:10:15.931759Z",
       "issue_numbers": [],
       "pulls": []
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/wyriwe-signing",
       "initialized_at": "2026-10-30T14:46:59.871185Z",
       "issue_numbers": [
@@ -1917,7 +1947,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-06T13:45:17.759640Z",
+      "checked_at": "2026-12-06T14:20:16.887462Z",
       "full_name": "trustless-ai/zkIE",
       "initialized_at": "2026-08-29T15:45:00Z",
       "issue_numbers": [
@@ -2270,7 +2300,7 @@
           "number": 43,
           "state": "open",
           "title": "[perf] Gemma3 horizontal batch-opening benchmark probe",
-          "updated_at": "2026-10-27T15:49:48Z"
+          "updated_at": "2026-12-06T13:52:46Z"
         },
         {
           "author_login": "JimmyShi22",
