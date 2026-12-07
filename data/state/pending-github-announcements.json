@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "zexoverz",
-    "event_id": "github-announcement:pr_merged:6eab678562f5bd6a2ccb0a6b",
-    "kind": "pr_merged",
-    "number": 25,
-    "occurred_at": "2026-12-07T14:27:33Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Sync ERC-8301 with the merged Draft (RunStatus.NotFound, replyDigest)"
-  }
-]
+[]
