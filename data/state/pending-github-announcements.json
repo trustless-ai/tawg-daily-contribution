@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:f85ac10604fa676a8dcae5db",
+    "kind": "pr_merged",
+    "number": 100,
+    "occurred_at": "2026-12-07T20:51:11Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)"
+  },
+  {
+    "author_login": "TMerlini",
+    "event_id": "github-announcement:pr_merged:84f911bb1e6da181d8d5a86d",
+    "kind": "pr_merged",
+    "number": 81,
+    "occurred_at": "2026-12-07T20:54:21Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "tools: account for every hash and address quoted in a .md"
+  }
+]
