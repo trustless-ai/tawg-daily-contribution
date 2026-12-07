@@ -10700,6 +10700,25 @@
     "updated_at": "2026-11-04T01:15:16.630216Z"
   },
   {
+    "content_sha256": "18a28f8c8343dd06966e92a152d39e2dc28bd70326654fded9ff20619d7a697a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:3d9b114e6d7e83c909c1cca2",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:3d9b114e6d7e83c909c1cca2",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T18:00:34.243390Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#89 Harden CI and container \\(pin actions, lockfile, non-root\\)](https://github.com/trustless-ai/recompute-kit/pull/89)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T18:00:34.243390Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:3e15206b4e6e078da82e1551",
