@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:d7f7ffc862f3477d4fc00d1a",
+    "kind": "pr_merged",
+    "number": 89,
+    "occurred_at": "2026-12-07T20:46:22Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Harden CI and container (pin actions, lockfile, non-root)"
+  }
+]
