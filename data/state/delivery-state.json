@@ -20381,5 +20381,24 @@
       7404
     ],
     "updated_at": "2026-12-07T14:45:56.094506Z"
+  },
+  {
+    "content_sha256": "917b7af98730bba5a6f18ee74406fc53937be2ed3921bf799cb465ee190deab4",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7412",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7412",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-07T15:49:35.577846Z",
+    "reply_text": "Thanks Tiago — noted on the #2330 D5 pass at 9fb2435: 134/134 on decision and evidence across the eight evidence-bearing files, with 29 refuted and 1 unverifiable in scope.\n\nThe scoping catch is right. Read against the shapes:\n- pre_baseline at or after the cutoff, authority_revoked, and the empty chain are outside in_force, so the prefixed sentence no longer reaches them; they stay refuted under the first sentence.\n- an in_force artifact before the cutoff is outside \"at or after the cutoff\", so it stays admitted as verified.\n- the present-but-unchecked companion that is unverifiable today still sits inside that scope, so the sentence still covers it.\n\nNo frozen expectation moves, so it stays a clarification of what the vectors already pin, not a D4 change. Re-pinning once the head carries the wording, then publishing, reads like the right order. Nothing blocking from this side.",
+    "reply_to_message_id": 7412,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T15:49:35.577846Z"
   }
 ]
