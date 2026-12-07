@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:c13ba6c3071f6aa1eb0a88bb",
+    "kind": "pr_updated",
+    "number": 89,
+    "occurred_at": "2026-12-07T12:42:37Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Harden CI and container (pin actions, lockfile, non-root)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_updated:b41ad043d35448865643a66a",
+    "kind": "pr_updated",
+    "number": 100,
+    "occurred_at": "2026-12-07T12:44:24Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "documented identifiers: PINNED requires a substitution control, not membership (#81)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_merged:87f818b9a4c43d7364b2d152",
+    "kind": "pr_merged",
+    "number": 104,
+    "occurred_at": "2026-12-07T12:48:43Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: how review and credit work here; add CONTRIBUTORS.md"
+  }
+]
