@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_merged:87f818b9a4c43d7364b2d152",
-    "kind": "pr_merged",
-    "number": 104,
-    "occurred_at": "2026-12-07T12:48:43Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: how review and credit work here; add CONTRIBUTORS.md"
-  }
-]
+[]
