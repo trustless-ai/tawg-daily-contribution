@@ -4259,6 +4259,25 @@
     "updated_at": "2026-09-13T13:50:11.231323Z"
   },
   {
+    "content_sha256": "ff2637fb9119b286df3043b7fbc3a8ec742a317a7d1d086ce79e93cb8f307bd1",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:84f911bb1e6da181d8d5a86d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:84f911bb1e6da181d8d5a86d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T21:25:16.635578Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#81 tools: account for every hash and address quoted in a .md](https://github.com/trustless-ai/recompute-kit/pull/81)\nCongratulations, [TMerlini](https://github.com/TMerlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T21:25:16.635578Z"
+  },
+  {
     "content_sha256": "03351125964db14c0f7fb98e47c84b9420f75a4f782aacf0d80e28d50c1fcdf6",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:854328a2b99d9eac4206e766",
