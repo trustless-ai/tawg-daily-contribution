@@ -1,10 +1,10 @@
 [
   {
-    "metadata_sha256": "1ae748c268da8f9853d71a9eac3141ba1c173542b914f69493a21e8b660a2421",
+    "metadata_sha256": "5d07d4800434715bbccac00b959ef21faa1d9c717be4855e50c3d1ed82b28559",
     "source_key": "ethereum-ercs-pr-1953",
     "source_kind": "ethereum_ercs_pr",
     "source_locator": "https://github.com/ethereum/ERCs/pull/1953",
-    "updated_at": "2026-12-06T23:13:56Z"
+    "updated_at": "2026-12-07T07:01:09Z"
   },
   {
     "metadata_sha256": "35d62627cc53f283669ba68e3f5bf5050d0e87c2ad6dad21c5a0c374a869ec70",
@@ -203,10 +203,10 @@
     "updated_at": "2026-12-06T12:44:36.935000Z"
   },
   {
-    "metadata_sha256": "4df7941b2f6dc99542e23ef8a9b224f5a8b41c13235d570731b85c21c8d00a59",
+    "metadata_sha256": "a2730031b85a4034b297ed380c88ae6faa242dfc072537aff04ff6b27232d659",
     "source_key": "magicians-29274",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8380-unclonable-agent-execution-credentials/29274",
-    "updated_at": "2026-12-07T05:28:33.892000Z"
+    "updated_at": "2026-12-07T06:54:35.189000Z"
   }
 ]
