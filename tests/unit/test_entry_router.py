@@ -10,7 +10,10 @@ import pytest
 
 from tawg_bot.bot_router import BotReplyService
 from tawg_bot.claude_cli import ClaudeCliError
-from tawg_bot.entry_router import EntryDecider
+from tawg_bot.entry_router import (
+    EntryDecider,
+    thanks_to_human_other_without_bot_request,
+)
 from tawg_bot.feature_flags import ENTRY_ROUTER_VERSION, entry_candidates_enabled
 from tawg_bot.models import (
     BotRoute,
@@ -625,6 +628,202 @@ async def test_thanks_to_reviewers_without_bot_address_is_silent(
     assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
     assert job.classified_route is BotRoute.IGNORE
     assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("text", "route", "decision", "addressed_to_bot"),
+    [
+        # Model lies: claims the thanks addresses the bot, but it targets another member.
+        (
+            "Thanks @pavlentyy82 for the thorough review, really appreciate it!",
+            "coordination",
+            "reply",
+            True,
+        ),
+        # Model lies: labels the human-to-human thanks a knowledge_question.
+        (
+            "Thanks to the reviewers for catching that edge case before merge.",
+            "knowledge_question",
+            "reply",
+            False,
+        ),
+        # Congratulation aimed at a generic human role, model still claims bot address.
+        (
+            "Congrats to the author on landing the PR!",
+            "coordination",
+            "reply",
+            True,
+        ),
+        # Bare first-name congratulation; model lies addressed_to_bot=true.
+        ("congrats Fede", "coordination", "reply", True),
+        # Short abbreviation thanks to another member; model lies knowledge_question.
+        ("ty @pavlentyy82", "knowledge_question", "reply", False),
+        # "well done" to the whole group; model lies addressed_to_bot=true.
+        ("well done everyone", "coordination", "reply", True),
+        # Thanks to a human plus a second-person tail; model lies addressed=true.
+        ("Thanks Fede, your analysis was spot on!", "coordination", "reply", True),
+        # Congratulatory "please keep it up"; model lies knowledge_question.
+        ("thanks all, please keep it up", "knowledge_question", "reply", False),
+    ],
+)
+async def test_thanks_to_other_member_is_silent_despite_model_lie(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+    route: str,
+    decision: str,
+    addressed_to_bot: bool,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=31, message_id=220, text=text),
+    )
+    ai = FakeAi(route=route, decision=decision, addressed_to_bot=addressed_to_bot)
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="tawg_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:220"]
+    assert report.ai_calls == 1
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is BotRoute.IGNORE
+    assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Hey @tawg_bot, thanks for the quick help!",
+        "Thanks trusty, that fixed it for me.",
+    ],
+)
+async def test_thanks_to_bot_still_replies(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=32, message_id=221, text=text),
+    )
+    ai = FakeAi(route="coordination", decision="reply", addressed_to_bot=True)
+
+    await EntryDecider(tmp_path, ai=ai, bot_username="tawg_bot", now=NOW).decide(
+        result.candidate_job_ids
+    )
+
+    job = _jobs(tmp_path)["reply:tg:tawg:221"]
+    assert job.trigger_kind in {
+        TriggerKind.GREETING_CANDIDATE,
+        TriggerKind.MESSAGE_CANDIDATE,
+    }
+    assert job.classified_route is BotRoute.COORDINATION
+    assert job.status is JobStatus.PENDING
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("text", "route", "addressed_to_bot", "expected_route"),
+    [
+        (
+            "Thanks @pavlentyy82 for the review! Can you summarize ERC-8183?",
+            "knowledge_question",
+            False,
+            BotRoute.KNOWLEDGE_QUESTION,
+        ),
+        (
+            "Congrats to the author on the merge! Can you check whether this matches the spec?",
+            "coordination",
+            True,
+            BotRoute.COORDINATION,
+        ),
+        (
+            "thanks team, please summarize the sidecar plan",
+            "coordination",
+            True,
+            BotRoute.COORDINATION,
+        ),
+    ],
+)
+async def test_thanks_to_other_with_bot_question_still_replies(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+    route: str,
+    addressed_to_bot: bool,
+    expected_route: BotRoute,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=33, message_id=222, text=text),
+    )
+    ai = FakeAi(route=route, decision="reply", addressed_to_bot=addressed_to_bot)
+
+    await EntryDecider(tmp_path, ai=ai, bot_username="tawg_bot", now=NOW).decide(
+        result.candidate_job_ids
+    )
+
+    job = _jobs(tmp_path)["reply:tg:tawg:222"]
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is expected_route
+    assert job.status is JobStatus.PENDING
+
+
+@pytest.mark.parametrize(
+    ("text", "bot_username", "expected"),
+    [
+        ("Thanks @pavlentyy82 for the review!", "tawg_bot", True),
+        ("Thanks to the reviewers for the careful look", "tawg_bot", True),
+        ("Congrats to the author on landing the PR", "tawg_bot", True),
+        ("congrats Fede", "tawg_bot", True),
+        ("thank you Merlini", "tawg_bot", True),
+        ("thanks Jimmy", "tawg_bot", True),
+        ("well done everyone", "tawg_bot", True),
+        ("thanks folks", "tawg_bot", True),
+        ("thank you so much!", "tawg_bot", True),
+        ("much appreciated", "tawg_bot", True),
+        ("ty @pavlentyy82", "tawg_bot", True),
+        ("thx everyone", "tawg_bot", True),
+        ("thanks, what a great release!", "tawg_bot", True),
+        ("wasn't that great, thanks folks?", "tawg_bot", True),
+        ("nice echo in the recording, thanks Pavlo", "tawg_bot", True),
+        ("Thanks for the independent reviews", "tawg_bot", True),
+        ("Thanks everyone", "tawg_bot", True),
+        # Thanks to a human with a second-person tail: not a bot request.
+        ("Thanks Fede, your analysis was spot on!", "tawg_bot", True),
+        ("thanks Jimmy, you saved the review", "tawg_bot", True),
+        ("Thanks Pavlo — you and Fede nailed it", "tawg_bot", True),
+        ("thanks all, please keep it up", "tawg_bot", True),
+        # Bot referent, even with a leading @ mention marker, must not be gated.
+        ("thanks @trustless_ai_bot", "trustless_ai_bot", False),
+        ("Thanks @pavlentyy82 for the review! Can you help me check this?", "tawg_bot", False),
+        ("Hey trusty, thanks for the help!", "tawg_bot", False),
+        ("Thanks echo, appreciate it", "tawg_bot", False),
+        # Explicit bot-directed request still lifts the gate.
+        ("Thanks @pavlentyy82! Could you double-check this spec?", "tawg_bot", False),
+        ("thanks team, please summarize the sidecar plan", "tawg_bot", False),
+        ("thanks trusty, you're the best", "tawg_bot", False),
+        ("lunch was good today", "tawg_bot", False),
+    ],
+)
+def test_thanks_gate_pure_function(
+    text: str, bot_username: str, expected: bool
+) -> None:
+    assert (
+        thanks_to_human_other_without_bot_request(
+            text, bot_username=bot_username
+        )
+        is expected
+    )
 
 
 @pytest.mark.asyncio

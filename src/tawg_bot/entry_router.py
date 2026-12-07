@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass
@@ -32,6 +33,123 @@ from tawg_bot.query import SourceQuery
 from tawg_bot.unit_of_work import RepositoryUnitOfWork
 
 _LOG_FACT_CHARS = 240
+
+# Gratitude / congratulations cues that open a social thanks message. Includes
+# the short typo/abbreviation forms seen in group chat (ty, thx, thnx, tyvm).
+_THANKS_CUE = re.compile(
+    r"\b(?:thank(?:s| you| you all| y'all)|thx|thnx|tyvm|ty|"
+    r"congrat(?:ulations|s)|kudos|appreciat(?:e|ed|es|ion|ing)|"
+    r"well done|great work|nice work|good work|shout[\s-]?out|well played|"
+    r"hats off|bravo|nice one)\b",
+    re.IGNORECASE,
+)
+
+# "Trusty" is an unambiguous whole-word bot alias (it does not match
+# "trustless"). "Echo" is also an ordinary English word and a possible member
+# name, so it is NOT scanned as a bare word: it counts as the bot only when it
+# sits in a vocative slot next to a thanks/greeting cue, or trails a cue.
+_BOT_TRUSTY = re.compile(r"\btrusty\b", re.IGNORECASE)
+_BOT_ECHO_VOCATIVE = re.compile(
+    r"(?:thank(?:s| you)?|thx|thnx|ty|tyvm|hey|hi|hello|@[A-Za-z0-9_]{1,64})"
+    r"[^\n.!?]{0,16}\becho\b"
+    r"|\becho\b[^\n.!?]{0,16}(?:thank|appreciat|help|fix)",
+    re.IGNORECASE,
+)
+
+# Human thankee markers are kept only as documentation of what the prose may
+# contain; the gate no longer requires one to match. The thankee can be a
+# named person, an @handle, or a role noun such as "the reviewers", "the
+# author", "PR submitter", and the gate stays silent for all of them.
+#
+# An ask directed at the bot must be an explicit request, not a second-person
+# tail. Bare "you/your/ur" does NOT count: "thanks Fede, your analysis was
+# spot on!" and "thanks Jimmy, you saved the review" are congratulations to a
+# human, not a bot request. Bare wh-words and a bare question mark do not count
+# either: "thanks, what a great release!" and "thanks folks?" stay silent.
+#
+# Explicit request forms covered:
+#   - a modal/auxiliary + "you": can/could/would/will/may/might/do/does/did/
+#     should/are/is you
+#   - "help me/us/you"
+#   - "please" followed (within 0-3 words) by a request verb, so a warm
+#     "please keep it up" does not lift the gate.
+_PLEASE_REQUEST_VERBS = (
+    r"check|verify|recheck|audit|summarize|summarise|fix|help|explain|show|"
+    r"tell|add|update|record|confirm|look|review|draft|write|run|test|send|"
+    r"post|cite|compare|translate|clarify|build|double[- ]?check|open|close"
+)
+_PLEASE_REQUEST = re.compile(
+    rf"\bplease\s+(?:[a-z0-9'-]+\s+){{0,3}}(?:{_PLEASE_REQUEST_VERBS})\b",
+    re.IGNORECASE,
+)
+_BOT_DIRECTED_ASK = re.compile(
+    r"\b(?:can|could|would|will|may|might|do|does|did|should|are|is)\s+you\b"
+    r"|\bhelp\s+(?:me|us|you)\b",
+    re.IGNORECASE,
+)
+
+
+def _bot_referent_present(folded: str, bot_handle: str) -> bool:
+    """Return True when the folded text names the bot by handle or display alias.
+
+    The handle match permits a leading "@" mention marker: the boundary lookbehind
+    rejects only word characters, so ``@trustless_ai_bot`` still matches the
+    configured ``trustless_ai_bot`` handle.
+    """
+    if bot_handle and re.search(
+        rf"(?<![A-Za-z0-9_]){re.escape(bot_handle)}(?![A-Za-z0-9_])", folded
+    ):
+        return True
+    if _BOT_TRUSTY.search(folded):
+        return True
+    return bool(_BOT_ECHO_VOCATIVE.search(folded))
+
+
+def thanks_to_human_other_without_bot_request(
+    text: str,
+    *,
+    bot_username: str,
+) -> bool:
+    """Pure deterministic guard: is this a thanks/congrats that asks nothing of
+    the bot, even when it targets another member?
+
+    Why this gate lives in the controller and is not left to the prompt:
+    prompts only give the model a soft instruction. Commit 8a5ade6794 (PR #27,
+    2026-12-02) already recorded "thanks to others -> ignore, addressed_to_bot=false"
+    in ``route_entry-system.md``, yet the bot still misreplied in production: the
+    model mislabels ``addressed_to_bot=true`` or routes the message to
+    ``knowledge_question`` even for human-to-human thanks. A soft constraint can
+    be contradicted by the model at call time, so the controller applies this
+    pure, side-effect-free check as the non-negotiable backstop. The prompt stays
+    a UX hint to keep the model's classification honest; this function is the
+    actual safety boundary.
+
+    Criteria (all required): a gratitude/congrats cue is present, the bot is not
+    named by handle or alias, and no bot-directed question or request cue is
+    present. The gate deliberately does NOT require the thankee to be an @handle
+    or a role noun: "congrats Fede", "thanks Jimmy", "well done everyone", and
+    "thanks folks" are all covered without maintaining a name table. It returns
+    False (do not gate) when the bot is named or an ask cue appears, so genuine
+    bot-directed thanks or mixed messages are never over-suppressed. It reads no
+    files and calls no AI; it can be unit-tested directly.
+
+    Args:
+        text: The original trigger text (normalization aside, unchanged).
+        bot_username: The configured bot handle, with or without a leading "@".
+
+    Returns:
+        True only when the message is a bot-free thanks/congrats carrying no
+        detectable question or request to the bot.
+    """
+    folded = text.casefold()
+    if not _THANKS_CUE.search(folded):
+        return False
+    bot_handle = bot_username.casefold().lstrip("@")
+    if _bot_referent_present(folded, bot_handle):
+        return False
+    return not (
+        _BOT_DIRECTED_ASK.search(folded) or _PLEASE_REQUEST.search(folded)
+    )
 
 
 def _log_fact(value: str, *, limit: int = _LOG_FACT_CHARS) -> str:
@@ -242,6 +360,13 @@ class EntryDecider:
             TriggerKind.GREETING_CANDIDATE,
             TriggerKind.MESSAGE_CANDIDATE,
         }:
+            # Human-to-human thanks/congratulations are silent even when the
+            # model lies about addressing the bot or labels it a knowledge
+            # question; this deterministic guard sits ahead of every soft path.
+            if thanks_to_human_other_without_bot_request(
+                trigger.text_original, bot_username=self.bot_username
+            ):
+                return BotRoute.IGNORE
             # Ordinary group messages have a silent IGNORE exit. A reply is allowed
             # only for a needs-reply category or an AI-structured direct-to-bot claim.
             if decision.decision == "ignore":
