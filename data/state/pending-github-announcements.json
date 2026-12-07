@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:2af7c718d92f32a9162bbfba",
-    "kind": "pr_updated",
-    "number": 17,
-    "occurred_at": "2026-12-07T10:03:54Z",
-    "repository": "trustless-ai/ccip-router",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: stop labelling the ERC-8263 anchor path as ERC-8281"
-  }
-]
+[]
