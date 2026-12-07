@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "TMerlini",
-    "event_id": "github-announcement:pr_merged:84f911bb1e6da181d8d5a86d",
-    "kind": "pr_merged",
-    "number": 81,
-    "occurred_at": "2026-12-07T20:54:21Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "tools: account for every hash and address quoted in a .md"
-  }
-]
+[]
