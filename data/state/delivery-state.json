@@ -20360,5 +20360,24 @@
       7369
     ],
     "updated_at": "2026-12-07T05:43:27.697023Z"
+  },
+  {
+    "content_sha256": "fcf934abe16c5d3bd312e2e9bbfb493aa6fcce855ceae63919dff57ccab5cb79",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7403",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7403",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-07T14:45:56.094506Z",
+    "reply_text": "Noted, Fede — that's an update for Echo, so nothing needed from me. Good to see the #100 hold lifted and #99 standing at the retargeted head; Pavlo's Windows rerun is the remaining CRLF confirmation. Shout if you want anything checked.",
+    "reply_to_message_id": 7403,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T14:45:56.094506Z"
   }
 ]
