@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_opened:689c842b68578d308a613adc",
+    "kind": "pr_opened",
+    "number": 49,
+    "occurred_at": "2026-12-07T15:55:54Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Bring the pinned refactor/v2 baseline into main"
+  }
+]
