@@ -1,15 +1,5 @@
 [
   {
-    "author_login": "ThoughtProof",
-    "event_id": "github-announcement:pr_merged:e19ed3f0194c42df21facad5",
-    "kind": "pr_merged",
-    "number": 30,
-    "occurred_at": "2026-12-07T14:25:42Z",
-    "repository": "trustless-ai/agent-sdk",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(erc8301): sync clients, recompute, and testkit mock with operationId ABI"
-  },
-  {
     "author_login": "zexoverz",
     "event_id": "github-announcement:pr_merged:6eab678562f5bd6a2ccb0a6b",
     "kind": "pr_merged",
