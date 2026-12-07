@@ -10473,6 +10473,25 @@
     "updated_at": "2026-09-04T18:15:18.003927Z"
   },
   {
+    "content_sha256": "694c12e943690e5c13be265f251eeae5e99da979f04a3ed2a5de404e68702560",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:3673813bc35d4c358e0156b8",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:3673813bc35d4c358e0156b8",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T16:55:18.141123Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#49 Bring the pinned refactor/v2 baseline into main](https://github.com/trustless-ai/zkIE/pull/49)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T16:55:18.141123Z"
+  },
+  {
     "content_sha256": "6bfb89225b9c8c5392677a11ae288612e1ab3ac31589fdde717a6a29be3bc3b4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:36c8a424a1d7e091701afcf8",
