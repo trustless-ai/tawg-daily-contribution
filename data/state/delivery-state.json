@@ -10158,6 +10158,25 @@
     "updated_at": "2026-11-30T19:15:16.285467Z"
   },
   {
+    "content_sha256": "6e40606322cbe25042bab4317cf47ecf8a602445fd5c31e750df2852fd1d7316",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:2af7c718d92f32a9162bbfba",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:2af7c718d92f32a9162bbfba",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T10:20:13.483019Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/ccip-router](https://github.com/trustless-ai/ccip-router)\n[#17 docs: stop labelling the ERC-8263 anchor path as ERC-8281](https://github.com/trustless-ai/ccip-router/pull/17)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T10:20:13.483019Z"
+  },
+  {
     "content_sha256": "ddb5422c1a08a85bb6d4af80abf5cd6ec5deb4d42e0ba8d847231e4a42d90268",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:2c5bb516932448eac3d02c17",
