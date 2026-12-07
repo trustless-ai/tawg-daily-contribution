@@ -6128,6 +6128,25 @@
     "updated_at": "2026-09-15T01:45:17.514802Z"
   },
   {
+    "content_sha256": "47392ec3879c0bf3ebc0f916938c0a05b7a9ebd43a010d20dfd41659b638cd00",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:f85ac10604fa676a8dcae5db",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:f85ac10604fa676a8dcae5db",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T21:25:16.635578Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#100 documented identifiers: PINNED requires a substitution control, not membership \\(#81\\)](https://github.com/trustless-ai/recompute-kit/pull/100)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T21:25:16.635578Z"
+  },
+  {
     "content_sha256": "f810f3cf79bc32fee7596585a89ba89f29a58a66d4918e136a32d1691ba2c009",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:f980c0148a371e940d5486c5",
