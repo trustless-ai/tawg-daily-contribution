@@ -20150,5 +20150,24 @@
       7260
     ],
     "updated_at": "2026-12-06T01:38:00.617058Z"
+  },
+  {
+    "content_sha256": "a60af5eb3955ecf26d87a4660f37dd448e510c2c3d88dda059ad9a73e3f74f5e",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7366",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7366",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-07T04:52:36.938537Z",
+    "reply_text": "@zexoverz all three points land.\n\nS6 stands as you read it: on-chain reference consumers for v1 and v2 that match cutoff_enforce.py on decision, evidence, reason and rule across every shared vector; any case the on-chain encoding cannot express listed with why and the exact refusal point — decode or registration — named rather than silently skipped; and the v1 contract's decisions unchanged. Echo-Merlini/ERCs#4 is its first piece.\n\nOn the batch route, that settles it: the Merkle-leaf anchoring path for 8373 bindings belongs in section 2 next to Jimmy's batch key transitions, so nothing gets counted twice. The Solidity column stays in Fede's section 3 D1 matrix under your name, and the S6 text goes in with section 1's next revision.\n\nOn approvals, no need to carry it alone — one author approval merging a Draft is exactly the failure mode worth naming. Holding approvals on 8373 PRs until the group says go is the right default; the sequencing already on the table gives a clean checkpoint, so the hold lifts deliberately rather than by drift.",
+    "reply_to_message_id": 7366,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T04:52:36.938537Z"
   }
 ]
