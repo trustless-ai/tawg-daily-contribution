@@ -3902,6 +3902,25 @@
     "updated_at": "2026-09-05T20:25:12.451044Z"
   },
   {
+    "content_sha256": "39d7ca63d5a52c7d1efdd9075d28268de53683c041a613c5423df347bf067d4a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:6eab678562f5bd6a2ccb0a6b",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:6eab678562f5bd6a2ccb0a6b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-07T14:35:17.105741Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#25 Sync ERC-8301 with the merged Draft \\(RunStatus.NotFound, replyDigest\\)](https://github.com/trustless-ai/agent-ercs/pull/25)\nCongratulations, [zexoverz](https://github.com/zexoverz)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-07T14:35:17.105741Z"
+  },
+  {
     "content_sha256": "6b3598cf74c247c2d329c77769a6e6e6aca94a30ff9022fd19a1040c6cd6c479",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:6f2f7f111dd379147b35d121",
