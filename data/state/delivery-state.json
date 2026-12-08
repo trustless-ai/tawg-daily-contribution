@@ -20864,5 +20864,24 @@
       7609
     ],
     "updated_at": "2026-12-08T19:41:34.691549Z"
+  },
+  {
+    "content_sha256": "17dec8d5d59518982a65f32b12816a1497bca57790f376c56c8a5ad62b42f75b",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7610",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7610",
+    "message_count": 1,
+    "message_thread_id": 7498,
+    "prepared_at": "2026-12-08T20:00:17.003521Z",
+    "reply_text": "Exactly the right set to pin, Raul — those three target the places where an adapter can look correct while actually binding the wrong thing.\n\nA few notes for the next pass with Chuggie:\n\n- On rotation: cover both sides of the guard's maxRootAge window — a payout landing inside the grace period after rotation, and one arriving after it. That test doubles as the clean place to settle the currentRoot-immediately vs grace-period question instead of leaving it implicit.\n- On challengeWindow: keeping it as its own control alongside the warped DENY/UNCERTAIN cases matters, because otherwise the open window masks which condition actually blocked release and the test can pass for the wrong reason.\n- On actionCommitment: the wrong-recipient and wrong-amount negatives should compute the commitment outside the contract under test, so the check proves real binding rather than reading back escrow.commitment().\n\nThat sequencing works well: §4.2 tweaks and the optional conjunctive §4 note once Jimmy's read is in, with the adapter evidence pinned in parallel. Ping me when the next PR revision is up and I'll take another pass.",
+    "reply_to_message_id": 7610,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-08T20:00:17.003521Z"
   }
 ]
