@@ -45,16 +45,9 @@ _THANKS_CUE = re.compile(
 )
 
 # "Trusty" is an unambiguous whole-word bot alias (it does not match
-# "trustless"). "Echo" is also an ordinary English word and a possible member
-# name, so it is NOT scanned as a bare word: it counts as the bot only when it
-# sits in a vocative slot next to a thanks/greeting cue, or trails a cue.
+# "trustless"). "Echo" is a third-party member/voice, not this bot: it must
+# never be matched as a bot referent.
 _BOT_TRUSTY = re.compile(r"\btrusty\b", re.IGNORECASE)
-_BOT_ECHO_VOCATIVE = re.compile(
-    r"(?:thank(?:s| you)?|thx|thnx|ty|tyvm|hey|hi|hello|@[A-Za-z0-9_]{1,64})"
-    r"[^\n.!?]{0,16}\becho\b"
-    r"|\becho\b[^\n.!?]{0,16}(?:thank|appreciat|help|fix)",
-    re.IGNORECASE,
-)
 
 # Human thankee markers are kept only as documentation of what the prose may
 # contain; the gate no longer requires one to match. The thankee can be a
@@ -68,8 +61,9 @@ _BOT_ECHO_VOCATIVE = re.compile(
 # either: "thanks, what a great release!" and "thanks folks?" stay silent.
 #
 # Explicit request forms covered:
-#   - a modal/auxiliary + "you": can/could/would/will/may/might/do/does/did/
-#     should/are/is you
+#   - a request modal + "you": can/could/would/will/may/might/should you.
+#     Plain interrogative auxiliaries (do/does/did/are/is you) are questions,
+#     not a request to the bot, and do not lift the gate.
 #   - "help me/us/you"
 #   - "please" followed (within 0-3 words) by a request verb, so a warm
 #     "please keep it up" does not lift the gate.
@@ -83,7 +77,7 @@ _PLEASE_REQUEST = re.compile(
     re.IGNORECASE,
 )
 _BOT_DIRECTED_ASK = re.compile(
-    r"\b(?:can|could|would|will|may|might|do|does|did|should|are|is)\s+you\b"
+    r"\b(?:can|could|would|will|may|might|should)\s+you\b"
     r"|\bhelp\s+(?:me|us|you)\b",
     re.IGNORECASE,
 )
@@ -100,9 +94,7 @@ def _bot_referent_present(folded: str, bot_handle: str) -> bool:
         rf"(?<![A-Za-z0-9_]){re.escape(bot_handle)}(?![A-Za-z0-9_])", folded
     ):
         return True
-    if _BOT_TRUSTY.search(folded):
-        return True
-    return bool(_BOT_ECHO_VOCATIVE.search(folded))
+    return bool(_BOT_TRUSTY.search(folded))
 
 
 def thanks_to_human_other_without_bot_request(
