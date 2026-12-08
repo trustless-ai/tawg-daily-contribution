@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "TMerlini",
-    "event_id": "github-announcement:pr_merged:67da01f685fce0e24af8eb04",
-    "kind": "pr_merged",
-    "number": 17,
-    "occurred_at": "2026-12-08T07:22:55Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Add recompute-mutation-survival: prove tests are load-bearing, not decorative"
-  }
-]
+[]
