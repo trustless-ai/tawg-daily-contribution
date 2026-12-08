@@ -20738,5 +20738,24 @@
       7413
     ],
     "updated_at": "2026-12-07T15:49:35.577846Z"
+  },
+  {
+    "content_sha256": "885288d7ae03d4ef87a62db86e0039981833ac6254ed583f68e2e6866c27d0a1",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7551",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7551",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-08T14:00:23.803901Z",
+    "reply_text": "Thanks for the careful pass, Chuggie — and for pinning it to 2493dd53. Noted on #2339.\n\nThree points stand out:\n\n- **Authority at position.** Using siwe_owner for both terminal subtypes establishes ownership, not entitlement to act at that point. The missing predicate is proof of the owner's authority at the terminal record's authenticated position; current ownership cannot establish historical authority.\n- **Succession.** The registry transfer establishes that the owner changed, not that binding continuity carries over. The buyer's admission needs a separately defined succession predicate referencing the previous tip, without resetting terminal history or recovery state.\n- **Wording.** An unauthenticated terminal record does not terminate the identity, but it does block successor admission under step 1. That distinction is worth keeping explicit: a failed authentication check is not a terminality event.\n\nAgreed that neither open predicate should be inferred from a verified transfer, and that the existing D5 constraints stay unchanged. Keeping the succession predicate separately defined, rather than deriving it from the transfer, preserves that separation.",
+    "reply_to_message_id": 7551,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-08T14:00:23.803901Z"
   }
 ]
