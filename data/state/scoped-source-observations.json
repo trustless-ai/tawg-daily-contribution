@@ -203,10 +203,10 @@
     "updated_at": "2026-12-06T12:44:36.935000Z"
   },
   {
-    "metadata_sha256": "a2730031b85a4034b297ed380c88ae6faa242dfc072537aff04ff6b27232d659",
+    "metadata_sha256": "1c70eaca87f1db44bc9013374b12d78c9fb59d88a921dbedc21e822190a2a054",
     "source_key": "magicians-29274",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8380-unclonable-agent-execution-credentials/29274",
-    "updated_at": "2026-12-07T06:54:35.189000Z"
+    "updated_at": "2026-12-08T08:31:47.640000Z"
   }
 ]
