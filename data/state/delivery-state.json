@@ -4742,6 +4742,25 @@
     "updated_at": "2026-10-24T07:55:12.102171Z"
   },
   {
+    "content_sha256": "2ca263b8b9adbb0f70c9a9a34fbdf43ecc58399127bc73810367972fdfb34763",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:9a4540c4a4fb9668ea09b251",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:9a4540c4a4fb9668ea09b251",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-08T11:50:14.333851Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/agent-sdk](https://github.com/trustless-ai/agent-sdk)\n[#31 feat\\(erc8301\\): RunStatus.NotFound in the clients and the testkit mock](https://github.com/trustless-ai/agent-sdk/pull/31)\nCongratulations, [zexoverz](https://github.com/zexoverz)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-08T11:50:14.333851Z"
+  },
+  {
     "content_sha256": "a78f26c43e6eb92facd0dbd6e191040482734864a554dbda2b9f2a382839bb89",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:9bb4d831f99f916a9471d5cc",
