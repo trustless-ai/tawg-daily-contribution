@@ -3881,6 +3881,25 @@
     "updated_at": "2026-11-29T10:15:14.956959Z"
   },
   {
+    "content_sha256": "0f82d37b1ffbd7daf7e2d6ad77141eff3e8dbd138ef7ca616f83c2751cfec5c1",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:67da01f685fce0e24af8eb04",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:67da01f685fce0e24af8eb04",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-08T07:55:13.271915Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#17 Add recompute-mutation-survival: prove tests are load-bearing, not decorative](https://github.com/trustless-ai/recompute-kit/pull/17)\nCongratulations, [TMerlini](https://github.com/TMerlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-08T07:55:13.271915Z"
+  },
+  {
     "content_sha256": "135bdc5efc292a915ab2b1afadccb5e7f80c02d3964a745fdd0825624bd803b8",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:6880a6f19614d3f24e4bb055",
