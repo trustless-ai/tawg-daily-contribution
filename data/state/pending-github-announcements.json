@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "ThoughtProof",
+    "event_id": "github-announcement:pr_opened:8e2587171a9c747c96544275",
+    "kind": "pr_opened",
+    "number": 26,
+    "occurred_at": "2026-12-08T13:45:35Z",
+    "repository": "trustless-ai/agent-ercs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: escrow pre-execution composition profile (v0.4.2)"
+  }
+]
