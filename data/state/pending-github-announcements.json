@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:d3de9506dd33bfa5c7cd6902",
-    "kind": "pr_opened",
-    "number": 108,
-    "occurred_at": "2026-12-08T10:00:42Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "ci: run bin/conformance over agent-flow.vectors.json, with a negative control"
-  }
-]
+[]
