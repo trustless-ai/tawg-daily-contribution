@@ -1,4 +1,10 @@
 people:
+  alex:
+    display_names:
+    - Alex
+    handles:
+      telegram:
+      - okeygoogle9
   alexander-zvezdin:
     display_names:
     - Alexander Zvezdin
