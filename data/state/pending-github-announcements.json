@@ -1,15 +1,5 @@
 [
   {
-    "author_login": "zexoverz",
-    "event_id": "github-announcement:pr_merged:9a4540c4a4fb9668ea09b251",
-    "kind": "pr_merged",
-    "number": 31,
-    "occurred_at": "2026-12-08T11:33:58Z",
-    "repository": "trustless-ai/agent-sdk",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "feat(erc8301): RunStatus.NotFound in the clients and the testkit mock"
-  },
-  {
     "author_login": "JimmyShi22",
     "event_id": "github-announcement:pr_opened:ac9ae9a5aa5b5f6ac1e1afac",
     "kind": "pr_opened",
