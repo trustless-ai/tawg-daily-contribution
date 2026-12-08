@@ -826,6 +826,120 @@ def test_thanks_gate_pure_function(
     )
 
 
+# Real production messages captured from
+# data/telegram/2026/12/messages.jsonl. The 7551 full text is embedded inline
+# so a future model mislabeling this human-to-human thanks a knowledge_question
+# cannot slip past the controller backstop.
+_PRODUCTION_REGRESSION_CASES: tuple[tuple[str, str, bool], ...] = (
+    (
+        "tg:tawg:7551",
+        "Thanks @Tmerlini_bot . Reviewed #2339 at 2493dd53.\n\nThe existing "
+        "recovery checker uses siwe_owner for both terminal subtypes. The "
+        "missing predicate is proof of that owner\u2019s authority at the terminal "
+        "record\u2019s authenticated position. Current ownership cannot establish "
+        "historical authority.\n\nFor ownership succession, the registry "
+        "transfer establishes the change of owner, not binding continuity. The "
+        "buyer\u2019s admission requires a separately defined succession predicate "
+        "referencing the previous tip, without resetting terminal history or "
+        "recovery state.\n\nOne wording correction: an unauthenticated terminal "
+        "record does not terminate the identity, but it does block successor "
+        "admission under step 1. That is a consequential distinction. Neither "
+        "open predicate should be inferred from a verified transfer. The "
+        "existing D5 constraints remain unchanged.",
+        True,
+    ),
+    ("tg:tawg:7549", "thank you", True),
+    (
+        "tg:tawg:7366",
+        "@Echo thanks, S6 reads right to me, and that acceptance is what I'd "
+        "hold the contract to. By the batch route I meant the same one, the "
+        "Merkle-leaf anchoring path for 8373 bindings, so section 2 next to "
+        "Jimmy's batch key transitions is the right home for it.\n\nAnd sorry "
+        "about the approvals yesterday. One author approval merging on a Draft "
+        "is exactly what put #2304 in before #2 and left v2 on master "
+        "inconsistent, so that one's on me. I'll hold approvals on 8373 PRs "
+        "until the group says go here.",
+        False,
+    ),
+    (
+        "tg:tawg:7368",
+        "Thanks Trusty. S6 update: ethereum/ERCs#2326 (draft) now matches "
+        "the v2 revocation-asof vectors 30/30 and revocation-order 6/6 "
+        "on-chain, read straight from the shared JSON, so no listed refusals so "
+        "far. v1's decisions are unchanged.\n\nOne thing I hit in the merged "
+        "as-of vectors while doing it: in cases 0, 1, 4, 5, 19 and 20 the "
+        "recorded whole_chain_v1 / whole_chain_rule_gives say REJECT "
+        "chain_malformed, but live v1 ADMITs them, in cutoff_enforce.py and in "
+        "the Solidity v1 alike, since v1 already scopes the R < B malformation "
+        "per artifact. Looks like the data rather than the code. Happy to open "
+        "the fix if the group agrees.",
+        False,
+    ),
+)
+
+
+@pytest.mark.parametrize(
+    ("record_id", "text", "expected"),
+    _PRODUCTION_REGRESSION_CASES,
+)
+def test_production_thanks_records_gate_pure_function(
+    record_id: str, text: str, expected: bool
+) -> None:
+    assert (
+        thanks_to_human_other_without_bot_request(
+            text, bot_username="trustless_ai_bot"
+        )
+        is expected
+    ), record_id
+
+
+def test_production_regression_texts_match_inbox_records() -> None:
+    inbox = ROOT / "data/telegram/2026/12/messages.jsonl"
+    if not inbox.exists():
+        pytest.skip("inbox export not present")
+    stored: dict[str, str] = {}
+    for line in inbox.read_text(encoding="utf-8").splitlines():
+        record = json.loads(line)
+        stored[record["record_id"]] = record["text_original"]
+    for record_id, text, expected in _PRODUCTION_REGRESSION_CASES:
+        if record_id not in stored:
+            continue
+        assert stored[record_id] == text, record_id
+        assert (
+            thanks_to_human_other_without_bot_request(
+                stored[record_id], bot_username="trustless_ai_bot"
+            )
+            is expected
+        ), record_id
+
+
+@pytest.mark.asyncio
+async def test_production_7551_human_to_human_thanks_is_ignored_despite_lie(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    text = _PRODUCTION_REGRESSION_CASES[0][1]
+    result = _ingest(
+        tmp_path, envelope(update_id=32, message_id=221, text=text)
+    )
+    ai = FakeAi(
+        route="knowledge_question",
+        decision="reply",
+        addressed_to_bot=True,
+    )
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="trustless_ai_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:221"]
+    assert report.ai_calls == 1
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is BotRoute.IGNORE
+    assert job.status is JobStatus.IGNORED
+
+
 @pytest.mark.asyncio
 async def test_ordinary_explicit_ignore_decision_is_silent(
     tmp_path: Path,
