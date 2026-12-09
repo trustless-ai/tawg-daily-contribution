@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_updated:ca6dade8b6c9a7f3ea556d02",
+    "kind": "pr_updated",
+    "number": 50,
+    "occurred_at": "2026-12-09T04:23:11Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Record the committed-proof benchmarks at 59bc9252"
+  }
+]
