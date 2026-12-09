@@ -483,6 +483,11 @@
     "classified_route": "coordination",
     "created_at": "2026-12-09T09:45:43.233830Z",
     "job_id": "member-welcome:barna",
+    "knowledge_mutation_paths": [
+      "knowledge/acknowledgements/barna.md",
+      "knowledge/index.md"
+    ],
+    "knowledge_mutation_trigger_sha256": "500b8118a6e5f608cf449eb0eec22c113a4744e769c3213b64ed3d618a691a2d",
     "message_thread_id": null,
     "prepared_attachments": [],
     "prepared_citations": [],
@@ -499,7 +504,7 @@
     "router_version": "template-member-welcome-v1",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "member_welcome",
     "trigger_record_id": "tg:tawg:7635",
     "updated_at": "2026-12-09T09:45:43.233830Z",

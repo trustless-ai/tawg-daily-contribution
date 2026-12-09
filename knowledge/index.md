@@ -72,6 +72,7 @@ This vault compiles current, source-cited knowledge for the Daily Contribution a
 - [[acknowledgements/alex|Alex]]
 - [[acknowledgements/asher-li|Asher li]]
 - [[acknowledgements/baby-blue-viper|Baby Blue Viper]]
+- [[acknowledgements/barna|Barna]]
 - [[acknowledgements/ben|👉 Ben]]
 - [[acknowledgements/chuggie-t|Chuggie T]]
 - [[acknowledgements/cryptogeekpt|CryptoGeekPT]]
