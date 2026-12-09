@@ -1,12 +1,1 @@
-[
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_opened:a7747c4ad04452dfb878de12",
-    "kind": "pr_opened",
-    "number": 51,
-    "occurred_at": "2026-12-09T03:59:16Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "ci: restore vendored WHIR test dependencies"
-  }
-]
+[]
