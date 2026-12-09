@@ -8564,6 +8564,25 @@
     "updated_at": "2026-10-12T13:05:48.163466Z"
   },
   {
+    "content_sha256": "56533390d3fbe0b4e5520cbc0385ab2e6c3646a43f77d3bd6467433990ecf9f3",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:a7747c4ad04452dfb878de12",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:a7747c4ad04452dfb878de12",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-09T04:05:15.622338Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#51 ci: restore vendored WHIR test dependencies](https://github.com/trustless-ai/zkIE/pull/51)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-09T04:05:15.622338Z"
+  },
+  {
     "content_sha256": "0c857018cabf14bb461213a84e177158ce7e1df49d93ee4dc5b5f08250ba2a13",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:a77b1df0a59686c269939686",
