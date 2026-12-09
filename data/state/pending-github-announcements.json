@@ -1,16 +1,6 @@
 [
   {
     "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:f396351e07643ce91ac8db24",
-    "kind": "pr_merged",
-    "number": 31,
-    "occurred_at": "2026-12-09T02:53:51Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(entry): only reply when the bot itself is thanked"
-  },
-  {
-    "author_login": "JimmyShi22",
     "event_id": "github-announcement:pr_updated:828434d465210c7f128da574",
     "kind": "pr_updated",
     "number": 50,
