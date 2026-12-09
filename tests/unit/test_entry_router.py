@@ -10,7 +10,10 @@ import pytest
 
 from tawg_bot.bot_router import BotReplyService
 from tawg_bot.claude_cli import ClaudeCliError
-from tawg_bot.entry_router import EntryDecider
+from tawg_bot.entry_router import (
+    EntryDecider,
+    thanks_to_human_other_without_bot_request,
+)
 from tawg_bot.feature_flags import ENTRY_ROUTER_VERSION, entry_candidates_enabled
 from tawg_bot.models import (
     BotRoute,
@@ -625,6 +628,394 @@ async def test_thanks_to_reviewers_without_bot_address_is_silent(
     assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
     assert job.classified_route is BotRoute.IGNORE
     assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("text", "route", "decision", "addressed_to_bot"),
+    [
+        # Model lies: claims the thanks addresses the bot, but it targets another member.
+        (
+            "Thanks @pavlentyy82 for the thorough review, really appreciate it!",
+            "coordination",
+            "reply",
+            True,
+        ),
+        # Model lies: labels the human-to-human thanks a knowledge_question.
+        (
+            "Thanks to the reviewers for catching that edge case before merge.",
+            "knowledge_question",
+            "reply",
+            False,
+        ),
+        # Congratulation aimed at a generic human role, model still claims bot address.
+        (
+            "Congrats to the author on landing the PR!",
+            "coordination",
+            "reply",
+            True,
+        ),
+        # Bare first-name congratulation; model lies addressed_to_bot=true.
+        ("congrats Fede", "coordination", "reply", True),
+        # Short abbreviation thanks to another member; model lies knowledge_question.
+        ("ty @pavlentyy82", "knowledge_question", "reply", False),
+        # "well done" to the whole group; model lies addressed_to_bot=true.
+        ("well done everyone", "coordination", "reply", True),
+        # Thanks to a human plus a second-person tail; model lies addressed=true.
+        ("Thanks Fede, your analysis was spot on!", "coordination", "reply", True),
+        # Congratulatory "please keep it up"; model lies knowledge_question.
+        ("thanks all, please keep it up", "knowledge_question", "reply", False),
+    ],
+)
+async def test_thanks_to_other_member_is_silent_despite_model_lie(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+    route: str,
+    decision: str,
+    addressed_to_bot: bool,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=31, message_id=220, text=text),
+    )
+    ai = FakeAi(route=route, decision=decision, addressed_to_bot=addressed_to_bot)
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="tawg_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:220"]
+    assert report.ai_calls == 1
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is BotRoute.IGNORE
+    assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Hey @tawg_bot, thanks for the quick help!",
+        "Thanks trusty, that fixed it for me.",
+    ],
+)
+async def test_thanks_to_bot_still_replies(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=32, message_id=221, text=text),
+    )
+    ai = FakeAi(route="coordination", decision="reply", addressed_to_bot=True)
+
+    await EntryDecider(tmp_path, ai=ai, bot_username="tawg_bot", now=NOW).decide(
+        result.candidate_job_ids
+    )
+
+    job = _jobs(tmp_path)["reply:tg:tawg:221"]
+    assert job.trigger_kind in {
+        TriggerKind.GREETING_CANDIDATE,
+        TriggerKind.MESSAGE_CANDIDATE,
+    }
+    assert job.classified_route is BotRoute.COORDINATION
+    assert job.status is JobStatus.PENDING
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("text", "route", "addressed_to_bot", "expected_route"),
+    [
+        (
+            "Thanks @pavlentyy82 for the review! Can you summarize ERC-8183?",
+            "knowledge_question",
+            False,
+            BotRoute.KNOWLEDGE_QUESTION,
+        ),
+        (
+            "Congrats to the author on the merge! Can you check whether this matches the spec?",
+            "coordination",
+            True,
+            BotRoute.COORDINATION,
+        ),
+        (
+            "thanks team, please summarize the sidecar plan",
+            "coordination",
+            True,
+            BotRoute.COORDINATION,
+        ),
+    ],
+)
+async def test_thanks_to_other_with_bot_question_still_replies(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    text: str,
+    route: str,
+    addressed_to_bot: bool,
+    expected_route: BotRoute,
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path,
+        envelope(update_id=33, message_id=222, text=text),
+    )
+    ai = FakeAi(route=route, decision="reply", addressed_to_bot=addressed_to_bot)
+
+    await EntryDecider(tmp_path, ai=ai, bot_username="tawg_bot", now=NOW).decide(
+        result.candidate_job_ids
+    )
+
+    job = _jobs(tmp_path)["reply:tg:tawg:222"]
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is expected_route
+    assert job.status is JobStatus.PENDING
+
+
+@pytest.mark.parametrize(
+    ("text", "bot_username", "expected"),
+    [
+        ("Thanks @pavlentyy82 for the review!", "tawg_bot", True),
+        ("Thanks to the reviewers for the careful look", "tawg_bot", True),
+        ("Congrats to the author on landing the PR", "tawg_bot", True),
+        ("congrats Fede", "tawg_bot", True),
+        ("thank you Merlini", "tawg_bot", True),
+        ("thanks Jimmy", "tawg_bot", True),
+        ("well done everyone", "tawg_bot", True),
+        ("thanks folks", "tawg_bot", True),
+        ("thank you so much!", "tawg_bot", True),
+        ("much appreciated", "tawg_bot", True),
+        ("ty @pavlentyy82", "tawg_bot", True),
+        ("thx everyone", "tawg_bot", True),
+        ("thanks, what a great release!", "tawg_bot", True),
+        ("wasn't that great, thanks folks?", "tawg_bot", True),
+        ("nice echo in the recording, thanks Pavlo", "tawg_bot", True),
+        ("Thanks for the independent reviews", "tawg_bot", True),
+        ("Thanks everyone", "tawg_bot", True),
+        # Thanks to a human with a second-person tail: not a bot request.
+        ("Thanks Fede, your analysis was spot on!", "tawg_bot", True),
+        ("thanks Jimmy, you saved the review", "tawg_bot", True),
+        ("Thanks Pavlo — you and Fede nailed it", "tawg_bot", True),
+        ("thanks all, please keep it up", "tawg_bot", True),
+        # Bot referent, even with a leading @ mention marker, must not be gated.
+        ("thanks @trustless_ai_bot", "trustless_ai_bot", False),
+        ("Thanks @pavlentyy82 for the review! Can you help me check this?", "tawg_bot", False),
+        ("Hey trusty, thanks for the help!", "tawg_bot", False),
+        ("Thanks echo, appreciate it", "tawg_bot", True),
+        # Explicit bot-directed request still lifts the gate.
+        ("Thanks @pavlentyy82! Could you double-check this spec?", "tawg_bot", False),
+        ("thanks team, please summarize the sidecar plan", "tawg_bot", False),
+        ("thanks trusty, you're the best", "tawg_bot", False),
+        ("lunch was good today", "tawg_bot", False),
+    ],
+)
+def test_thanks_gate_pure_function(
+    text: str, bot_username: str, expected: bool
+) -> None:
+    assert (
+        thanks_to_human_other_without_bot_request(
+            text, bot_username=bot_username
+        )
+        is expected
+    )
+
+
+# Real production messages captured from
+# data/telegram/2026/12/messages.jsonl. Full verbatim texts are embedded
+# inline: the 7551 prose must stay gated even if a future model relabels
+# it a knowledge_question or lies about addressing the bot.
+#
+# Gated: human-to-human / third-party thanks carrying no bot referent and
+# no explicit bot-directed request. 6967 and 7160 are the documented boundary
+# case "thanks to a human + bare follow-up question": they stay gated; only
+# an @mention or an explicit can/could/help-me request lifts the gate.
+_PRODUCTION_GATED_CASES: tuple[tuple[str, str], ...] = (
+    ("tg:tawg:7551",
+     "Thanks @Tmerlini_bot . Reviewed #2339 at 2493dd53.\n\n"
+     "The existing recovery checker uses siwe_owner for both terminal subtypes. The "
+     "missing predicate is proof of that owner\u2019s authority at the terminal record\u2019s "
+     "authenticated position. Current ownership cannot establish historical authority.\n\n"
+     "For ownership succession, the registry transfer establishes the change of owner, "
+     "not binding continuity. The buyer\u2019s admission requires a separately defined "
+     "succession predicate referencing the previous tip, without resetting terminal "
+     "history or recovery state.\n\n"
+     "One wording correction: an unauthenticated terminal record does not terminate "
+     "the identity, but it does block successor admission under step 1. That is a "
+     "consequential distinction. Neither open predicate should be inferred from a "
+     "verified transfer. The existing D5 constraints remain unchanged."),
+    ("tg:tawg:7549",
+     "thank you"),
+    ("tg:tawg:7366",
+     "@Echo thanks, S6 reads right to me, and that acceptance is what I'd hold the "
+     "contract to. By the batch route I meant the same one, the Merkle-leaf anchoring "
+     "path for 8373 bindings, so section 2 next to Jimmy's batch key transitions is "
+     "the right home for it.\n\n"
+     "And sorry about the approvals yesterday. One author approval merging on a Draft "
+     "is exactly what put #2304 in before #2 and left v2 on master inconsistent, so "
+     "that one's on me. I'll hold approvals on 8373 PRs until the group says go here."),
+    ("tg:tawg:6863",
+     "Thanks, Echo and Tiago! The independent check looks good to me, and I\u2019m happy to "
+     "keep the repo private and share just the three rows. Maybe we could give our "
+     "[FlashProve "
+     "verifier](https://github.com/trustless-ai/flashprove-onchain-verifier) a little "
+     "shout-out in #440 too 😆 It brings FlashProve verification on-chain by running "
+     "the Rust verifier inside SP1 and verifying the resulting Groth16 proof on "
+     "Ethereum. [PR "
+     "#11](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/11) also "
+     "brings the native Rust verifier into parity with upstream C++ on the full-size "
+     "sample. The full-size check was native only, so I\u2019d keep this as a short project "
+     "note separate from the C++ benchmark numbers."),
+    ("tg:tawg:6840",
+     "Thanks for the update, Echo! Hope everything goes smoothly with the devnet and "
+     "the follow-up on ERC-8373. 🤞"),
+    ("tg:tawg:7115",
+     "Thanks Echo! I\u2019ve invited him to this tg that we can discuss it with him further "
+     "👍"),
+    ("tg:tawg:7259",
+     "Echo, thanks for flagging this! I approved the CI run for #30, and all five "
+     "suites passed, including Go and Rust. I also updated agent-sdk so fork PRs run "
+     "automatically unless the contributor is both new to GitHub and new to the repo."),
+    ("tg:tawg:6855",
+     "Great to see #88 merged and the MCP back online! Thanks for the independent "
+     "reviews. Looking forward to working on the isolated worker sidecar next."),
+    ("tg:tawg:7128",
+     "Thanks! I support these review and attribution principles, especially exact-HEAD "
+     "reproduction, scoped approval, preserving historical evidence, and respecting "
+     "open objections.\n\n"
+     "I also appreciate the recognition of my contributions. Credit should follow the "
+     "finding and the evidence, not just the final patch."),
+    ("tg:tawg:6967",
+     "Thanks Federico. We already share a document: you are on the author list of the "
+     "SCITT joint interoperability report on Zenodo, same as me.\n\n"
+     "One precision on the CBAP-1 shape, since people here will check. Terms set "
+     "before the action runs: yes. Separate keys: not as a rule. The verifier supplies "
+     "its own trust entries per role (issuer, forum, executor), and the draft says "
+     "distinct keys show cryptographic separation, not independence (section 9.10). "
+     "CBAP-1 also stops before any judgment. It binds where and until when an action "
+     "can be contested, and defines no verdict.\n\n"
+     "So a question back on the 8299 rule: how do you treat one operator holding two "
+     "keys?"),
+    ("tg:tawg:7160",
+     "Thanks for working through this. I like the separation between the verifier\u2019s "
+     "cutoff and the optional holder cutoff: the holder can bring the date forward, "
+     "but never push the verifier\u2019s date back. And the anchor-time guard means a later "
+     "binding can\u2019t change how earlier artifacts are treated.\n\n"
+     "One thought on that guard: if the binding lands after the date both keys signed, "
+     "could we use the later of the signed date and the anchor time, rather than "
+     "ignore the holder date? If it lands early, we still wait until the signed date. "
+     "If it lands late, the holder\u2019s cutoff applies to artifacts anchored afterward, "
+     "without affecting earlier artifacts or asking both keys to sign again just "
+     "because the transaction was delayed. The verifier\u2019s own cutoff could still apply "
+     "earlier. What do you think?"),
+)
+
+# Kept reply-eligible: the message names this bot (Trusty), so the gate must
+# not suppress it.
+_PRODUCTION_KEPT_CASES: tuple[tuple[str, str], ...] = (
+    ("tg:tawg:7368",
+     "Thanks Trusty. S6 update: ethereum/ERCs#2326 (draft) now matches the v2 "
+     "revocation-asof vectors 30/30 and revocation-order 6/6 on-chain, read straight "
+     "from the shared JSON, so no listed refusals so far. v1's decisions are "
+     "unchanged.\n\n"
+     "One thing I hit in the merged as-of vectors while doing it: in cases 0, 1, 4, 5, "
+     "19 and 20 the recorded whole_chain_v1 / whole_chain_rule_gives say REJECT "
+     "chain_malformed, but live v1 ADMITs them, in cutoff_enforce.py and in the "
+     "Solidity v1 alike, since v1 already scopes the R < B malformation per artifact. "
+     "Looks like the data rather than the code. Happy to open the fix if the group "
+     "agrees."),
+)
+
+
+@pytest.mark.parametrize(("record_id", "text"), _PRODUCTION_GATED_CASES)
+def test_production_human_thanks_records_are_gated(
+    record_id: str, text: str
+) -> None:
+    assert (
+        thanks_to_human_other_without_bot_request(
+            text, bot_username="trustless_ai_bot"
+        )
+        is True
+    ), record_id
+
+
+@pytest.mark.parametrize(("record_id", "text"), _PRODUCTION_KEPT_CASES)
+def test_production_bot_named_records_are_not_gated(
+    record_id: str, text: str
+) -> None:
+    assert (
+        thanks_to_human_other_without_bot_request(
+            text, bot_username="trustless_ai_bot"
+        )
+        is False
+    ), record_id
+
+
+def test_production_regression_texts_match_inbox_records() -> None:
+    inbox = ROOT / "data/telegram/2026/12/messages.jsonl"
+    if not inbox.exists():
+        pytest.skip("inbox export not present")
+    stored: dict[str, str] = {}
+    for line in inbox.read_text(encoding="utf-8").splitlines():
+        record = json.loads(line)
+        stored[record["record_id"]] = record["text_original"]
+    for record_id, text in _PRODUCTION_GATED_CASES:
+        if record_id in stored:
+            assert stored[record_id] == text, record_id
+    for record_id, text in _PRODUCTION_KEPT_CASES:
+        if record_id in stored:
+            assert stored[record_id] == text, record_id
+
+
+@pytest.mark.asyncio
+async def test_production_7551_human_to_human_thanks_is_ignored_despite_lie(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path, envelope(update_id=32, message_id=221, text=_PRODUCTION_GATED_CASES[0][1])
+    )
+    ai = FakeAi(
+        route="knowledge_question",
+        decision="reply",
+        addressed_to_bot=True,
+    )
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="trustless_ai_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:221"]
+    assert report.ai_calls == 1
+    assert job.trigger_kind is TriggerKind.MESSAGE_CANDIDATE
+    assert job.classified_route is BotRoute.IGNORE
+    assert job.status is JobStatus.IGNORED
+
+
+@pytest.mark.asyncio
+async def test_production_7368_trusty_thanks_still_reaches_reply(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("TAWG_ENTRY_CANDIDATES_ENABLED", "true")
+    copy_static_runtime_tree(ROOT, tmp_path)
+    result = _ingest(
+        tmp_path, envelope(update_id=33, message_id=222, text=_PRODUCTION_KEPT_CASES[0][1])
+    )
+    ai = FakeAi(route="coordination", decision="reply", addressed_to_bot=True)
+
+    report = await EntryDecider(
+        tmp_path, ai=ai, bot_username="trustless_ai_bot", now=NOW
+    ).decide(result.candidate_job_ids)
+
+    job = _jobs(tmp_path)["reply:tg:tawg:222"]
+    assert report.ai_calls == 1
+    assert job.classified_route is not BotRoute.IGNORE
 
 
 @pytest.mark.asyncio
