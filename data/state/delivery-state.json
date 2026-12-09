@@ -17515,6 +17515,25 @@
     "updated_at": "2026-10-20T17:30:41.687088Z"
   },
   {
+    "content_sha256": "fc1365771ae7370d52026766461a084f209edcb3a9c49ce0f3b23515a992cc8f",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-welcome:barna",
+    "destination": "tawg",
+    "job_id": "member-welcome:barna",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-09T09:45:43.233830Z",
+    "reply_text": "@realbarnakiss Welcome to Trustless AI! 👋",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-09T09:45:43.233830Z"
+  },
+  {
     "content_sha256": "d4ef3f4c5233d37b3644c85b6dfbbbe8b5eff4b5a7ca94eb04eb9c79106dec44",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-welcome:ben",
