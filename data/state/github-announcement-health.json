@@ -1,4 +1,6 @@
 {
-  "last_reported_at": "2026-12-01T23:15:11.821575Z",
-  "reported_event_ids": []
+  "last_reported_at": "2026-12-09T09:05:12.859843Z",
+  "reported_event_ids": [
+    "github-announcement:pr_updated:c3593aca4bc8a76915aa7f22"
+  ]
 }
