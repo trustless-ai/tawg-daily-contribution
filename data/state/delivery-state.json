@@ -17284,6 +17284,25 @@
     "updated_at": "2026-10-20T17:35:12.244798Z"
   },
   {
+    "content_sha256": "3683bacdae2883bc8dd8d94722fe8ce3e5055517c009b90cd9e231fefc139519",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-introduction:barna",
+    "destination": "tawg",
+    "job_id": "member-introduction:barna",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-09T09:50:11.749053Z",
+    "reply_text": "@realbarnakiss Barna, so glad you found your way here! 🎉\n\nTrustless AI didn't start with a manifesto. It grew out of open-source work and ERC conversations, from people scattered across the world who kept bumping into each other while building, reviewing, and arguing over specs. Builders, researchers, reviewers, EIP authors, all pulling in roughly the same direction: turning half-formed ideas into research, standards, careful reviews, and code that actually runs.\n\nThe thread tying it together is simple. We're tired of \"trust me.\" We want AI and blockchain results you can inspect, verify, or recompute yourself, rather than take on faith.\n\nThat's really the whole vibe here, and it makes joining easy. No formalities needed. Drop into a thread, ask the question you think is too basic, float an idea that's still half-baked, or just grab something interesting and run with it. A lot of the good stuff here started exactly that way.\n\nLooking forward to seeing what you bring to the mix, Barna. 👋",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-09T09:50:11.749053Z"
+  },
+  {
     "content_sha256": "b25757114d406bacd223f912b91cd6e90144819c8fd7b8cc69bc7965cab4e518",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-introduction:ben",
