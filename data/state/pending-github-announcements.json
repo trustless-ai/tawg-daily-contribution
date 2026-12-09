@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "ThoughtProof",
-    "event_id": "github-announcement:pr_updated:8d59034efa8adf1e2e0de3f2",
-    "kind": "pr_updated",
-    "number": 26,
-    "occurred_at": "2026-12-09T14:13:50Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
   }
 ]
