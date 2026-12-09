@@ -15150,6 +15150,25 @@
     "updated_at": "2026-11-09T11:45:09.219705Z"
   },
   {
+    "content_sha256": "db54be0ae20264742f969014464748dc7a04f47bb34702c1e06beb1d6bdc20e5",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:c3593aca4bc8a76915aa7f22",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:c3593aca4bc8a76915aa7f22",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-09T09:05:12.859843Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#26 docs: add escrow pre-execution composition profile \\(v0.4.4\\)](https://github.com/trustless-ai/agent-ercs/pull/26)\nNew commits from [ThoughtProof](https://github.com/ThoughtProof)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-09T09:05:12.859843Z"
+  },
+  {
     "content_sha256": "2914a98647f2f7e762f67743de45abf0be7a96abba9af0623365a1827dbae2cc",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:c3797b7731538de28d268014",
