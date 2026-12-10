@@ -457,20 +457,11 @@ class ProductionRuntime:
                     "reason=no_new_message_event",
                     flush=True,
                 )
-            attention = [
-                entry
-                for entry in all_entries
-                if entry.status is InboxStatus.NEEDS_ATTENTION
-            ]
-            if attention:
-                oldest = min(entry.enqueued_at for entry in attention)
-                print(
-                    "tawg_event=inbox_alert "
-                    f"status=needs_attention count={len(attention)} "
-                    f"oldest_age_seconds={max(0, int((now - oldest).total_seconds()))} "
-                    "reason=retry_exhausted",
-                    flush=True,
-                )
+            # Needs-attention entries are already alerted once when they enter that
+            # state (see the transition alert in the drain loop). Re-printing them on
+            # every maintenance tick turned a single stuck envelope into ~12 alerts an
+            # hour, drowning the log; recovery stays observable through
+            # inbox_drain(... needs_attention=N ...) and the retained state file.
             ambiguous_entries = [
                 entry
                 for entry in all_entries

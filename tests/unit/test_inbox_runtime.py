@@ -481,7 +481,10 @@ async def test_delivery_failure_exhaustion_alerts_and_stays_observable(
     maintenance_output = capsys.readouterr().out
     assert "tawg_event=inbox_drain" in maintenance_output
     assert "needs_attention=1" in maintenance_output
-    assert "status=needs_attention count=1" in maintenance_output
+    # The transition already alerted once; maintenance ticks must not re-print the
+    # same needs-attention alert on every drain (otherwise one stuck envelope floods
+    # the log roughly twelve times an hour).
+    assert "status=needs_attention count=1" not in maintenance_output
     assert entries(root=INBOX_ROOT, bot_key="bot")[0].status is (
         InboxStatus.NEEDS_ATTENTION
     )
