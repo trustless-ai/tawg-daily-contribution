@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_updated:d131950b41272190c3d42d63",
-    "kind": "pr_updated",
-    "number": 1,
-    "occurred_at": "2026-12-10T10:14:17Z",
-    "repository": "trustless-ai/eip7702-rescue",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "SPEC: front-running the 7702 authorization; rescuing an agent identity under ERC-8373"
   }
 ]
