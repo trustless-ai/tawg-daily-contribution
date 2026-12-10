@@ -8,5 +8,15 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "event_id": "github-announcement:pr_merged:7ae6f966fcc18ed5b37892e1",
+    "kind": "pr_merged",
+    "number": 32,
+    "occurred_at": "2026-12-10T00:16:01Z",
+    "repository": "trustless-ai/tawg-daily-contribution",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(inbox): stop re-alerting stuck entries on every maintenance tick"
   }
 ]
