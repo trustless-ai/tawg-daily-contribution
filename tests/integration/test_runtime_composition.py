@@ -527,6 +527,7 @@ async def test_scheduled_source_scan_is_bounded_and_logs_safe_failure(
     assert checkpoint.operations == []
     captured = capsys.readouterr().out
     assert "code=source_check_failed" in captured
+    assert "detail=<redacted>" in captured
     assert "provider-secret-body" not in captured
 
 
@@ -1555,6 +1556,32 @@ async def test_script_checkpoint_reports_only_safe_failure(
     with pytest.raises(RuntimeFailure, match="checkpoint failed") as captured:
         await ScriptCheckpoint(tmp_path / "script.sh").publish("operation", tmp_path)
     assert "secret" not in str(captured.value)
+    assert "rc=1" in str(captured.value)
+    assert "kind=unknown" in str(captured.value)
+
+
+@pytest.mark.asyncio
+async def test_script_checkpoint_names_push_failure_without_echoing_stderr(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    class Process:
+        returncode = 1
+
+        async def communicate(self) -> tuple[bytes, bytes]:
+            return b"", b"remote: Permission to trustless-ai/repo.git denied to secret"
+
+    async def create(*args: Any, **kwargs: Any) -> Process:
+        del args, kwargs
+        return Process()
+
+    monkeypatch.setattr(runtime_module.asyncio, "create_subprocess_exec", create)
+
+    with pytest.raises(RuntimeFailure) as captured:
+        await ScriptCheckpoint(tmp_path / "script.sh").publish("operation", tmp_path)
+    message = str(captured.value)
+    assert "kind=remote" in message
+    assert "Permission" not in message
+    assert "secret" not in message
 
 
 @pytest.mark.asyncio
