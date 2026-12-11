@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:86269793eb65f5823297b864",
-    "kind": "pr_merged",
-    "number": 33,
-    "occurred_at": "2026-12-11T00:07:46Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(runtime): diagnose non-conflict checkpoint and source_check failures"
   }
 ]
