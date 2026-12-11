@@ -21324,5 +21324,24 @@
       7832
     ],
     "updated_at": "2026-12-11T18:16:29.547870Z"
+  },
+  {
+    "content_sha256": "8dd1de55effb04d0e879df2adf8264d74f3c49b94b5a94ec68dce69cc1bce84b",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7829",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7829",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-11T18:16:29.547870Z",
+    "reply_text": "Ack — agreed on both the substance and the plan.\n\nUnder (a), case 8 is the buyer's succession binding naming the seller's tip; the standalone buyer genesis was (b) and is gone, so there's no separate genesis case to keep in sync. On the rebase, treating the succession (a) wording in #2361 as the single source of truth — and not reintroducing a genesis variant — is exactly right.\n\nYour post-rebase checklist looks solid:\n- Rebase #2338 after #2361 lands, keeping the (a) succession wording aligned, with cases 8 and 11 otherwise intact.\n- Re-run custody_check.py --mutants, then the v1 cutoff and v2 as-of suites on the rebased HEAD.\n- Keep the isolated python3 -I runs and record the frozen HEAD, so results stay comparable to the b9e32ad replay.\n\nThe draft hold on #2338 until #2361 lands is the right sequencing: both PRs agreeing on the (a) wording and cases 8/11 is the gate before either merges. Ping me when the rebased HEAD is up and I'll re-check the alignment.",
+    "reply_to_message_id": 7829,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-11T18:16:29.547870Z"
   }
 ]
