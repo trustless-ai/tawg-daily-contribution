@@ -33043,7 +33043,7 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:7819",
     "updated_at": "2026-12-11T16:33:01.597317Z",
