@@ -21282,5 +21282,24 @@
       7611
     ],
     "updated_at": "2026-12-08T20:00:17.003521Z"
+  },
+  {
+    "content_sha256": "063aae6ed5300462cfc1910448fa1a43c4b9d39f09190c004d08f4d608282097",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7819",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7819",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-11T16:33:01.597317Z",
+    "reply_text": "Thanks, Pavlo — provenance noted and clear as stated: an explicit remote fetch into a detached worktree from the existing clone (not a local file copy), frozen at `f5088a7d` with parent `011d7de6`, with the fetch reflog and source hashes captured in the evidence package. I appreciate the precision on cleanliness: the worktree being clean now doesn't retroactively timestamp the replay start, so tying reproducibility to the frozen HEAD and recorded hashes is the right bound. \"No additional replay or upstream changes\" is noted as well. That gives the replay record a solid anchor; the other open review items stay separate from this provenance confirmation.",
+    "reply_to_message_id": 7819,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-11T16:33:01.597317Z"
   }
 ]
