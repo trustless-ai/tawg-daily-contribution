@@ -269,11 +269,44 @@ class ScriptCheckpoint(DeliveryCheckpoint):
             stderr=asyncio.subprocess.PIPE,
         )
         stdout, stderr = await process.communicate()
-        del stdout, stderr
+        del stdout
         if process.returncode == 75:
             raise RepositoryConflict
         if process.returncode != 0:
-            raise RuntimeFailure("repository checkpoint failed")
+            # Keep the exit status and a coarse, content-free classification of
+            # stderr: a non-conflict checkpoint failure used to reach the
+            # production log as a bare "exception=RuntimeFailure", so a push
+            # failure, a vault-lint error and a rejected operation id looked
+            # identical. The stderr text itself is never logged because it can
+            # carry credentials.
+            raise RuntimeFailure(
+                "repository checkpoint failed"
+                f" rc={process.returncode}"
+                f" kind={_checkpoint_failure_kind(stderr)}"
+            )
+
+
+_CHECKPOINT_FAILURE_KINDS: tuple[tuple[str, str], ...] = (
+    ("vault", "vault"),
+    ("permission denied", "auth"),
+    ("authentication", "auth"),
+    ("403", "auth"),
+    ("could not resolve host", "network"),
+    ("connection", "network"),
+    ("timed out", "network"),
+    ("non-fast-forward", "non_fast_forward"),
+    ("fetch first", "non_fast_forward"),
+    ("remote:", "remote"),
+)
+
+
+def _checkpoint_failure_kind(stderr: bytes) -> str:
+    """Name the failure class without leaking the stderr body."""
+    text = stderr.decode("utf-8", "replace").lower()
+    for needle, kind in _CHECKPOINT_FAILURE_KINDS:
+        if needle in text:
+            return kind
+    return "unknown"
 
 
 @dataclass(frozen=True, slots=True)
@@ -1183,10 +1216,19 @@ class _LivePipeline:
         except RepositoryConflict:
             raise
         except Exception as error:
+            # Log a message too, not just the exception class: a bare
+            # "exception=RuntimeFailure" gave an operator nothing to act on
+            # when this phase failed once live on 2026-12-10. Only our own
+            # checkpoint failure message is known to be content-free; anything
+            # else may quote a provider body, so it is redacted.
+            detail = " ".join(str(error).split())[:200]
+            if not detail.startswith("repository checkpoint failed "):
+                detail = "<redacted>"
             _safe_log(
                 "source_check",
                 "source_check_failed",
                 exception=type(error).__name__,
+                detail=detail,
             )
             raise RuntimeFailure("source check incomplete") from None
         self.source_checked_at = now
