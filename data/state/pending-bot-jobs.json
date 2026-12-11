@@ -33130,7 +33130,7 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "message_candidate",
     "trigger_record_id": "tg:tawg:7829",
     "updated_at": "2026-12-11T18:16:29.547870Z",
