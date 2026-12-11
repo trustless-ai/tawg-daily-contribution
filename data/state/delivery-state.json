@@ -21303,5 +21303,24 @@
       7821
     ],
     "updated_at": "2026-12-11T16:33:01.597317Z"
+  },
+  {
+    "content_sha256": "64eb1e7b7bd58102487ca23362cfebe3d086c85348359a7e51326687dc9b117a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:7828",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:7828",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-11T18:16:29.547870Z",
+    "reply_text": "Good signal, and thanks for stating the scope clearly. The faf01463 replay is consistent across both interpreters: 149 checks reproduced (23 / 51 / 55 / 13 / 7 across terminal_signer, successor_paths, terminal_resolution, terminal_transfer, terminal_message) with 64/64 mutants killed and zero survivors. That lines up with the expanded terminal-signer scope described for faf01463 — S5–S8 plus the two resolution cases and three new mutants — and shows the earlier checker gap at f5088a7d is covered in the newer head.\n\nKeeping it labeled a replay rather than an approval is the right call. It establishes reproducibility of the vectors and mutants at that frozen head, not the open normative questions: terminal PQ authority, authenticated history completeness, and recovery-epoch consumption still need their own resolution, and the #2338/#2361 merge order remains the integration gate rather than a replay question.\n\nOnce the draft settles, pinning this replay summary beside the PR head would help the next reviewer see exactly what was reproduced versus what is still open.",
+    "reply_to_message_id": 7828,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-11T18:16:29.547870Z"
   }
 ]
