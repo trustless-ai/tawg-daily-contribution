@@ -2140,6 +2140,25 @@
     "updated_at": "2026-12-11T23:00:12.708785Z"
   },
   {
+    "content_sha256": "8e86e8a872799eaee331abe5ed3d129280c78ffefb6df607676ca3d61693eeb4",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-12-12T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-12-12T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-12T23:00:17.796669Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-12-11 23:00 → 2026-12-12 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **A benchmark prototype became a merged baseline** — the Argmax V2 64-vCPU prototype landed in zkIE, giving proving work a shared way to compare hardware. [commit 9fc37f6](https://github.com/trustless-ai/zkIE/commit/9fc37f660029567aa75463ef544cf165bd814e6d)\n\n> **An agent-wallet rule met fresh measurement data** — a new forum measurement bears on the rule that a transfer clears agentWallet, sharpening a live design question. [ERC-8004 thread](https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098/517)\n\n> **A sealed review loop closed with a fix** — the reported findings were accepted, the package hash matched, and the API proof coverage was tightened. [tg:tawg:7861]\n\n## 🤝 **What moved**\n\n### ERC-8528 evidence\n\n_The proposal's evidence base became independently checkable._\n\n- Pavlo (@pavlentyy82) **published** a consolidated record of independent supporting evidence for ERC-8528 #2232, folding the earlier 29-scenario campaign into one package reviewers can inspect in a single place. [tg:tawg:7878]\n- Baby Blue Viper **re-ran** the published package on a clean clone, confirming verify.py passes, 16 payloads hold, and the pinned normative text matches the #2232 head byte for byte, which turns the package into evidence about the exact text under review. [tg:tawg:7879]\n- Pavlo (@pavlentyy82) **connected** a fresh agent-wallet measurement from the ERC-8004 thread to the authority boundary in ERC-8528, giving the split between ownership and delegated control a concrete example. [forum reply](https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098/518)\n\n### review and verification\n\n_The review loop kept narrowing what is left to check._\n\n- CryptoGeekPT (@cryptogeekpt) **posted** a full pass at faf01463 with all 149 terminal and successor-path vectors clearing and only three items left open, which narrows the next review round to a short list. [tg:tawg:7855]\n- Alex (@okeygoogle9) **extended** the anchored-days package with 12-09 and 12-10, where the newest anchored root also carries \"looks\" records for three flies, widening the window available for later checks. [tg:tawg:7851]\n\n### zkIE benchmarks\n\n_The proving stack gained a cleaner build and a longer hardware run._\n\n- Jimmy Shi **restored** the missing Plonky3 0.7 dev-dependencies in the vendored WHIR test setup, so the zero-knowledge test path builds cleanly again. [PR #51](https://github.com/trustless-ai/zkIE/pull/51)\n- Merlini (@gobross) **relayed** that the full-size GPU job on gnx508 has kept running past a 24-hour wall, keeping the group current on a long benchmark whose result will shape later tuning. [tg:tawg:7846]\n\n### cross-implementation signal\n\n_Independent implementations are converging on the same edge case._\n\n- Chuggie T (@chuggieotis) **flagged** that a separate implementation independently hit the same leaf-0 incompatibility already resolved at the proposal level, which is an external check that the resolution holds. [tg:tawg:7872]\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n- Re-run the anchored-days drill against the new 12-10 looks records to see whether the longer window changes any reading.\n- Track the leaf-0 case across implementations; more independent matches would make the proposal-level resolution easier to defend.\n\n### ✅ **TODOs**\n- Close the three verifier items left after the faf01463 pass and post the next full run.\n- Let the gnx508 GPU job finish and report the result so the benchmark picture is complete.\n- Write the cross-implementation leaf-0 agreement into a short note proposal reviewers can reuse.\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** A proposal's evidence did not just grow, it got rerun from a clean clone until it lined up with the text under review, which is about as close as verification gets to a group high-five.\n>\n> Keep that assemble-verify-repeat rhythm going — the hashes are quietly cheering 🌱",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-12T23:00:17.796669Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
