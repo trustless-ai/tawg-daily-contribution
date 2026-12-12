@@ -11,16 +11,6 @@
   },
   {
     "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:c5cf3efedcbe08e9b4e27174",
-    "kind": "pr_merged",
-    "number": 52,
-    "occurred_at": "2026-12-12T12:03:52Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Add Argmax V2 benchmark prototype and 64-vCPU results"
-  },
-  {
-    "author_login": "JimmyShi22",
     "event_id": "github-announcement:pr_merged:18c8cbb3f4053d3ae9ead2bd",
     "kind": "pr_merged",
     "number": 51,
