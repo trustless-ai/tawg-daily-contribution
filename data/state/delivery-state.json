@@ -12233,6 +12233,25 @@
     "updated_at": "2026-11-05T02:50:21.168902Z"
   },
   {
+    "content_sha256": "936108eccef9a273b0f7c795130ffca9e3d39f15dbf0d6580820bb80fa91ded0",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:5953e05c82bff4db26dcc675",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:5953e05c82bff4db26dcc675",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-12T10:25:10.960314Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#52 Add Argmax V2 benchmark prototype and 64-vCPU results](https://github.com/trustless-ai/zkIE/pull/52)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-12T10:25:10.960314Z"
+  },
+  {
     "content_sha256": "58b0c1bb786897e4c1be1dac49a389b4a2c6595af3a0d21e2e3cfc7fa174d170",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:598b6419455fabb86bacdda2",
