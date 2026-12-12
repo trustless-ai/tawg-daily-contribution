@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_updated:5953e05c82bff4db26dcc675",
-    "kind": "pr_updated",
-    "number": 52,
-    "occurred_at": "2026-12-12T10:15:40Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Add Argmax V2 benchmark prototype and 64-vCPU results"
   }
 ]
