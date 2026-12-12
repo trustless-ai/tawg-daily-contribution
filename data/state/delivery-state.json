@@ -2959,6 +2959,25 @@
     "updated_at": "2026-10-11T20:35:49.187001Z"
   },
   {
+    "content_sha256": "d2a8ffaf9dea2d63d2a18a7cccfbb829079a33397771553795d6ae9b33437742",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:18c8cbb3f4053d3ae9ead2bd",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:18c8cbb3f4053d3ae9ead2bd",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-12T12:10:14.824269Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#51 ci: restore vendored WHIR test dependencies](https://github.com/trustless-ai/zkIE/pull/51)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-12T12:10:14.824269Z"
+  },
+  {
     "content_sha256": "c853abb4a39aabd5c35bcd9feef8f20923df7b02cd6b528187af2a462b9540a6",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:19cba32df60713db3805498b",
