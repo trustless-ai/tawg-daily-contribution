@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_opened:980ad1b59241dc1a65d21c0e",
-    "kind": "pr_opened",
-    "number": 53,
-    "occurred_at": "2026-12-13T18:18:05Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "zkIE V2: core framework development"
   }
 ]
