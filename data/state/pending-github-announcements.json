@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "event_id": "github-announcement:pr_opened:d582aea2ebc94587ae01473e",
-    "kind": "pr_opened",
-    "number": 15,
-    "occurred_at": "2026-12-13T02:48:43Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: record the GPU Groth16 run of FlashProve's full-size example"
   }
 ]
