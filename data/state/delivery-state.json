@@ -4994,6 +4994,25 @@
     "updated_at": "2026-09-07T10:05:13.367264Z"
   },
   {
+    "content_sha256": "67668b973f9cf8246ebe76cda17ab35fab450caadc005a95f23accf254685737",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:9edae16526506b21a5f7c33a",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:9edae16526506b21a5f7c33a",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-13T13:55:08.229411Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#15 docs: record the GPU Groth16 run of FlashProve's full-size example](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/15)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-13T13:55:08.229411Z"
+  },
+  {
     "content_sha256": "13050d8ab7c2cb687fad8e53236e8061727805cfe05e0495dbb3ef9be2e7065c",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:a0f95b25619d1e5bc17b68c9",
