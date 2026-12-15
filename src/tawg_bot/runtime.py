@@ -1180,6 +1180,7 @@ class _LivePipeline:
         await self.checkpoint.publish(f"telegram-intake:{int(now.timestamp())}", self.root)
 
     async def source_check(self, now: datetime) -> None:
+        started_at = monotonic()
         try:
 
             async def scan_all() -> tuple[ScopedScanResult, GitHubAnnouncementBatch]:
@@ -1188,7 +1189,13 @@ class _LivePipeline:
                     now=now,
                 )
                 if scoped.failed_sources:
-                    raise RuntimeFailure("source check incomplete")
+                    # Names are our own config identifiers (repo:*, topic:<id>,
+                    # ethereum-ercs-pr:<n>), never provider content, so they are
+                    # safe to surface: a bare "incomplete" was undiagnosable.
+                    raise RuntimeFailure(
+                        "source check incomplete: "
+                        + ",".join(scoped.failed_sources)
+                    )
                 announcements = await self.github_announcements.scan(now=now)
                 return scoped, announcements
 
@@ -1218,17 +1225,24 @@ class _LivePipeline:
         except Exception as error:
             # Log a message too, not just the exception class: a bare
             # "exception=RuntimeFailure" gave an operator nothing to act on
-            # when this phase failed once live on 2026-12-10. Only our own
-            # checkpoint failure message is known to be content-free; anything
+            # when this phase failed once live on 2026-12-10. Our own two
+            # messages are known to be content-free and carry the diagnosis
+            # (failed source names / timeout budget), so they are kept; anything
             # else may quote a provider body, so it is redacted.
+            elapsed = monotonic() - started_at
             detail = " ".join(str(error).split())[:200]
-            if not detail.startswith("repository checkpoint failed "):
+            if isinstance(error, TimeoutError):
+                detail = f"timeout after {elapsed:.1f}s"
+            elif not detail.startswith(
+                ("repository checkpoint failed ", "source check incomplete: ")
+            ):
                 detail = "<redacted>"
             _safe_log(
                 "source_check",
                 "source_check_failed",
                 exception=type(error).__name__,
                 detail=detail,
+                elapsed_seconds=f"{elapsed:.1f}",
             )
             raise RuntimeFailure("source check incomplete") from None
         self.source_checked_at = now
