@@ -2329,6 +2329,25 @@
     "updated_at": "2026-10-14T10:40:36.375332Z"
   },
   {
+    "content_sha256": "d5edbb322b4dedbdf438acfaa26d7c0e4e1c53074010ac17693712140d282ffd",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:issue_opened:6ae2956893a09d36269e9c33",
+    "destination": "tawg",
+    "job_id": "github-announcement:issue_opened:6ae2956893a09d36269e9c33",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-15T13:25:11.436232Z",
+    "reply_text": "🆕 **New issue** in [trustless-ai/verifiable-execution-claim-authorization](https://github.com/trustless-ai/verifiable-execution-claim-authorization)\n[#18 ERC-8004 on Base: one wallet-only match in 18 validation requests](https://github.com/trustless-ai/verifiable-execution-claim-authorization/issues/18)\nOpened by [pipavlo82](https://github.com/pipavlo82)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-15T13:25:11.436232Z"
+  },
+  {
     "content_sha256": "e0573d01931f9f83618602e0b4149d3110380139aa97c7b044f3923915ddcd7a",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:issue_opened:7c3756baaab166c928023b18",
