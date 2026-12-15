@@ -532,6 +532,68 @@ async def test_scheduled_source_scan_is_bounded_and_logs_safe_failure(
 
 
 @pytest.mark.asyncio
+async def test_source_scan_failure_names_the_failed_sources(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    scaffold(tmp_path)
+    checkpoint = Checkpoint()
+
+    async with httpx.AsyncClient() as client:
+        pipeline = _LivePipeline(tmp_path, client=client, checkpoint=checkpoint, now=NOW)
+
+        class Scanner:
+            async def scan(self, **kwargs: Any) -> ScopedScanResult:
+                del kwargs
+                return ScopedScanResult(
+                    observations=(),
+                    github_cursors={},
+                    magicians_cursors={},
+                    failed_sources=("repo:agent-ercs", "magicians:25098"),
+                )
+
+        pipeline.scoped_scanner = Scanner()  # type: ignore[assignment]
+        with pytest.raises(RuntimeFailure, match="source check incomplete"):
+            await pipeline.source_check(NOW)
+
+    captured = capsys.readouterr().out
+    assert "code=source_check_failed" in captured
+    assert "magicians:25098" in captured
+    assert "repo:agent-ercs" in captured
+    assert "elapsed_seconds=" in captured
+    assert checkpoint.operations == []
+
+
+@pytest.mark.asyncio
+async def test_source_scan_timeout_reports_the_budget_it_hit(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    scaffold(tmp_path)
+    checkpoint = Checkpoint()
+
+    async def timed_out(awaitable: Any, *, timeout: float) -> Any:
+        del timeout
+        close = getattr(awaitable, "close", None)
+        if close is not None:
+            close()
+        raise TimeoutError
+
+    monkeypatch.setattr(runtime_module.asyncio, "wait_for", timed_out)
+
+    async with httpx.AsyncClient() as client:
+        pipeline = _LivePipeline(tmp_path, client=client, checkpoint=checkpoint, now=NOW)
+        with pytest.raises(RuntimeFailure, match="source check incomplete"):
+            await pipeline.source_check(NOW)
+
+    captured = capsys.readouterr().out
+    assert "exception=TimeoutError" in captured
+    assert "detail=timeout after" in captured
+    assert checkpoint.operations == []
+
+
+@pytest.mark.asyncio
 async def test_scheduled_knowledge_refresh_is_a_model_free_compatibility_noop(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
