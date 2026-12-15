@@ -8,5 +8,15 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "pipavlo82",
+    "event_id": "github-announcement:issue_opened:6ae2956893a09d36269e9c33",
+    "kind": "issue_opened",
+    "number": 18,
+    "occurred_at": "2026-12-15T13:08:14Z",
+    "repository": "trustless-ai/verifiable-execution-claim-authorization",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "ERC-8004 on Base: one wallet-only match in 18 validation requests"
   }
 ]
