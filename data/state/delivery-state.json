@@ -22304,10 +22304,12 @@
     "reply_to_message_id": 8033,
     "safe_error_code": null,
     "schema_version": "tawg.delivery-attempt.v1",
-    "sent_at": null,
-    "status": "sending",
-    "telegram_chat_id": null,
-    "telegram_message_ids": [],
+    "sent_at": "2026-12-16T10:25:34.613957Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      8036
+    ],
     "updated_at": "2026-12-16T10:25:34.613957Z"
   }
 ]
