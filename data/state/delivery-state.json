@@ -2224,6 +2224,25 @@
     "updated_at": "2026-12-15T23:00:16.115317Z"
   },
   {
+    "content_sha256": "54ba69f785efc882e4f1deecc933567cd675e349574391b5f5bfc562d53b8e38",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-12-16T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-12-16T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-16T23:00:18.273413Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-12-15 23:00 → 2026-12-16 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **Independent replay came back clean** — all 27 replay cases reproduced and all 15 mutation variants were detected. [tg:tawg:8023]\n\n> **ERC-8004 validation comparison verified** — the eight-field check matched across 18 requests from seven agents. [issue #18 comment](https://github.com/trustless-ai/verifiable-execution-claim-authorization/issues/18#issuecomment-7775629606)\n\n> **Vector finding reclassified** — a suspected break in the ERC-8373 vectors became a documented security consideration. [tg:tawg:8037]\n\n## 🤝 **What moved**\n\n### ERC-8373\n\n_The vector wording moved through a clarification pass and back into the PR._\n\n- Pavlo (@pavlentyy82) **Reviewed** the proposed anchor wording and backed keeping the anchor definition and existing vectors unchanged, flagging two small clarifications about the external cutoff ahead of the PR. [tg:tawg:8040]\n- Merlini (@gobross) **Folded** the clarifications into the wording, showing that with C = T − d the existing strict comparison gives exactly t + d < T and noting the batch is stated as an upper bound only, which closes the loop on the definition. [tg:tawg:8041]\n\n### ERC-8004\n\n_The validation-registry work reached a verified, cross-checked result._\n\n- Pavlo (@pavlentyy82) **Documented** the ERC-8004 on Base finding of a single wallet-only match across 18 validation requests, giving the group a clear record of the finding and its evidence. [issue #18](https://github.com/trustless-ai/verifiable-execution-claim-authorization/issues/18)\n- AgentAuditOffice **Confirmed** a match on the ERC-8004 thread and pointed readers to a public generator repository, so the comparison can be reproduced outside the original context. [thread post](https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098/541)\n\n### flashprove-onchain-verifier\n\n_The proving pipeline moved to a packaged, larger-scale run._\n\n- Jimmy Shi **Released** flashprove-onchain-verifier v1.1.2 with a full-size GPU Groth16 proof from the Deucalion A100 run, giving the group a packaged proof artifact to build on. [v1.1.2](https://github.com/trustless-ai/flashprove-onchain-verifier/releases/tag/v1.1.2)\n\n### ERC-8354\n\n_A spec review confirmed alignment with the current text._\n\n- Zexo (@zexoverz) **Reviewed** PR #26 at commit dac1294e against the current ERC-8354 text and confirmed that the action commitment and the direct consume() executor rule in §4 match the spec, giving that change a clear cross-check. [tg:tawg:7991]\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n\n- Worked examples for the external-cutoff relationship between T, d and C could sit beside the updated anchor wording\n- The eight-field comparison could be rerun on other ERC-8004 deployments using the generator shared on the thread\n- A short write-up of the full-size GPU proof setup could make that run easier to repeat\n\n### ✅ **TODOs**\n\n- Land the remaining clarifications on the ERC-8373 wording and re-check the vector suite against the updated text\n- Resolve the outstanding review comments on ERC-8354 PR #26 so the alignment review can close\n- File the Security Consideration note alongside the ERC-8373 record while leaving the existing vectors untouched\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** a vector question turned into a documented security note, and a quick wording pass settled the definition before the PR.\n>\n> Keep the review loop this tight and the standards work will feel less like a maze and more like a relay — nice handoffs today! 🚀",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-16T23:00:18.273413Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
