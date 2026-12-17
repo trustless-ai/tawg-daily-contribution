@@ -1184,10 +1184,20 @@ class _LivePipeline:
         try:
 
             async def scan_all() -> tuple[ScopedScanResult, GitHubAnnouncementBatch]:
-                scoped = await self.scoped_scanner.scan(
-                    since=now - _SOURCE_RECHECK_INTERVAL,
-                    now=now,
+                # The two scans are independent read-only snapshots, so run them
+                # concurrently instead of spending the shared 60s budget twice.
+                # Exceptions are collected rather than racing, so whichever scan
+                # fails the phase still fails with its own diagnostic.
+                scoped, announcements = await asyncio.gather(
+                    self.scoped_scanner.scan(
+                        since=now - _SOURCE_RECHECK_INTERVAL,
+                        now=now,
+                    ),
+                    self.github_announcements.scan(now=now),
+                    return_exceptions=True,
                 )
+                if isinstance(scoped, BaseException):
+                    raise scoped
                 if scoped.failed_sources:
                     # Names are our own config identifiers (repo:*, topic:<id>,
                     # ethereum-ercs-pr:<n>), never provider content, so they are
@@ -1196,7 +1206,8 @@ class _LivePipeline:
                         "source check incomplete: "
                         + ",".join(scoped.failed_sources)
                     )
-                announcements = await self.github_announcements.scan(now=now)
+                if isinstance(announcements, BaseException):
+                    raise announcements
                 return scoped, announcements
 
             result, announcement_batch = await asyncio.wait_for(

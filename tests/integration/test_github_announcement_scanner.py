@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import asyncio
 import json
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -8,6 +9,7 @@ from typing import Any
 import pytest
 
 from tawg_bot.github_announcements import (
+    _SNAPSHOT_CONCURRENCY,
     GitHubAnnouncementKind,
     GitHubAnnouncementRejected,
     GitHubAnnouncementScanner,
@@ -431,3 +433,59 @@ async def test_invalid_or_incomplete_github_page_fails_without_state_change(
         await scanner.scan(now=NOW + timedelta(minutes=30))
 
     assert (tmp_path / "data/state/github-announcement-state.json").read_bytes() == before
+
+
+class _ConcurrencyClient:
+    """Records how many snapshot requests overlap in flight."""
+
+    def __init__(self, repositories: list[str]) -> None:
+        self.repositories = repositories
+        self.in_flight = 0
+        self.max_in_flight = 0
+
+    async def get_json(
+        self, path: str, params: dict[str, object] | None = None
+    ) -> list[Any] | dict[str, Any]:
+        self.in_flight += 1
+        self.max_in_flight = max(self.max_in_flight, self.in_flight)
+        try:
+            await asyncio.sleep(0.02)
+            assert params is not None
+            if params["page"] != 1:
+                return []
+            if path == "/orgs/trustless-ai/repos":
+                return [
+                    {
+                        "id": index,
+                        "name": name,
+                        "full_name": f"trustless-ai/{name}",
+                        "private": False,
+                    }
+                    for index, name in enumerate(self.repositories, start=1)
+                ]
+            if path.endswith("/pulls") or path.endswith("/issues"):
+                return []
+            raise AssertionError(f"unexpected path {path}")
+        finally:
+            self.in_flight -= 1
+
+
+@pytest.mark.asyncio
+async def test_snapshot_fetches_repositories_with_bounded_concurrency(
+    tmp_path: Path,
+) -> None:
+    # A serial snapshot costs four round trips per repository and used to burn
+    # the whole 60s source_check budget on a slow GitHub day (live 2026-12-17).
+    client = _ConcurrencyClient(["alpha", "beta", "gamma", "delta"])
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)  # type: ignore[arg-type]
+
+    snapshot = await scanner._snapshot(previous=None)
+
+    assert [item.full_name for item in snapshot.repositories] == [
+        "trustless-ai/alpha",
+        "trustless-ai/beta",
+        "trustless-ai/gamma",
+        "trustless-ai/delta",
+    ]
+    assert client.max_in_flight > 1
+    assert client.max_in_flight <= _SNAPSHOT_CONCURRENCY
