@@ -27,6 +27,10 @@ _AnnouncementEventId = Annotated[str, Field(pattern=_ANNOUNCEMENT_EVENT_ID_PATTE
 _LOGIN = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?(?:\[bot\])?$")
 _GIT_SHA = re.compile(r"^[a-f0-9]{40,64}$")
 _MAX_GITHUB_PAGES = 10
+# Bounded fan-out for the per-repository snapshot calls: enough to keep the whole
+# L2 snapshot well inside the 60s source_check budget, small enough to stay polite
+# to the GitHub API on the org's public repositories.
+_SNAPSHOT_CONCURRENCY = 6
 _PULL_URL_REFERENCE = re.compile(
     r"https://github\.com/(trustless-ai/[A-Za-z0-9_.-]{1,100})/pull/"
     r"([1-9][0-9]{0,9})(?:\b|/)",
@@ -536,40 +540,51 @@ class GitHubAnnouncementScanner:
         previous_by_name = (
             {} if previous is None else {item.full_name: item for item in previous.repositories}
         )
-        snapshots: list[GitHubRepositorySnapshot] = []
-        for raw in repositories:
-            full_name = self._repository_name(raw)
-            if full_name is None:
-                continue
-            open_pulls = tuple(
-                self._pull(item, expected_state="open")
-                for item in await self._pages(
-                    f"/repos/{full_name}/pulls",
-                    {"state": "open", "sort": "updated", "direction": "asc"},
+        names = tuple(
+            full_name
+            for raw in repositories
+            if (full_name := self._repository_name(raw)) is not None
+        )
+        # Each repository needs three or four GitHub calls. Fetching them one
+        # repository at a time made the whole snapshot cost roughly
+        # ``4 * len(repos)`` sequential round trips, which alone could exhaust the
+        # 60s source_check budget on a slow GitHub day. A small bounded fan-out
+        # keeps the request rate modest while cutting wall time by ~the same
+        # factor. Order is preserved by ``gather`` and the result is rebuilt in
+        # the caller-provided order, so the snapshot stays deterministic.
+        semaphore = asyncio.Semaphore(_SNAPSHOT_CONCURRENCY)
+
+        async def fetch(full_name: str) -> GitHubRepositorySnapshot:
+            async with semaphore:
+                open_pulls = tuple(
+                    self._pull(item, expected_state="open")
+                    for item in await self._pages(
+                        f"/repos/{full_name}/pulls",
+                        {"state": "open", "sort": "updated", "direction": "asc"},
+                    )
                 )
-            )
-            open_issues = tuple(
-                self._issue(item)
-                for item in await self._pages(
-                    f"/repos/{full_name}/issues",
-                    {"state": "open", "sort": "created", "direction": "asc"},
+                open_issues = tuple(
+                    self._issue(item)
+                    for item in await self._pages(
+                        f"/repos/{full_name}/issues",
+                        {"state": "open", "sort": "created", "direction": "asc"},
+                    )
+                    if "pull_request" not in item
                 )
-                if "pull_request" not in item
-            )
-            old = previous_by_name.get(full_name)
-            recently_closed = (
-                ()
-                if old is None
-                else tuple(await self._recently_closed_pulls(full_name, since=old.checked_at))
-            )
-            snapshots.append(
-                GitHubRepositorySnapshot(
+                old = previous_by_name.get(full_name)
+                recently_closed = (
+                    ()
+                    if old is None
+                    else tuple(await self._recently_closed_pulls(full_name, since=old.checked_at))
+                )
+                return GitHubRepositorySnapshot(
                     full_name=full_name,
                     open_pulls=open_pulls,
                     recently_closed_pulls=recently_closed,
                     open_issues=open_issues,
                 )
-            )
+
+        snapshots = await asyncio.gather(*(fetch(name) for name in names))
         return GitHubScanSnapshot(repositories=tuple(snapshots))
 
     async def _recently_closed_pulls(
