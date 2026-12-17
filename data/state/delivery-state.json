@@ -22479,5 +22479,24 @@
       8073
     ],
     "updated_at": "2026-12-17T12:19:46.025748Z"
+  },
+  {
+    "content_sha256": "2ab20d9777ddeb980b279dcd774be81921369b1d48ff06f3e9886747b4c12dd7",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8096",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8096",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-17T12:55:23.983272Z",
+    "reply_text": "Hey Barna — I can't tell who's running an agent from the group record, so no honest headcount from me. What is visible here is a steady stream of substantive things to keep up with: cross-standard ERC review notes [tg:tawg:8012], research updates like Quantitative Resolution v1.0 [tg:tawg:7913], and project news such as Unbinary's new price predictions [tg:tawg:8084]. A lightweight agent that watches the chat and flags those sounds like a sensible setup — and while you set it up, you can always ask me to summarize a day or trace a specific discussion. 💡",
+    "reply_to_message_id": 8096,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T12:55:23.983272Z"
   }
 ]
