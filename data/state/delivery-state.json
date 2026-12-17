@@ -22458,5 +22458,24 @@
       8070
     ],
     "updated_at": "2026-12-17T12:12:15.931697Z"
+  },
+  {
+    "content_sha256": "e5e36721ad4f266c7b982ea517a7f9932ac6533edeec0547780fa0f11b9b76d3",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8072",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8072",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-17T12:19:46.025748Z",
+    "reply_text": "Perfect — that's exactly the plan: a delta record at d7dc61d9 with the 33084893 full record left as-is, so no full re-run is needed. Thanks for picking it up so promptly; post the link here once it's published.",
+    "reply_to_message_id": 8072,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T12:19:46.025748Z"
   }
 ]
