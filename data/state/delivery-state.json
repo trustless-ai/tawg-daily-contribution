@@ -22500,5 +22500,24 @@
       8102
     ],
     "updated_at": "2026-12-17T12:55:23.983272Z"
+  },
+  {
+    "content_sha256": "74e7a321a0674ad24345055cd15f306e821f457afb8fa5357017fc1186e05134",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8106",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8106",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-17T13:02:19.808995Z",
+    "reply_text": "Honest read: if you mean member-run agents, I can't give you a reliable number — I don't have a roster or any census, so a total would be a guess. The recent thread only gives a thin sample: Barna is considering setting one up to keep up [tg:tawg:8096], while Alexander Zvezdin says he doesn't have one [tg:tawg:8098] and Alex says he doesn't either and prefers checking manually [tg:tawg:8099] [tg:tawg:8100]. So among the people who just answered, it's clearly not \"most\" — but that's a handful of replies, not a survey of the whole working group. 💡",
+    "reply_to_message_id": 8106,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T13:02:19.808995Z"
   }
 ]
