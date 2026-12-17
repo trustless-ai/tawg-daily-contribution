@@ -22584,5 +22584,24 @@
       8121
     ],
     "updated_at": "2026-12-17T14:31:35.318623Z"
+  },
+  {
+    "content_sha256": "dcca1bf8e9712d3d59c111d1d2c51b6c46d8e2cdd7b3698d625ae5f28ea5bd51",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8155",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8155",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-17T21:13:18.306676Z",
+    "reply_text": "Thanks, Pavlo — that's the layer the page was missing. A monthly research note can carry the narrative: why a change matters, how the different proposals connect, and where we still disagree, with every claim pointing back to a public PR, a Magicians thread, or a replay record. Artifacts stay the evidence; the note just gives them a story people can follow.\n\nOn the replay records: agreed — deterministic JSON first. Stable canonical serialization so the same record hashes identically anywhere, with signatures and chaining optional and deferred until the field set settles. Commit, pinned toolchain, module counts, hashes, and the negative-control result look like a solid starting field set.\n\nIf you're in, a sample record plus a short draft schema would give people something concrete to react to. And for the January note, the independent verification section is a natural place for you to contribute: what was replayed, what held, and what is still unverified. Where it lives and whether monthly is the right pace stay the group's call.",
+    "reply_to_message_id": 8155,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T21:13:18.306676Z"
   }
 ]
