@@ -11500,6 +11500,25 @@
     "updated_at": "2026-11-04T10:56:56.687158Z"
   },
   {
+    "content_sha256": "fbd0abe7fdce6d86fd4a80bb8b44539442719c3b4d443c3f933eb7ac6a45d9ad",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:37b7cca6b07847b3128f3a7d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:37b7cca6b07847b3128f3a7d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-17T09:45:13.445928Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/eip7702-rescue](https://github.com/trustless-ai/eip7702-rescue)\n[#1 SPEC: front-running the 7702 authorization; rescuing an agent identity under ERC-8373](https://github.com/trustless-ai/eip7702-rescue/pull/1)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T09:45:13.445928Z"
+  },
+  {
     "content_sha256": "5f35cf04f308316609f163b7f716e70c6d2e383b6addc32df6514ef1fe49f3be",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:381962c829dc116f8710e48b",
