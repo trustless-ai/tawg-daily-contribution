@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "babyblueviper1",
-    "event_id": "github-announcement:pr_merged:dbe963b6e9706cba6c2666dd",
-    "kind": "pr_merged",
-    "number": 14,
-    "occurred_at": "2026-12-17T08:56:58Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "examples: AnchoredAgentVerifier (commitment-ID compare + isAnchored side by side) + forge test CI"
   }
 ]
