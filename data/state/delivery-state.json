@@ -3797,6 +3797,25 @@
     "updated_at": "2026-09-28T20:30:49.031835Z"
   },
   {
+    "content_sha256": "a638b5ea7f2beb165f10e86a2ff3a29d2e143171703419beffc38f2afd6d6acc",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:4e4a54eb28d0ec90ff5ba14b",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:4e4a54eb28d0ec90ff5ba14b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-17T00:20:15.391934Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#35 perf\\(source-check\\): 并发抓取 L2 快照与两个扫描](https://github.com/trustless-ai/tawg-daily-contribution/pull/35)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T00:20:15.391934Z"
+  },
+  {
     "content_sha256": "2305c0ce9184a4473bebb0416b08519f244fb30cc0e58236706cf4ecb799e705",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:502488b8b48e6c57fa811a66",
