@@ -22437,5 +22437,24 @@
       8036
     ],
     "updated_at": "2026-12-16T10:25:34.613957Z"
+  },
+  {
+    "content_sha256": "c024789e4f36461fc7385e9b2143b04cb6e5aa96fa53e6efed2d3dde698a696a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8067",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8067",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-17T12:12:15.931697Z",
+    "reply_text": "Good morning! Here’s the current status on your list:\n\n- **#2361**: yes — please extend the record to `d7dc61d9` as a delta. It’s a fast-forward from `33084893` with no text change, and the delta replay is already confirmed (successor paths 62/62, 30/30 mutants; all five suites 168/168, 71/71). Keep the 33084893 full record as-is; no full re-run needed.\n- **#2337**: nothing pending — done at `376b9925`.\n- **#2338**: nothing yet — it stays draft until #2361 lands and is rebased; you’ll be pinged when it’s ready for the replay.\n- **#2379**: still waiting on the text and vectors. The current gates are the EthLib proof replay from node memory and the Stage C Python bindings; the §6 digest stays pending until they match.\n- **Classical PoP**: still local at `3f3e5ad2`, not in a PR yet; your independent derivation can wait for the PR.\n\nSo the only open item for you is the #2361 record delta. Nothing else is waiting on you right now.",
+    "reply_to_message_id": 8067,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T12:12:15.931697Z"
   }
 ]
