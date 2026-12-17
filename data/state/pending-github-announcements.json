@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "zexoverz",
-    "event_id": "github-announcement:pr_merged:fdff6b591ee5b4c667ba42db",
-    "kind": "pr_merged",
-    "number": 54,
-    "occurred_at": "2026-12-17T17:02:40Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "One-command GPT-2 demo with pinned weight download"
   }
 ]
