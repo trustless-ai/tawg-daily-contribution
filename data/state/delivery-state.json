@@ -6107,6 +6107,25 @@
     "updated_at": "2026-09-07T21:45:13.282620Z"
   },
   {
+    "content_sha256": "917be588d087ecb16c8c58338697c9bc35a74f06e35cf9b209a741a7c41fdcbf",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:dbe963b6e9706cba6c2666dd",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:dbe963b6e9706cba6c2666dd",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-17T09:10:12.603865Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#14 examples: AnchoredAgentVerifier \\(commitment-ID compare + isAnchored side by side\\) + forge test CI](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/14)\nCongratulations, [babyblueviper1](https://github.com/babyblueviper1)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T09:10:12.603865Z"
+  },
+  {
     "content_sha256": "d293d9340d917fa445122e92e2ebd4432fcc30479009c2de37cca3a0f67c6628",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:ddbbfcca2dc6699cfb045485",
