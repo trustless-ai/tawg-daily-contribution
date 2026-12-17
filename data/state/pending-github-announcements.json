@@ -8,15 +8,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "event_id": "github-announcement:pr_merged:4e4a54eb28d0ec90ff5ba14b",
-    "kind": "pr_merged",
-    "number": 35,
-    "occurred_at": "2026-12-17T00:15:35Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "perf(source-check): 并发抓取 L2 快照与两个扫描"
   }
 ]
