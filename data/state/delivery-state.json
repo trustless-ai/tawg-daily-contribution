@@ -9383,6 +9383,25 @@
     "updated_at": "2026-10-04T04:25:44.271794Z"
   },
   {
+    "content_sha256": "6a43a203d147abd2704a1fa2e39be5c19018b8686d98d59e8692a58b969c8b61",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:d001be4b352b51326a9d00d9",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:d001be4b352b51326a9d00d9",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-17T07:35:11.011057Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#54 One-command GPT-2 demo with pinned weight download](https://github.com/trustless-ai/zkIE/pull/54)\nOpened by [zexoverz](https://github.com/zexoverz)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-17T07:35:11.011057Z"
+  },
+  {
     "content_sha256": "97e51f77dfd810dd05ac3307c5c87b6a48d3b9a4379a8036ed7ca5dc0388d3eb",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:d096de48f7dcc77297659f24",
