@@ -8,5 +8,15 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "event_id": "github-announcement:pr_opened:0a5c8f339de73e1d42ec7648",
+    "kind": "pr_opened",
+    "number": 109,
+    "occurred_at": "2026-12-17T22:41:20Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: lean-replay-record.v0, a checker for Lean proof-replay records"
   }
 ]
