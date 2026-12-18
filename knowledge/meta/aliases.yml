@@ -212,6 +212,12 @@ people:
     display_names:
     - Wiggle Giggle
     handles: {}
+  yan-liber:
+    display_names:
+    - yan Liber
+    handles:
+      telegram:
+      - liberho
   zexo:
     display_names:
     - Zexo
