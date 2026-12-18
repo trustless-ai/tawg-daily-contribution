@@ -1,5 +1,6 @@
 {
-  "attempts": 3,
-  "schema_version": "tawg.daily-attempt-limit.v1",
-  "window_id": "daily:2026-12-17T23:00:00Z"
+  "attempts": 1,
+  "in_flight_at": "2026-12-18T23:00:35Z",
+  "schema_version": "tawg.daily-attempt-limit.v2",
+  "window_id": "daily:2026-12-18T23:00:00Z"
 }
