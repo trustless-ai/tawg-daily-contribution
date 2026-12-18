@@ -19132,6 +19132,25 @@
     "updated_at": "2026-09-02T14:58:33.449564Z"
   },
   {
+    "content_sha256": "9d725bf90d56d33ad9686c7b45cd105ecf5c39de97323a9aa689a247ddb1ac52",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-welcome:yan-liber",
+    "destination": "tawg",
+    "job_id": "member-welcome:yan-liber",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-18T07:39:47.950747Z",
+    "reply_text": "@liberho Welcome to Trustless AI! 👋",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-18T07:39:47.950747Z"
+  },
+  {
     "content_sha256": "a1331e2ea624e55993a4b50541245ece33f1b947200558a1437c3f6d76281b90",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-welcome:繁星之上-2",
