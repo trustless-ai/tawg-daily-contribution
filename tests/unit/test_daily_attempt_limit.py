@@ -173,3 +173,102 @@ async def test_checkpoint_conflict_never_runs_model(tmp_path: Path) -> None:
             timeout_seconds=10,
         )
     assert ai.calls == 0
+
+
+class RecordingAi:
+    def __init__(self) -> None:
+        self.calls = 0
+
+    async def run(self, **kwargs: Any) -> dict[str, Any]:
+        self.calls += 1
+        return {"ok": True}
+
+
+def _write_state(root: Path, *, attempts: int, in_flight_at: str | None) -> Path:
+    path = root / "data/state/daily-attempt-limit.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(
+            {
+                "schema_version": "tawg.daily-attempt-limit.v2",
+                "window_id": "daily:2026-08-23T23:00:00Z",
+                "attempts": attempts,
+                "in_flight_at": in_flight_at,
+            }
+        )
+    )
+    return path
+
+
+@pytest.mark.asyncio
+async def test_preempted_restart_does_not_consume_another_attempt(tmp_path: Path) -> None:
+    # Attempt 3 is reserved, then the container is preempted before the model answers.
+    _write_state(tmp_path, attempts=3, in_flight_at="2026-08-23T23:04:00Z")
+    ai = RecordingAi()
+    checkpoint = Checkpoint()
+    guard = DailyAttemptLimit(
+        tmp_path,
+        window_id="daily:2026-08-23T23:00:00Z",
+        checkpoint=checkpoint,
+        ai=ai,
+        now=lambda: datetime(2026, 8, 23, 23, 5, tzinfo=UTC),
+    )
+    result = await guard.run(
+        job_type="daily",
+        context_pack="{}",
+        operation_id="test",
+        max_budget_usd="2",
+        timeout_seconds=10,
+    )
+    assert result == {"ok": True}
+    assert ai.calls == 1
+    assert checkpoint.calls == 0
+    state = json.loads((tmp_path / "data/state/daily-attempt-limit.json").read_text())
+    assert state["attempts"] == 3
+    assert state["in_flight_at"] is None
+
+
+@pytest.mark.asyncio
+async def test_stale_in_flight_attempt_is_counted_as_consumed(tmp_path: Path) -> None:
+    _write_state(tmp_path, attempts=3, in_flight_at="2026-08-23T22:00:00Z")
+    ai = RecordingAi()
+    guard = DailyAttemptLimit(
+        tmp_path,
+        window_id="daily:2026-08-23T23:00:00Z",
+        checkpoint=Checkpoint(),
+        ai=ai,
+        now=lambda: datetime(2026, 8, 23, 23, 5, tzinfo=UTC),
+    )
+    with pytest.raises(DailyAttemptsExhausted):
+        await guard.run(
+            job_type="daily",
+            context_pack="{}",
+            operation_id="test",
+            max_budget_usd="2",
+            timeout_seconds=10,
+        )
+    assert ai.calls == 0
+
+
+@pytest.mark.asyncio
+async def test_failed_attempt_clears_in_flight_so_the_next_tick_counts(tmp_path: Path) -> None:
+    path = tmp_path / "data/state/daily-attempt-limit.json"
+    ai = FailingAi()
+    guard = DailyAttemptLimit(
+        tmp_path,
+        window_id="daily:2026-08-23T23:00:00Z",
+        checkpoint=Checkpoint(),
+        ai=ai,
+        now=lambda: datetime(2026, 8, 23, 23, 5, tzinfo=UTC),
+    )
+    with pytest.raises(RuntimeError, match="upstream failed"):
+        await guard.run(
+            job_type="daily",
+            context_pack="{}",
+            operation_id="test",
+            max_budget_usd="2",
+            timeout_seconds=10,
+        )
+    state = json.loads(path.read_text())
+    assert state["attempts"] == 1
+    assert state["in_flight_at"] is None
