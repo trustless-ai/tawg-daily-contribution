@@ -18859,6 +18859,25 @@
     "updated_at": "2026-09-02T15:00:38.254404Z"
   },
   {
+    "content_sha256": "35f85f89f8d5e008366a6979cc59c9adcd3fa40df2cda718b26e2e15ce4a6fb8",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "member-introduction:yan-liber",
+    "destination": "tawg",
+    "job_id": "member-introduction:yan-liber",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-18T07:40:08.857432Z",
+    "reply_text": "@liberho The feeling is mutual — really glad to have you with us! 🙌\n\nTrustless AI grew organically from people around the world who met through open-source and ERC work: builders, researchers, reviewers, EIP authors, all pitching in to turn ideas into research, standards, reviews, and working implementations. What holds the community together is a simple shared direction: moving from \"trust me\" to AI and blockchain results that anyone can independently inspect, verify, or recompute.\n\nSo make yourself at home — ask a question, drop into a thread, float an idea, or just pick up whatever looks interesting. No ceremony needed, and no question is too small. Looking forward to seeing what you bring to the mix!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-18T07:40:08.857432Z"
+  },
+  {
     "content_sha256": "52ffdc5450f4b625ac96b69012475e4567e95e93a94dc754368138a10bccbc88",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "member-introduction:繁星之上-2",
