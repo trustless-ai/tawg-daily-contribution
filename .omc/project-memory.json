@@ -1,0 +1,272 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1795044852533,
+  "projectRoot": "/Users/shakku/trustless-ai/tawg-daily-contribution",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "fastapi",
+        "version": null,
+        "category": "backend"
+      },
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "scripts",
+      "src",
+      "test",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "bot-skill": {
+      "path": "bot-skill",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1795044852524,
+      "keyFiles": [
+        "SKILL.md"
+      ]
+    },
+    "charter": {
+      "path": "charter",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1795044852525,
+      "keyFiles": []
+    },
+    "config": {
+      "path": "config",
+      "purpose": "Configuration files",
+      "fileCount": 3,
+      "lastAccessed": 1795044852527,
+      "keyFiles": [
+        "bot-policy.yml",
+        "privacy.yml",
+        "sources.yml"
+      ]
+    },
+    "contracts": {
+      "path": "contracts",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1795044852528,
+      "keyFiles": [
+        "PassThroughVerifier.sol",
+        "Workflow.sol"
+      ]
+    },
+    "data": {
+      "path": "data",
+      "purpose": "Data files",
+      "fileCount": 1,
+      "lastAccessed": 1795044852528,
+      "keyFiles": []
+    },
+    "deploy": {
+      "path": "deploy",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1795044852529,
+      "keyFiles": [
+        "__init__.py",
+        "modal_app.py"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1795044852529,
+      "keyFiles": []
+    },
+    "knowledge": {
+      "path": "knowledge",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1795044852529,
+      "keyFiles": [
+        "hot.md",
+        "index.md"
+      ]
+    },
+    "outbox": {
+      "path": "outbox",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1795044852530,
+      "keyFiles": [
+        "reply-8274-routes.txt"
+      ]
+    },
+    "prompts": {
+      "path": "prompts",
+      "purpose": null,
+      "fileCount": 6,
+      "lastAccessed": 1795044852530,
+      "keyFiles": [
+        "ask_question-system.md",
+        "daily-system.md",
+        "knowledge-system.md",
+        "reply-system.md",
+        "route-system.md"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 1,
+      "lastAccessed": 1795044852531,
+      "keyFiles": [
+        "commit_operation.sh"
+      ]
+    },
+    "skills": {
+      "path": "skills",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1795044852531,
+      "keyFiles": [
+        "SKILL.md"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1795044852531,
+      "keyFiles": []
+    },
+    "test": {
+      "path": "test",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1795044852531,
+      "keyFiles": [
+        "PassThroughVerifier.t.sol",
+        "Workflow.t.sol"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 0,
+      "lastAccessed": 1795044852531,
+      "keyFiles": []
+    },
+    "vendor": {
+      "path": "vendor",
+      "purpose": "Third-party code",
+      "fileCount": 0,
+      "lastAccessed": 1795044852531,
+      "keyFiles": []
+    },
+    "tests/fixtures": {
+      "path": "tests/fixtures",
+      "purpose": "Test fixtures",
+      "fileCount": 3,
+      "lastAccessed": 1795044852533,
+      "keyFiles": [
+        "privacy_cases.yml",
+        "telegram_export.json",
+        "telegram_updates.json"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/tawg_bot/daily.py",
+      "accessCount": 7,
+      "lastAccessed": 1795044968785,
+      "type": "file"
+    },
+    {
+      "path": "src/tawg_bot/runtime.py",
+      "accessCount": 4,
+      "lastAccessed": 1795044972583,
+      "type": "file"
+    },
+    {
+      "path": "tests/integration/test_daily_generation.py",
+      "accessCount": 2,
+      "lastAccessed": 1795045003948,
+      "type": "file"
+    },
+    {
+      "path": "tests/unit/test_daily_tone.py",
+      "accessCount": 1,
+      "lastAccessed": 1795044885753,
+      "type": "file"
+    },
+    {
+      "path": "tests/unit/test_daily_mention_rejections.py",
+      "accessCount": 1,
+      "lastAccessed": 1795044993652,
+      "type": "file"
+    },
+    {
+      "path": "tests/unit/test_runtime_diagnostics.py",
+      "accessCount": 1,
+      "lastAccessed": 1795044997066,
+      "type": "file"
+    },
+    {
+      "path": "tests/integration/test_runtime_composition.py",
+      "accessCount": 1,
+      "lastAccessed": 1795045000612,
+      "type": "file"
+    },
+    {
+      "path": "src/tawg_bot/bot_router.py",
+      "accessCount": 1,
+      "lastAccessed": 1795047761134,
+      "type": "file"
+    },
+    {
+      "path": "tests/unit/test_bot_router_delivery_audit.py",
+      "accessCount": 1,
+      "lastAccessed": 1795047768714,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

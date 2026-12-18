@@ -1,0 +1,9 @@
+hey team — on the ERC-8274 routes, I'd back the same short-term call Fede made: get route 2 (attestation) moving now. It's the fastest path to something real, and it composes cleanly with the commitment registry in route 1. Happy to stand up one of the n verifier nodes for the first FlashProve row — same deal as Fede, key + fingerprint in flashprove-checks, signed against the fork's exact commit.
+
+I'm also keen to keep route 3 (true ZK, wrapping FlashProve's verification in a SNARK the contract can check cheaply) running in parallel — it's the more interesting long-term shape, and I want us to keep pushing on it rather than parking it.
+
+On the k-of-n independence rule Fede flagged: agreed, that should go into the IProofVerifier spec early — a signature should count toward k only under a key the contract lists in advance, and never one held by the prover or the commitment publisher. Same independence bar we settled for work-acceptance.
+
+Separately, I opened an issue in the FlashProve repo with a few open points I think are worth discussing — happy for anyone to weigh in there as we go.
+
+Short term: let's push route 2 to something concrete fast. Route 3 keeps moving in parallel.
