@@ -2644,6 +2644,25 @@
     "updated_at": "2026-09-03T11:20:19.783154Z"
   },
   {
+    "content_sha256": "49f92a4f5f1bf98fe289b1e9cafbe7f7724602eec81c4898720c5da39fef8516",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:issue_opened:e1f9a8c3a75a989c8f77b911",
+    "destination": "tawg",
+    "job_id": "github-announcement:issue_opened:e1f9a8c3a75a989c8f77b911",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-18T11:00:22.114863Z",
+    "reply_text": "🆕 **New issue** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#110 Lean proof-replay tools: tracking](https://github.com/trustless-ai/recompute-kit/issues/110)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-18T11:00:22.114863Z"
+  },
+  {
     "content_sha256": "25c1c82fca3407f92471f02c64414650d783aded0c38f2f41c273b5c9b2b0682",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:issue_opened:e5a1dd0224da3ce8cbdb2ee5",
