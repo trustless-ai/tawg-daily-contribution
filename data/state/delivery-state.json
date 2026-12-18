@@ -6128,6 +6128,25 @@
     "updated_at": "2026-09-07T21:45:13.282620Z"
   },
   {
+    "content_sha256": "4bbab5c187c43123aa81646d9a4c28d6e8dd3456fdf4c4fbf61dc12dbd80d3fa",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:db1b64fbfbfc05333c3857a5",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:db1b64fbfbfc05333c3857a5",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-18T00:35:10.663130Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#36 fix\\(daily\\): don't let a preempted restart burn a model attempt](https://github.com/trustless-ai/tawg-daily-contribution/pull/36)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-18T00:35:10.663130Z"
+  },
+  {
     "content_sha256": "917be588d087ecb16c8c58338697c9bc35a74f06e35cf9b209a741a7c41fdcbf",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:dbe963b6e9706cba6c2666dd",
