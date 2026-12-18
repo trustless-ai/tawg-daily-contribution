@@ -94,6 +94,7 @@ This vault compiles current, source-cited knowledge for the Daily Contribution a
 - [[acknowledgements/trusty|Trusty]]
 - [[acknowledgements/vw|VW]]
 - [[acknowledgements/wiggle-giggle|Wiggle Giggle]]
+- [[acknowledgements/yan-liber|yan Liber]]
 - [[acknowledgements/zexo|Zexo]]
 - [[acknowledgements/zidan|Zidan]]
 - [[acknowledgements/繁星之上-2|繁星之上]]
