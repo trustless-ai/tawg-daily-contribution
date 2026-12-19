@@ -41159,5 +41159,43 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-19T12:00:01.889418Z",
+    "job_id": "reply:tg:tawg:8278",
+    "message_thread_id": null,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:420",
+      "tg:tawg:2002",
+      "tg:tawg:4771",
+      "tg:tawg:404",
+      "tg:tawg:1520",
+      "tg:tawg:2681",
+      "tg:tawg:2407",
+      "tg:tawg:8276"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Pavlo — good question, and I think the overlap is real: \"migration complete\" and \"old signing authority retired\" are different kinds of claim and need different evidence. One is about a set being fully accounted for; the other is about a capability that must no longer exist.\n\n**Completeness.** A signed migration attestation certifies only the set it declares, never that the declared set is all of it — every omission has to be nominable and recomputable, with nothing adjudicated on trust [tg:tawg:420]. For independent establishment, the set has to be enumerable without the issuer: sequential indices, anchored batches, gaps visible as gaps, and pre-commitment so nothing can be backdated into place [tg:tawg:2002].\n\n**Retirement.** Observing that the old key hasn't signed lately proves nothing. The stronger move is to make retirement a positive, consumed artifact: a signed action that closes the old signing window, plus a verifier-side frontier after which old-authority signatures are rejected. Keep authority consumption distinct from the evidence and from the occurrence — an attestation saying \"migrated\" is neither the migration itself nor the retirement; collapsing evidence identity, action identity and occurrence identity is exactly where verification gets soft, and a self-consistent record isn't automatically an authorized one, so check the declared field set against the proof's own version before recomputing [tg:tawg:4771]. Give the retirement marker its own consumption slot too — if it shares a key with ordinary draws or settlements, one silently nullifies the other [tg:tawg:404].\n\n**History.** This is the layer that stops the record being quietly rewritten: a commitment published where the operator can't edit it afterward, plus an admission rule that turns entries into a defensible track record — still the mostly-missing piece across the ERC family [tg:tawg:1520]. A prev-linked sequence with anchors makes an overdue anchor or a fork show up as a positive failure, and two producer-signed records claiming the same sequence position already demonstrate equivocation without any anchor [tg:tawg:2681]. And any qualifier that changes how a value should be read has to travel structurally with the value, not as prose a consumer can drop [tg:tawg:2407].\n\n**Verification surface.** The breakout note in the thread makes this concrete: ERC-8373 already verifies leanSPHINCS, SLH-DSA and ML-DSA-65 alongside ECDSA, so a binding made under any of the three most-chosen post-quantum families verifies the same way — Falcon looks like the natural next tag [tg:tawg:8276].\n\nSo the shape for Trusty: recompute an anchored, enumerable migration log; require a positive retirement record that consumes the old authority; and accept signatures only from the new authority after the frontier. The honest limit is that silence proves nothing — \"genuinely retired\" is enforced by the verifier rule and backed by a recorded retirement, not read off absence of use.\n\nHappy to compare notes on the record format you're prototyping. 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 8278,
+    "routed_at": "2026-12-19T12:00:01.889418Z",
+    "router_context_scope": "knowledge",
+    "router_context_sha256": "3050bca8454df4f7415970ffe0c578b0785271fbafa31540fd5f12617e24283e",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "message_candidate",
+    "trigger_record_id": "tg:tawg:8278",
+    "updated_at": "2026-12-19T12:00:01.889418Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
