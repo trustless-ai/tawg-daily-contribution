@@ -21,6 +21,13 @@
     "updated_at": "2026-11-04T16:44:00Z"
   },
   {
+    "metadata_sha256": "adc4715e1ca2e582b99dc4a61107c7eb1f1ebe7120e5e782391cd39d09e3857b",
+    "source_key": "Trusty-Wallet",
+    "source_kind": "github_repository",
+    "source_locator": "https://github.com/trustless-ai/Trusty-Wallet",
+    "updated_at": "2026-12-19T13:40:03Z"
+  },
+  {
     "metadata_sha256": "4dd8f79f36dda472fc57d3ebe6b96ec4b50e9b787b311cd9910e547b7893d655",
     "source_key": "agent-contracts-examples",
     "source_kind": "github_repository",
