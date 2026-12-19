@@ -1287,12 +1287,20 @@ def _commit_author_login(commit: object) -> str | None:
     if not isinstance(commit, Mapping):
         return None
     author = commit.get("author")
-    if not isinstance(author, Mapping):
+    if isinstance(author, Mapping):
+        login = author.get("login")
+        if isinstance(login, str) and _LOGIN.fullmatch(login) is not None:
+            return login
+    commit_metadata = commit.get("commit")
+    if not isinstance(commit_metadata, Mapping):
         return None
-    login = author.get("login")
-    if not isinstance(login, str) or _LOGIN.fullmatch(login) is None:
+    commit_author = commit_metadata.get("author")
+    if not isinstance(commit_author, Mapping):
         return None
-    return login
+    name = commit_author.get("name")
+    if not isinstance(name, str) or _LOGIN.fullmatch(name) is None:
+        return None
+    return name
 
 
 def _single_line(value: str) -> str:

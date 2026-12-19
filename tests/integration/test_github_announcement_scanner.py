@@ -491,6 +491,53 @@ async def test_pr_updated_scan_fills_commit_authors_from_compare(
 
 
 @pytest.mark.asyncio
+async def test_pr_updated_compare_falls_back_to_commit_author_name(
+    tmp_path: Path,
+) -> None:
+    client = _AttributionClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+    client.head = "c" * 40
+    client.compare_response = {
+        "commits": [
+            {
+                "author": None,
+                "commit": {"author": {"name": "babyblueviper1"}},
+            },
+            {
+                "author": None,
+                "commit": {"author": {"name": "Pavlo Tvardovskyi"}},
+            },
+            {
+                "author": {"login": None},
+                "commit": {"author": {"name": "bad_name"}},
+            },
+            {
+                "author": {"login": "pipavlo82"},
+                "commit": {"author": {"name": "Pavlo Tvardovskyi"}},
+            },
+            {
+                "author": {"login": "not a login"},
+                "commit": {"author": {"name": "fallback-author"}},
+            },
+            {
+                "author": None,
+                "commit": {"author": {"name": "not valid!"}},
+            },
+        ]
+    }
+
+    batch = await scanner.scan(now=NOW + timedelta(minutes=30))
+
+    assert [event.kind for event in batch.pending] == [GitHubAnnouncementKind.PR_UPDATED]
+    assert batch.pending[0].commit_authors == (
+        "babyblueviper1",
+        "pipavlo82",
+        "fallback-author",
+    )
+
+
+@pytest.mark.asyncio
 async def test_pr_updated_compare_failure_falls_back_to_head_commit(
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
