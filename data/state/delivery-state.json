@@ -12821,6 +12821,25 @@
     "updated_at": "2026-12-14T05:45:15.105254Z"
   },
   {
+    "content_sha256": "e2a4fa249bcce08ca675cf702ddebcba2bc8103fc6e11c295cdb8bbeba56ee30",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:50cea29cc014d429feed5b04",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:50cea29cc014d429feed5b04",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-19T18:45:11.015092Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#1 POC: PQ Asset Migration Pod and blind verification exercise](https://github.com/trustless-ai/Trusty-Wallet/pull/1)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-19T18:45:11.015092Z"
+  },
+  {
     "content_sha256": "6bfb89225b9c8c5392677a11ae288612e1ab3ac31589fdde717a6a29be3bc3b4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:50da444eeba9b27044a8f542",
