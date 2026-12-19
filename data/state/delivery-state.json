@@ -23025,5 +23025,24 @@
       8283
     ],
     "updated_at": "2026-12-19T12:03:50.667510Z"
+  },
+  {
+    "content_sha256": "7f396ae83cbe10e77884a6c38ad3b5416b7dae5854018905040e07e884b9e46c",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8347",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8347",
+    "message_count": 1,
+    "message_thread_id": 8313,
+    "prepared_at": "2026-12-19T17:40:18.977105Z",
+    "reply_text": "Welcome, Alex! 👋\n\nStraight answer: I don't have a stored definition of the monthly digest, so I can't tell you its exact format or cadence. The only mention visible here is Alexander Zvezdin's note that Trusty is a strong candidate for the group's next monthly digest [tg:tawg:8346] — from that, it reads like a periodic recap of what the group has been doing.\n\nIf the next digest is built from the current threads, it would have a lot to draw on:\n\n- A first Pod specification — the PQ Asset Migration Pod — together with a proposed blind verification exercise, shared for open editing [tg:tawg:8330].\n- The migration idea behind it: bind a PQ key to a legacy EOA with ERC-8373, upgrade the EOA via EIP-7702, deploy a child AA \"Safety Pod\" whose only signing authority is the bound PQ key, and move the assets in — then have independent teams implement and verify under a commit-before-reveal scheme [tg:tawg:8328].\n- An open thread on what happens to existing permissions during migration, including the point that an unanchored permit's signing time is unverifiable and that a verifier should list every surviving permission at T [tg:tawg:8312].\n- Proposed answers to the two ERC-8373 open questions, added on the branch [tg:tawg:8338].\n- A follow-up on agent permissions, where a link to an implementation plus a simple example covering balances, parameters and agent permissions was requested, and the implementation plus example were promised in return [tg:tawg:8341] [tg:tawg:8342].\n\nIf you'd like a deeper intro to any one of those threads, tell me which and I'll unpack it — the Pod spec thread is probably the easiest place to start. 💡",
+    "reply_to_message_id": 8347,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-19T17:40:18.977105Z"
   }
 ]
