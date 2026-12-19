@@ -249,9 +249,7 @@ async def test_incremental_scan_does_not_repeat_merge_when_api_adds_merge_sha(
     client.closed = [
         {
             **merged_pull,
-            "updated_at": (merged_at + timedelta(seconds=30))
-            .isoformat()
-            .replace("+00:00", "Z"),
+            "updated_at": (merged_at + timedelta(seconds=30)).isoformat().replace("+00:00", "Z"),
             "merge_commit_sha": "f" * 40,
         }
     ]
@@ -351,9 +349,7 @@ async def test_rejected_announcement_enters_deadletter_and_leaves_pending(
     rejected = batch.pending[0].event_id
     rejected_at = NOW + timedelta(minutes=31)
 
-    assert scanner.reject(
-        rejected, "unredacted_personal_data", now=rejected_at
-    ) is True
+    assert scanner.reject(rejected, "unredacted_personal_data", now=rejected_at) is True
     scanner.acknowledge(rejected)
 
     deadletter = json.loads(
@@ -367,12 +363,11 @@ async def test_rejected_announcement_enters_deadletter_and_leaves_pending(
         }
     ]
     assert scanner.pending() == batch.pending[1:]
-    assert scanner.reject(
-        rejected, "unredacted_personal_data", now=rejected_at
-    ) is False
-    assert len(json.loads(
-        (tmp_path / "data/state/github-announcement-deadletter.json").read_text()
-    )) == 1
+    assert scanner.reject(rejected, "unredacted_personal_data", now=rejected_at) is False
+    assert (
+        len(json.loads((tmp_path / "data/state/github-announcement-deadletter.json").read_text()))
+        == 1
+    )
 
 
 @pytest.mark.asyncio
@@ -398,18 +393,17 @@ def test_stuck_health_alerts_only_on_set_change_or_six_hour_timeout(
     second = "github-announcement:pr_updated:" + "b" * 24
 
     assert scanner.report_stuck_if_due((first,), now=NOW) is True
-    health = json.loads(
-        (tmp_path / "data/state/github-announcement-health.json").read_text()
-    )
+    health = json.loads((tmp_path / "data/state/github-announcement-health.json").read_text())
     assert health == {
         "reported_event_ids": [first],
         "last_reported_at": "2026-08-29T15:00:00Z",
     }
     assert scanner.report_stuck_if_due((first,), now=NOW + timedelta(hours=1)) is False
     assert scanner.report_stuck_if_due((first,), now=NOW + timedelta(hours=6)) is True
-    assert scanner.report_stuck_if_due(
-        (first, second), now=NOW + timedelta(hours=6, seconds=1)
-    ) is True
+    assert (
+        scanner.report_stuck_if_due((first, second), now=NOW + timedelta(hours=6, seconds=1))
+        is True
+    )
     assert scanner.report_stuck_if_due((), now=NOW + timedelta(hours=7)) is True
     assert scanner.report_stuck_if_due((), now=NOW + timedelta(hours=8)) is False
 
@@ -433,6 +427,138 @@ async def test_invalid_or_incomplete_github_page_fails_without_state_change(
         await scanner.scan(now=NOW + timedelta(minutes=30))
 
     assert (tmp_path / "data/state/github-announcement-state.json").read_bytes() == before
+
+
+class _AttributionClient(GitHubClient):
+    """Serves compare and single-commit attribution endpoints for PR updates."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.attribution_calls: list[str] = []
+        self.compare_response: dict[str, Any] = {"commits": []}
+        self.compare_error: Exception | None = None
+        self.commit_response: dict[str, Any] = {}
+        self.commit_error: Exception | None = None
+
+    async def get_json(
+        self, path: str, params: dict[str, object] | None = None
+    ) -> list[Any] | dict[str, Any]:
+        if "/compare/" in path:
+            self.attribution_calls.append(path)
+            if self.compare_error is not None:
+                raise self.compare_error
+            return self.compare_response
+        if "/commits/" in path:
+            self.attribution_calls.append(path)
+            if self.commit_error is not None:
+                raise self.commit_error
+            return self.commit_response
+        return await super().get_json(path, params)
+
+
+@pytest.mark.asyncio
+async def test_pr_updated_scan_fills_commit_authors_from_compare(
+    tmp_path: Path,
+) -> None:
+    client = _AttributionClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+    old_head = client.head
+    client.head = "c" * 40
+    client.compare_response = {
+        "commits": [
+            {"author": {"login": "first-author"}},
+            {"author": {"login": "babyblueviper1"}},
+            {"author": None},
+            {"author": {}},
+            {"author": {"login": "pipavlo82"}},
+            {"author": {"login": "babyblueviper1"}},
+            {"author": {"login": "third-author"}},
+        ]
+    }
+
+    batch = await scanner.scan(now=NOW + timedelta(minutes=30))
+
+    assert client.attribution_calls == [
+        f"/repos/trustless-ai/agent-sdk/compare/{old_head}...{'c' * 40}"
+    ]
+    assert [event.kind for event in batch.pending] == [GitHubAnnouncementKind.PR_UPDATED]
+    assert batch.pending[0].commit_authors == (
+        "babyblueviper1",
+        "pipavlo82",
+        "third-author",
+    )
+
+
+@pytest.mark.asyncio
+async def test_pr_updated_compare_failure_falls_back_to_head_commit(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    client = _AttributionClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+    client.head = "c" * 40
+    client.compare_error = GitHubAnnouncementRejected("compare rejected")
+    client.commit_response = {"author": {"login": "babyblueviper1"}}
+
+    batch = await scanner.scan(now=NOW + timedelta(minutes=30))
+    output = capsys.readouterr().out
+
+    assert client.attribution_calls == [
+        f"/repos/trustless-ai/agent-sdk/compare/{'a' * 40}...{'c' * 40}",
+        f"/repos/trustless-ai/agent-sdk/commits/{'c' * 40}",
+    ]
+    assert batch.pending[0].commit_authors == ("babyblueviper1",)
+    assert (
+        f"tawg_event=announcement_attribution_failed "
+        f"event_id={batch.pending[0].event_id} code=" in output
+    )
+    assert output.count("tawg_event=announcement_attribution_failed") == 1
+    assert "babyblueviper1" not in output
+
+
+@pytest.mark.asyncio
+async def test_pr_updated_attribution_failure_keeps_event_without_authors(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    client = _AttributionClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+    client.head = "c" * 40
+    client.compare_error = GitHubAnnouncementRejected("compare rejected")
+    client.commit_error = GitHubAnnouncementRejected("commit rejected")
+
+    batch = await scanner.scan(now=NOW + timedelta(minutes=30))
+    output = capsys.readouterr().out
+
+    assert client.attribution_calls == [
+        f"/repos/trustless-ai/agent-sdk/compare/{'a' * 40}...{'c' * 40}",
+        f"/repos/trustless-ai/agent-sdk/commits/{'c' * 40}",
+    ]
+    assert [event.kind for event in batch.pending] == [GitHubAnnouncementKind.PR_UPDATED]
+    assert batch.pending[0].commit_authors == ()
+    assert (
+        f"tawg_event=announcement_attribution_failed "
+        f"event_id={batch.pending[0].event_id} code=" in output
+    )
+    assert output.count("tawg_event=announcement_attribution_failed") == 1
+
+
+@pytest.mark.asyncio
+async def test_attribution_only_queries_for_pr_updated_events(
+    tmp_path: Path,
+) -> None:
+    client = _AttributionClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+    client.issue_numbers.append(8)
+
+    batch = await scanner.scan(now=NOW + timedelta(minutes=30))
+
+    assert [event.kind for event in batch.pending] == [GitHubAnnouncementKind.ISSUE_OPENED]
+    assert client.attribution_calls == []
 
 
 class _ConcurrencyClient:
