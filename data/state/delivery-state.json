@@ -18002,6 +18002,25 @@
     "updated_at": "2026-10-29T15:10:27.866443Z"
   },
   {
+    "content_sha256": "88258db6f612179d9f5a44b1d19d1d5ce05ae6b9de5ff774968aa835f7db829f",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:e925e352516fed47d8c7c062",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:e925e352516fed47d8c7c062",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-19T17:05:09.800841Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#1 POC: PQ Asset Migration Pod and blind verification exercise](https://github.com/trustless-ai/Trusty-Wallet/pull/1)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-19T17:05:09.800841Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:ec692c6003eb3cdce6585570",
