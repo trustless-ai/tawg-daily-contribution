@@ -1,6 +1,7 @@
 [
   {
     "author_login": "ThoughtProof",
+    "commit_authors": [],
     "event_id": "github-announcement:pr_updated:c3593aca4bc8a76915aa7f22",
     "kind": "pr_updated",
     "number": 26,
@@ -8,5 +9,27 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:4440a96ee016909cf72b1af7",
+    "kind": "pr_merged",
+    "number": 37,
+    "occurred_at": "2026-12-19T17:17:36Z",
+    "repository": "trustless-ai/tawg-daily-contribution",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(announcements): attribute PR updates to commit authors"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:d0f5f6ffd447730788341d72",
+    "kind": "pr_merged",
+    "number": 38,
+    "occurred_at": "2026-12-19T17:31:13Z",
+    "repository": "trustless-ai/tawg-daily-contribution",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "fix(announcements): fall back to commit author name for attribution"
   }
 ]
