@@ -5,8 +5,10 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pytest
+from pydantic import ValidationError
 
 from tawg_bot.github_announcements import (
+    GitHubAnnouncement,
     GitHubAnnouncementKind,
     GitHubAnnouncementState,
     GitHubIssueSnapshot,
@@ -107,11 +109,7 @@ async def test_reference_limit_preserves_trigger_before_nearby_messages(
     tmp_path: Path,
 ) -> None:
     state = bootstrap_announcement_state(
-        snapshot(
-            open_pulls=tuple(
-                pull(number, head=f"{number:040x}") for number in range(1, 17)
-            )
-        ),
+        snapshot(open_pulls=tuple(pull(number, head=f"{number:040x}") for number in range(1, 17))),
         now=NOW,
     )
     write_state(tmp_path, state)
@@ -330,9 +328,7 @@ def test_reconcile_preserves_current_open_and_merged_pull_metadata() -> None:
     result = reconcile_announcements(
         baseline,
         snapshot(
-            open_pulls=(
-                pull(26, head="c" * 40, title="Fix programKey validation"),
-            ),
+            open_pulls=(pull(26, head="c" * 40, title="Fix programKey validation"),),
             recently_closed_pulls=(
                 pull(
                     27,
@@ -577,3 +573,87 @@ def test_markdown_renderer_supports_and_url_encodes_github_bot_logins() -> None:
     rendered = render_announcement(result.events[0])
 
     assert "[dependabot\\[bot\\]](https://github.com/dependabot%5Bbot%5D)" in rendered
+
+
+def test_pr_updated_renderer_links_single_and_multiple_commit_authors() -> None:
+    single = GitHubAnnouncement(
+        event_id="github-announcement:pr_updated:" + "a" * 24,
+        kind=GitHubAnnouncementKind.PR_UPDATED,
+        repository="trustless-ai/Trusty-Wallet",
+        number=1,
+        title="Add wallet checks",
+        author_login="JimmyShi22",
+        occurred_at=NOW,
+        commit_authors=("babyblueviper1",),
+    )
+    multiple = single.model_copy(update={"commit_authors": ("babyblueviper1", "pipavlo82")})
+
+    single_rendered = render_announcement(single)
+    multiple_rendered = render_announcement(multiple)
+
+    assert single_rendered.endswith(
+        "New commits from [babyblueviper1](https://github.com/babyblueviper1)"
+    )
+    assert "JimmyShi22" not in single_rendered
+    assert multiple_rendered.endswith(
+        "New commits from "
+        "[babyblueviper1](https://github.com/babyblueviper1) and "
+        "[pipavlo82](https://github.com/pipavlo82)"
+    )
+    assert "JimmyShi22" not in multiple_rendered
+
+
+def test_pr_updated_renderer_without_commit_authors_falls_back_to_pr_author() -> None:
+    event = GitHubAnnouncement(
+        event_id="github-announcement:pr_updated:" + "b" * 24,
+        kind=GitHubAnnouncementKind.PR_UPDATED,
+        repository="trustless-ai/Trusty-Wallet",
+        number=1,
+        title="Add wallet checks",
+        author_login="JimmyShi22",
+        occurred_at=NOW,
+    )
+
+    rendered = render_announcement(event)
+
+    assert rendered.endswith("New commits from [JimmyShi22](https://github.com/JimmyShi22)")
+
+
+def test_non_updated_kinds_ignore_commit_authors() -> None:
+    event = GitHubAnnouncement(
+        event_id="github-announcement:pr_opened:" + "c" * 24,
+        kind=GitHubAnnouncementKind.PR_OPENED,
+        repository="trustless-ai/Trusty-Wallet",
+        number=1,
+        title="Add wallet checks",
+        author_login="JimmyShi22",
+        occurred_at=NOW,
+        commit_authors=("babyblueviper1", "pipavlo82"),
+    )
+
+    rendered = render_announcement(event)
+
+    assert rendered.endswith("Opened by [JimmyShi22](https://github.com/JimmyShi22)")
+
+
+def test_commit_authors_are_deduplicated_ordered_and_validated() -> None:
+    event = GitHubAnnouncement(
+        event_id="github-announcement:pr_updated:" + "d" * 24,
+        kind=GitHubAnnouncementKind.PR_UPDATED,
+        repository="trustless-ai/Trusty-Wallet",
+        number=1,
+        title="Add wallet checks",
+        author_login="JimmyShi22",
+        occurred_at=NOW,
+        commit_authors=("pipavlo82", "babyblueviper1", "pipavlo82"),
+    )
+
+    assert event.commit_authors == ("pipavlo82", "babyblueviper1")
+    with pytest.raises(ValidationError):
+        GitHubAnnouncement.model_validate(
+            {**event.model_dump(), "commit_authors": ("not a login",)}
+        )
+    with pytest.raises(ValidationError):
+        GitHubAnnouncement.model_validate(
+            {**event.model_dump(), "commit_authors": ("a", "b", "c", "d")}
+        )

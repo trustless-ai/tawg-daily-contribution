@@ -31,6 +31,10 @@ _MAX_GITHUB_PAGES = 10
 # L2 snapshot well inside the 60s source_check budget, small enough to stay polite
 # to the GitHub API on the org's public repositories.
 _SNAPSHOT_CONCURRENCY = 6
+# Commit attribution is a best-effort extra lookup on top of the snapshot, so it
+# uses its own small fan-out and never blocks or fails the scan.
+_ATTRIBUTION_CONCURRENCY = 4
+_MAX_COMMIT_AUTHORS = 3
 _PULL_URL_REFERENCE = re.compile(
     r"https://github\.com/(trustless-ai/[A-Za-z0-9_.-]{1,100})/pull/"
     r"([1-9][0-9]{0,9})(?:\b|/)",
@@ -273,8 +277,22 @@ class GitHubAnnouncement(StrictModel):
     title: str = Field(min_length=1, max_length=512)
     author_login: str = Field(pattern=_LOGIN.pattern)
     occurred_at: datetime
+    commit_authors: tuple[str, ...] = ()
 
     _occurred_at_utc = field_validator("occurred_at")(_require_utc)
+
+    @field_validator("commit_authors")
+    @classmethod
+    def commit_authors_are_unique_valid_logins(cls, value: tuple[str, ...]) -> tuple[str, ...]:
+        unique: list[str] = []
+        for login in value:
+            if _LOGIN.fullmatch(login) is None:
+                raise ValueError("commit authors must be valid GitHub logins")
+            if login not in unique:
+                unique.append(login)
+        if len(unique) > _MAX_COMMIT_AUTHORS:
+            raise ValueError("commit authors must include at most 3 logins")
+        return tuple(unique)
 
 
 class GitHubReconcileResult(StrictModel):
@@ -354,12 +372,123 @@ class GitHubAnnouncementScanner:
             previous = self._load_state()
             snapshot = await self._snapshot(previous=previous)
             reconciled = reconcile_announcements(previous, snapshot, now=now)
-            pending = self._merge_pending(self.pending(), reconciled.events)
+            attributed = await self._attribute_commit_authors(
+                previous,
+                snapshot,
+                reconciled.events,
+            )
+            pending = self._merge_pending(self.pending(), attributed)
             return GitHubAnnouncementBatch(state=reconciled.state, pending=pending)
         except GitHubAnnouncementRejected:
             raise
         except Exception:
             raise GitHubAnnouncementRejected("GitHub announcement scan incomplete") from None
+
+    async def _attribute_commit_authors(
+        self,
+        previous: GitHubAnnouncementState,
+        snapshot: GitHubScanSnapshot,
+        events: tuple[GitHubAnnouncement, ...],
+    ) -> tuple[GitHubAnnouncement, ...]:
+        """Best-effort commit attribution for PR update announcements only."""
+
+        targets = [
+            (index, event)
+            for index, event in enumerate(events)
+            if event.kind is GitHubAnnouncementKind.PR_UPDATED
+        ]
+        if not targets:
+            return events
+        previous_heads = {
+            (repository.full_name, pull.number): pull.head_sha
+            for repository in previous.repositories
+            for pull in repository.pulls
+        }
+        current_heads = {
+            (repository.full_name, pull.number): pull.head_sha
+            for repository in snapshot.repositories
+            for pull in (*repository.open_pulls, *repository.recently_closed_pulls)
+        }
+        semaphore = asyncio.Semaphore(_ATTRIBUTION_CONCURRENCY)
+
+        async def attribute(event: GitHubAnnouncement) -> GitHubAnnouncement:
+            try:
+                key = (event.repository, event.number)
+                old_head = previous_heads.get(key)
+                new_head = current_heads.get(key)
+                if old_head is None or new_head is None:
+                    self._log_attribution_failure(event.event_id, "missing_head_sha")
+                    return event
+                async with semaphore:
+                    authors = await self._fetch_commit_authors(
+                        event.event_id,
+                        repository=event.repository,
+                        old_head=old_head,
+                        new_head=new_head,
+                    )
+                if not authors:
+                    return event
+                return event.model_copy(update={"commit_authors": authors})
+            except Exception:
+                self._log_attribution_failure(event.event_id, "internal_error")
+                return event
+
+        results = await asyncio.gather(
+            *(attribute(event) for _, event in targets),
+        )
+        updated = list(events)
+        for (index, _), event in zip(targets, results, strict=True):
+            updated[index] = event
+        return tuple(updated)
+
+    async def _fetch_commit_authors(
+        self,
+        event_id: str,
+        *,
+        repository: str,
+        old_head: str,
+        new_head: str,
+    ) -> tuple[str, ...]:
+        assert self.client is not None
+        try:
+            payload = await self.client.get_json(
+                f"/repos/{repository}/compare/{old_head}...{new_head}"
+            )
+            authors = _compare_commit_author_logins(payload)
+        except Exception as error:
+            authors = await self._fetch_single_commit_author(
+                repository=repository,
+                new_head=new_head,
+            )
+            if not authors:
+                code = "attribution_failed"
+            elif isinstance(error, GitHubAnnouncementRejected):
+                code = "compare_rejected_fallback"
+            else:
+                code = "compare_failed_fallback"
+            self._log_attribution_failure(event_id, code)
+            return authors
+        if not authors:
+            self._log_attribution_failure(event_id, "no_commit_authors")
+        return authors
+
+    async def _fetch_single_commit_author(
+        self,
+        *,
+        repository: str,
+        new_head: str,
+    ) -> tuple[str, ...]:
+        assert self.client is not None
+        try:
+            payload = await self.client.get_json(f"/repos/{repository}/commits/{new_head}")
+        except Exception:
+            return ()
+        login = _commit_author_login(payload)
+        return () if login is None else (login,)
+
+    @staticmethod
+    def _log_attribution_failure(event_id: str, code: str) -> None:
+        print(f"tawg_event=announcement_attribution_failed event_id={event_id} code={code}")
 
     def stage(
         self,
@@ -408,17 +537,13 @@ class GitHubAnnouncementScanner:
             raw = json.loads(path.read_text(encoding="utf-8"))
             if not isinstance(raw, list):
                 raise ValueError
-            entries = tuple(
-                GitHubAnnouncementDeadLetter.model_validate(item) for item in raw
-            )
+            entries = tuple(GitHubAnnouncementDeadLetter.model_validate(item) for item in raw)
         except (OSError, UnicodeError, ValueError, ValidationError, json.JSONDecodeError):
             raise GitHubAnnouncementRejected(
                 "GitHub announcement dead-letter state is invalid"
             ) from None
         if len({item.event_id for item in entries}) != len(entries):
-            raise GitHubAnnouncementRejected(
-                "dead-lettered GitHub announcements are duplicated"
-            )
+            raise GitHubAnnouncementRejected("dead-lettered GitHub announcements are duplicated")
         return entries
 
     def reject(self, event_id: str, reason_code: str, *, now: datetime) -> bool:
@@ -435,9 +560,7 @@ class GitHubAnnouncementScanner:
                 rejected_at=now,
             )
         except ValidationError:
-            raise GitHubAnnouncementRejected(
-                "GitHub announcement rejection is invalid"
-            ) from None
+            raise GitHubAnnouncementRejected("GitHub announcement rejection is invalid") from None
         updated = tuple(
             sorted(
                 (*entries, entry),
@@ -843,9 +966,7 @@ def _load_reference_state(root: Path) -> GitHubAnnouncementState | None:
             raise OSError
         return GitHubAnnouncementState.model_validate_json(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, ValidationError):
-        raise GitHubAnnouncementRejected(
-            "GitHub announcement baseline state is invalid"
-        ) from None
+        raise GitHubAnnouncementRejected("GitHub announcement baseline state is invalid") from None
 
 
 def _referenced_pull_keys(
@@ -1113,11 +1234,13 @@ def render_announcement(event: GitHubAnnouncement) -> str:
 
     repository = _markdown_label(event.repository)
     title = _markdown_label(f"#{event.number} {_single_line(event.title)}")
-    author = _markdown_label(event.author_login)
     repository_url = f"https://github.com/{event.repository}"
     item_kind = "pull" if event.kind is not GitHubAnnouncementKind.ISSUE_OPENED else "issues"
     item_url = f"{repository_url}/{item_kind}/{event.number}"
-    author_url = f"https://github.com/{quote(event.author_login, safe='')}"
+    if event.kind is GitHubAnnouncementKind.PR_UPDATED and event.commit_authors:
+        author = _render_login_links(event.commit_authors)
+    else:
+        author = _login_link(event.author_login)
     heading, action = {
         GitHubAnnouncementKind.PR_OPENED: ("🆕 **New PR**", "Opened by"),
         GitHubAnnouncementKind.PR_UPDATED: ("🔄 **PR updated**", "New commits from"),
@@ -1128,8 +1251,48 @@ def render_announcement(event: GitHubAnnouncement) -> str:
     return (
         f"{heading} in [{repository}]({repository_url})\n"
         f"[{title}]({item_url})\n"
-        f"{action} [{author}]({author_url}){suffix}"
+        f"{action} {author}{suffix}"
     )
+
+
+def _login_link(login: str) -> str:
+    label = _markdown_label(login)
+    url = f"https://github.com/{quote(login, safe='')}"
+    return f"[{label}]({url})"
+
+
+def _render_login_links(logins: tuple[str, ...]) -> str:
+    links = [_login_link(login) for login in logins]
+    if len(links) == 1:
+        return links[0]
+    return f"{', '.join(links[:-1])} and {links[-1]}"
+
+
+def _compare_commit_author_logins(payload: object) -> tuple[str, ...]:
+    if not isinstance(payload, Mapping):
+        raise GitHubAnnouncementRejected("GitHub compare metadata is invalid")
+    commits = payload.get("commits")
+    if not isinstance(commits, list):
+        raise GitHubAnnouncementRejected("GitHub compare metadata is invalid")
+    logins: list[str] = []
+    for commit in commits:
+        login = _commit_author_login(commit)
+        if login is None or login in logins:
+            continue
+        logins.append(login)
+    return tuple(logins[-_MAX_COMMIT_AUTHORS:])
+
+
+def _commit_author_login(commit: object) -> str | None:
+    if not isinstance(commit, Mapping):
+        return None
+    author = commit.get("author")
+    if not isinstance(author, Mapping):
+        return None
+    login = author.get("login")
+    if not isinstance(login, str) or _LOGIN.fullmatch(login) is None:
+        return None
+    return login
 
 
 def _single_line(value: str) -> str:
