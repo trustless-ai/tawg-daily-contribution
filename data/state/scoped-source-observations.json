@@ -21,11 +21,11 @@
     "updated_at": "2026-11-04T16:44:00Z"
   },
   {
-    "metadata_sha256": "f05f9fac06409ea99aefdabed84f2643692f6477252d969b4b352c3724a86636",
+    "metadata_sha256": "4e89b40fbbc08d5dc341509c5191211298a13867bca47e4505abec9f34c89699",
     "source_key": "Trusty-Wallet",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/Trusty-Wallet",
-    "updated_at": "2026-12-19T15:38:38Z"
+    "updated_at": "2026-12-19T18:15:49Z"
   },
   {
     "metadata_sha256": "4dd8f79f36dda472fc57d3ebe6b96ec4b50e9b787b311cd9910e547b7893d655",
