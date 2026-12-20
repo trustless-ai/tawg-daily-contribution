@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:90687e0b2643d95aa47dec20",
+    "kind": "pr_opened",
+    "number": 2,
+    "occurred_at": "2026-12-20T14:30:34Z",
+    "repository": "trustless-ai/Trusty-Wallet",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Product design: Meet Trusty and build your first AA Pod"
   }
 ]
