@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:ee2742d47cc294d61632c3d2",
-    "kind": "pr_opened",
-    "number": 16,
-    "occurred_at": "2026-12-20T05:03:07Z",
-    "repository": "trustless-ai/flashprove-onchain-verifier",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Add a separate FlashProve 2 verifier"
   }
 ]
