@@ -23172,5 +23172,24 @@
       8349
     ],
     "updated_at": "2026-12-19T17:40:18.977105Z"
+  },
+  {
+    "content_sha256": "cbc12469961fc77f4e1f0d4f6b7843270903726f3fa25779f9272e6878427f27",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8390",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8390",
+    "message_count": 1,
+    "message_thread_id": 1737,
+    "prepared_at": "2026-12-20T12:21:39.615933Z",
+    "reply_text": "I can't safely perform that action, so I didn't run it. I can still help with the group's knowledge and coordination work.\n\nHere are a few things I can help with:\n- **TAWG or ERC questions** — `@trustless_ai_bot what is ERC-8183?`\n- **Record a concept on any subject** — `@trustless_ai_bot record our Garden Clock design in full`\n- **Record an external concept with its source** — `@trustless_ai_bot record <concept>; original source: https://...`\n- **TAWG-local identity corrections** — `@trustless_ai_bot please update this member's TAWG identity to ...`\n- **Relevant source suggestions** — `@trustless_ai_bot please track this TAWG source: https://...`\n- **Conversation follow-ups** — reply directly to one of my messages with the missing detail or evidence.\n\nIf your request fits one of those, try one of the examples above and I'll take another look.",
+    "reply_to_message_id": 8390,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-20T12:21:39.615933Z"
   }
 ]
