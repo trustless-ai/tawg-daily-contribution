@@ -7913,6 +7913,25 @@
     "updated_at": "2026-09-05T15:30:15.510215Z"
   },
   {
+    "content_sha256": "ac70730321b4b0e5062ccbfba2cf59ccb2e50d1c5fa73f7e0909b2614cffbe5e",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:5078d0c1037087aa8ae13815",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:5078d0c1037087aa8ae13815",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-20T22:10:12.656331Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#27 Feat\\(settlement\\): add ERC-8378 Parametric Token interfaces](https://github.com/trustless-ai/agent-ercs/pull/27)\nOpened by [K2eno](https://github.com/K2eno)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-20T22:10:12.656331Z"
+  },
+  {
     "content_sha256": "0c2ad7cab128743f6646796b72475c112cb7fc3ae49aee8d6cd4431d6125dd68",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:521a8abb92d7ec628bd52bf4",
