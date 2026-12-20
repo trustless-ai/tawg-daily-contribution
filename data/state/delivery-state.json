@@ -14942,6 +14942,25 @@
     "updated_at": "2026-11-10T08:45:11.976378Z"
   },
   {
+    "content_sha256": "0c6183cb82b34c06c643c28d95839416f91be7dec4f8c77ad23793ec2ba93833",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:8e33565ce8c4249399b608d3",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:8e33565ce8c4249399b608d3",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-20T06:10:16.770330Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/flashprove-onchain-verifier](https://github.com/trustless-ai/flashprove-onchain-verifier)\n[#16 Add a separate FlashProve 2 verifier](https://github.com/trustless-ai/flashprove-onchain-verifier/pull/16)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-20T06:10:16.770330Z"
+  },
+  {
     "content_sha256": "6bfb89225b9c8c5392677a11ae288612e1ab3ac31589fdde717a6a29be3bc3b4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:8f1d484933f35646e987ee12",
