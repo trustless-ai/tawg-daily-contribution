@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "pipavlo82",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:2d868db8e12e102fe0ed03df",
-    "kind": "pr_opened",
-    "number": 4,
-    "occurred_at": "2026-12-21T15:28:39Z",
-    "repository": "trustless-ai/Trusty-Wallet",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Test effective key selection and fail closed during a binding update"
   }
 ]
