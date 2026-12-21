@@ -9,5 +9,27 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:2030c40218a69c1e56dd223d",
+    "kind": "pr_merged",
+    "number": 1,
+    "occurred_at": "2026-12-21T14:45:10Z",
+    "repository": "trustless-ai/Trusty-Wallet",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "POC: PQ Asset Migration Pod and blind verification exercise"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:802ec3b186e8a17c9afd1585",
+    "kind": "pr_opened",
+    "number": 3,
+    "occurred_at": "2026-12-21T14:59:42Z",
+    "repository": "trustless-ai/Trusty-Wallet",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Require both PQ signatures when A accepts a binding rotation"
   }
 ]
