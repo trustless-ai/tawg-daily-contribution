@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "chugarchugarr",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:c722e0c2b6d3c10bba3d7497",
-    "kind": "pr_merged",
-    "number": 5,
-    "occurred_at": "2026-12-21T16:17:04Z",
-    "repository": "trustless-ai/Trusty-Wallet",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Test surviving allowances when the original account receives funds again"
   }
 ]
