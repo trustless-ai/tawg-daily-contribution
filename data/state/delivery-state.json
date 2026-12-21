@@ -5981,6 +5981,25 @@
     "updated_at": "2026-11-29T21:05:08.346156Z"
   },
   {
+    "content_sha256": "ea76ff20af10e831270feeabfa294e548f04ce9e85f96fdac320d563c328d770",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:c722e0c2b6d3c10bba3d7497",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:c722e0c2b6d3c10bba3d7497",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-21T16:35:13.380789Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#5 Test surviving allowances when the original account receives funds again](https://github.com/trustless-ai/Trusty-Wallet/pull/5)\nCongratulations, [chugarchugarr](https://github.com/chugarchugarr)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-21T16:35:13.380789Z"
+  },
+  {
     "content_sha256": "476db8fee6870ab071e29500b12ca24dfe4c1e8d7a3488a9406cba8b3cf7fa82",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:c82ac8c14d50d6c26560dc84",
