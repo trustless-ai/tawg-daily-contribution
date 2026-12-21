@@ -5498,6 +5498,25 @@
     "updated_at": "2026-08-29T17:45:12.460696Z"
   },
   {
+    "content_sha256": "67c30d0bb70f48c7fe60a45c9aa8257e3a32ec41c4f83ea0a8b6073f139cffb5",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:aa6f3091e4eb441aed94eb61",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:aa6f3091e4eb441aed94eb61",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-21T16:35:13.380789Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#4 Test effective key selection and fail closed during a binding update](https://github.com/trustless-ai/Trusty-Wallet/pull/4)\nCongratulations, [pipavlo82](https://github.com/pipavlo82)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-21T16:35:13.380789Z"
+  },
+  {
     "content_sha256": "8517f9e0588787c8d2f135c17c41b5b62fa1cf5a76e7248943138af93d0ecf21",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:aa6f917688ffa2df8bae94d0",
