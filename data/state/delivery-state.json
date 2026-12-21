@@ -8627,6 +8627,25 @@
     "updated_at": "2026-09-08T20:50:20.179368Z"
   },
   {
+    "content_sha256": "d927131147b6245a5de7de8c18aea3e985b382ad07d6c0cfbc23bd8d38690a72",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:802ec3b186e8a17c9afd1585",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:802ec3b186e8a17c9afd1585",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-21T15:00:34.394025Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#3 Require both PQ signatures when A accepts a binding rotation](https://github.com/trustless-ai/Trusty-Wallet/pull/3)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-21T15:00:34.394025Z"
+  },
+  {
     "content_sha256": "3f97515093fe459ecaa0fe13a987e62c15fd20699917cbba452fe41bd81fe4a5",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:812f048d100827b730ebeacb",
