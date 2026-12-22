@@ -8102,6 +8102,25 @@
     "updated_at": "2026-11-27T20:35:14.618095Z"
   },
   {
+    "content_sha256": "2b29a26d09b42966a67c528351df323e2da017a05d212edeed7c23ecd27e69ed",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:54202c5ed15fc3214e19a24b",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:54202c5ed15fc3214e19a24b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-22T15:35:16.947992Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#113 bin/explain-binary-diff: where two builds of one program differ, and whether given paths explain it](https://github.com/trustless-ai/recompute-kit/pull/113)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-22T15:35:16.947992Z"
+  },
+  {
     "content_sha256": "6606b93813aab5c4c0dde536cda88815dc9586877a63c6eb543703011d25403f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:54950659767d942507b0ad05",
