@@ -12,19 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
-    "event_id": "github-announcement:pr_updated:22b0cbdedb4609f95815cd8d",
-    "kind": "pr_updated",
-    "number": 111,
-    "occurred_at": "2026-12-22T15:54:32Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "bin/compare-lean-builds: compare two Lean builds file by file (cross-architecture check)"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [],
     "event_id": "github-announcement:pr_opened:f3de38caec70e260f91c364d",
     "kind": "pr_opened",
