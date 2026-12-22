@@ -14,6 +14,7 @@
     "repo:eip7702-rescue:metadata_sha256": "77d86bd328cd492589e2a35a2fb265ad74beb397d3869ec76a3baedee7ce0610",
     "repo:flashprove-onchain-verifier:metadata_sha256": "a54bc56cd522756398b29d1696d74001d8c788f0a4ed965ffd6e6d57e337661e",
     "repo:flashprove-rust-verifier:metadata_sha256": "1c73cebb03ecd603f49e899d237d71a6524453f11d94220055d4c2446b6ba517",
+    "repo:lean-replay-watch:metadata_sha256": "2c1ecf3ae5c16ec2c2e0b32d301d9a870babd70a8ca6b0a10f95437ca99a2824",
     "repo:observation-conditions-note:metadata_sha256": "8f584058b935d11bd58556e6b4845a9adb312621c1aef40ba2b1e963fcdf281e",
     "repo:pq-agent-binding:metadata_sha256": "48c16aa9edb2de30d32d407ce9edb4a609451749830aa695fd235fd054f14f73",
     "repo:primitives:metadata_sha256": "6aa50998372a2fefc861ddd7556102d90acd9788a4c8258f6d592d1eaf263575",
