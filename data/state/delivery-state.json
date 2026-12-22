@@ -10412,6 +10412,25 @@
     "updated_at": "2026-12-22T12:10:12.452839Z"
   },
   {
+    "content_sha256": "afbc25d3e4a64c7a53f5d8eef37fbc25ca4eeefe2c79d4563fbaea8057952a75",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:f3de38caec70e260f91c364d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:f3de38caec70e260f91c364d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-22T16:10:12.404376Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#114 bin/recompute-drift: do our pins still agree with upstream? UNREACHABLE is never UNCHANGED](https://github.com/trustless-ai/recompute-kit/pull/114)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-22T16:10:12.404376Z"
+  },
+  {
     "content_sha256": "e2fa71339076a82a1475f995fff0089e2b61c4b15443731e5810d5bfedc239e4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:f514c4458931a64331b43e0f",
