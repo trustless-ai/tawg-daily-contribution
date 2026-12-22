@@ -13,17 +13,6 @@
   {
     "author_login": "JimmyShi22",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:b5e245d488b151b0b1ad1a99",
-    "kind": "pr_merged",
-    "number": 6,
-    "occurred_at": "2026-12-22T16:24:34Z",
-    "repository": "trustless-ai/Trusty-Wallet",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Open the migration POC to independent implementations and testing"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_opened:f443f89f65404d151756b831",
     "kind": "pr_opened",
     "number": 7,
