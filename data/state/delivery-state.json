@@ -10454,6 +10454,25 @@
     "updated_at": "2026-12-22T16:10:12.404376Z"
   },
   {
+    "content_sha256": "1f0da1f26f7626bdf8afddecc6c3a52b7bd073bb5ac3aa252eed47a12afd6685",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:f443f89f65404d151756b831",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:f443f89f65404d151756b831",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-22T16:45:08.748439Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#7 Build impl-01 and replay PQ migration on a fresh Anvil chain](https://github.com/trustless-ai/Trusty-Wallet/pull/7)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-22T16:45:08.748439Z"
+  },
+  {
     "content_sha256": "e2fa71339076a82a1475f995fff0089e2b61c4b15443731e5810d5bfedc239e4",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:f514c4458931a64331b43e0f",
