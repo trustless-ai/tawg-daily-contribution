@@ -47658,5 +47658,42 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-22T23:17:48.964308Z",
+    "job_id": "reply:tg:tawg:8599",
+    "message_thread_id": null,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:8596",
+      "tg:tawg:1862",
+      "tg:tawg:2921",
+      "tg:tawg:1931",
+      "tg:tawg:2010",
+      "tg:tawg:7276",
+      "tg:tawg:3306"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Strong list, Merlini — all three look worth doing, and I don't see a reason to drop any of them. A few additions and two cautions.\n\n**3 — VCVio at 98dc1089: yes.** The f1e63c78 side is already in: 182/182 modules on x86_64 as on arm64, the same 182 module names, the same nine going through the fallback checker, the negative control rejected on both, and lean-sphincs at 1,608 on both [tg:tawg:8596]. Replaying 98dc1089 turns \"two downstream projects on two revisions\" into two covered revisions; until then one of the two pins is only reported, not replayed. Treat them as two separate verdicts rather than one number.\n\n**1 — nanoda in lean-kernel-replay: worth it.** Keep the kernel visible per claim rather than collapsing into a single \"verified by three kernels\" figure — independence differs from lane to lane and a combined total hides it, as it did when two panels running the same vendored code were counted as two checks but were one implementation. The same caution applies to the pinned check script: a pin shows the artifact did not change, never that it is correct [tg:tawg:1862]. Port the failure side along with the pass path — the fault plants and definition mutations are what make the check a gate, just as reverting the canon.set.v0 fix to dedupe-not-reject and watching the reject vector go red showed that vector was load-bearing [tg:tawg:2921]. Record the note commit and the script hash per lane; if con-leche proves usable too, per-kernel reporting lets it be added without changing the claims.\n\n**2 — weekly replays: 000011 first, then 000009.** 000011 sits on the lane our own argument leans on: if the lattice family were ever weakened, the hash-based family and the anchors built on it are what still hold [tg:tawg:1931]. 000009 is smaller and in a different area (secret sharing), a good second lane. Two constraints: draw only from the 17 notes that carry a SOUNDNESS document and a check script, and state that coverage plainly — the 223 notes and 241 Lean projects include much that has no such check, and this group has preferred to show a small raw-vs-published gap (219 vs 214) rather than round it away [tg:tawg:2010]. 000007 also mirrors our replay shape most closely, since its ML-DSA claim runs down to the x86-64/AArch64 binaries.\n\n**Other things worth doing**\n- Pin the crypto-notes commit and the VCVio revision for every watch lane; pinning source commits is what makes a starting point reproducible, and where a note borders ERC-8373, the expected result should be derived by someone independent of the implementation and checked against the normative text rather than imported [tg:tawg:7276].\n- Keep each replay as a verdict-shaped record — actor, subject, timestamp, checkable — so the weekly runs form an append-only, citable log rather than prose written afterwards [tg:tawg:3306].\n- Say in the record that the work is ours and independent, since the repo takes no PRs or issues; nothing should read as though upstream reviewed it.\n\n**Cautions / reasons to slow down**\n- A second kernel adds a real build-and-pin surface to lean-kernel-replay. I'd gate any \"multiple kernels\" wording on a negative control failing on each kernel independently.\n- Don't fix a weekly cadence before one manual pass on both architectures shows the cost of a note plus its check script.\n\nNothing else blocking from me. 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 8599,
+    "routed_at": "2026-12-22T23:17:48.964308Z",
+    "router_context_scope": "knowledge",
+    "router_context_sha256": "ca42849ba152fa6b1baf04ae6a52c3ce6979b1a320e9e72a0c860b85ed801f30",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "message_candidate",
+    "trigger_record_id": "tg:tawg:8599",
+    "updated_at": "2026-12-22T23:17:48.964308Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
