@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:661baff4a0d1d87f3ba3385b",
-    "kind": "pr_opened",
-    "number": 6,
-    "occurred_at": "2026-12-22T14:59:38Z",
-    "repository": "trustless-ai/Trusty-Wallet",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Open the migration POC to independent implementations and testing"
   }
 ]
