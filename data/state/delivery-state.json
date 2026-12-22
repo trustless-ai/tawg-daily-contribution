@@ -18649,6 +18649,25 @@
     "updated_at": "2026-08-31T14:50:16.149052Z"
   },
   {
+    "content_sha256": "030ddb6232aaa5bb160987d7f7b4ec64418da8f59a22ddad1bbcb65307067729",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:eead914969925db840fe0299",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:eead914969925db840fe0299",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-22T02:30:13.598027Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#2 Product design: Meet Trusty and build your first AA Pod](https://github.com/trustless-ai/Trusty-Wallet/pull/2)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-22T02:30:13.598027Z"
+  },
+  {
     "content_sha256": "58b0c1bb786897e4c1be1dac49a389b4a2c6595af3a0d21e2e3cfc7fa174d170",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:f0113f22d8e22c3ad6e67397",
