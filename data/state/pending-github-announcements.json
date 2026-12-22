@@ -9,5 +9,44 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:807380b73657552464199988",
+    "kind": "pr_updated",
+    "number": 112,
+    "occurred_at": "2026-12-22T22:50:38Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/lean-kernel-replay: kernel replay of a built Lean project, negative control first, tri-state verdict"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:d4cc366647a0ce981961eb00",
+    "kind": "pr_updated",
+    "number": 113,
+    "occurred_at": "2026-12-22T22:50:39Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/explain-binary-diff: where two builds of one program differ, and whether given paths explain it"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:40f726f73679c29a6ceb46ba",
+    "kind": "pr_updated",
+    "number": 114,
+    "occurred_at": "2026-12-22T22:50:41Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/recompute-drift: do our pins still agree with upstream? UNREACHABLE is never UNCHANGED"
   }
 ]
