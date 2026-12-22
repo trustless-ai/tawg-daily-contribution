@@ -182,18 +182,18 @@
     "updated_at": "2026-11-30T16:30:53Z"
   },
   {
-    "metadata_sha256": "19b647b593106d9783deab1e133228f59be2d07b6d7874a2a4195a19e4348526",
+    "metadata_sha256": "a1cb363574ceefa572fd0c2537139ab38b269e2c47b63cbfd0d7ab09c414f198",
     "source_key": "magicians-25098",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098",
-    "updated_at": "2026-12-20T18:23:21.750000Z"
+    "updated_at": "2026-12-22T04:51:37.894000Z"
   },
   {
-    "metadata_sha256": "9ad7bb3e5bbbea29cff0a3a004db176f2805423c6d52e0f8f3aa6c34120e8bd1",
+    "metadata_sha256": "93c65f670a230b7e60e6494892687045fd9154786beaceea8d7f4e91be389bf3",
     "source_key": "magicians-27902",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902",
-    "updated_at": "2026-12-21T18:56:53.572000Z"
+    "updated_at": "2026-12-22T04:50:38.789000Z"
   },
   {
     "metadata_sha256": "877cdce1850c48442db647f2b04e9a4d5286e6e04434b4aca1fb7eda1ab88f1a",
