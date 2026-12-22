@@ -5813,6 +5813,25 @@
     "updated_at": "2026-11-27T13:00:21.205081Z"
   },
   {
+    "content_sha256": "f1b862f35c5b1bfccafd7f63a8820c9f1b19b69badae796e79742319e6804595",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:b5e245d488b151b0b1ad1a99",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:b5e245d488b151b0b1ad1a99",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-22T16:45:08.748439Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#6 Open the migration POC to independent implementations and testing](https://github.com/trustless-ai/Trusty-Wallet/pull/6)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-22T16:45:08.748439Z"
+  },
+  {
     "content_sha256": "b22117775f3edf6794a1a167d039a8b4d53b8dceb16bcf97f023506f1e3d64a1",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:b7a573ea6b2c1fa762303052",
