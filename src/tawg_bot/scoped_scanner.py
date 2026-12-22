@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, Literal
@@ -11,6 +12,7 @@ from urllib.parse import urlsplit
 
 from pydantic import Field, ValidationError, field_validator, model_validator
 
+from tawg_bot.github_source import GitHubSourceError
 from tawg_bot.models import SourceCursors, StrictModel
 from tawg_bot.scan_targets import (
     ScanGitHubClient,
@@ -22,6 +24,24 @@ from tawg_bot.scan_targets import (
 from tawg_bot.unit_of_work import RepositoryUnitOfWork
 
 _MAX_GITHUB_PAGES = 10
+_GITHUB_STATUS = re.compile(r"status (\d{3})$")
+
+
+def _log_source_failure(source_key: str, error: BaseException) -> None:
+    """Say which source failed and why, without quoting provider bodies.
+
+    A bare ``failures.append(...)`` left a live incident (2026-12-22, three
+    consecutive ticks on ``ethereum-ercs-pr:1953``) with nothing but the source
+    name: no exception class, no HTTP status. Only our own status message is
+    known to be content-free, so nothing else is echoed.
+    """
+
+    facts = f"tawg_event=scoped_source_failed source={source_key} exception={type(error).__name__}"
+    if isinstance(error, GitHubSourceError):
+        status = _GITHUB_STATUS.search(str(error))
+        if status is not None:
+            facts += f" status={status.group(1)}"
+    print(facts, flush=True)
 
 
 def _index_with_repository(index: str, link: str) -> str:
@@ -35,11 +55,7 @@ def _index_with_repository(index: str, link: str) -> str:
     lines = index.splitlines()
     start = lines.index(heading) + 1
     end = next(
-        (
-            position
-            for position in range(start, len(lines))
-            if lines[position].startswith("## ")
-        ),
+        (position for position in range(start, len(lines)) if lines[position].startswith("## ")),
         len(lines),
     )
     section = lines[start:end]
@@ -95,8 +111,7 @@ class ScopedScanResult(StrictModel):
     @model_validator(mode="after")
     def observation_keys_are_unique(self) -> ScopedScanResult:
         keys = [
-            (observation.source_kind, observation.source_key)
-            for observation in self.observations
+            (observation.source_kind, observation.source_key) for observation in self.observations
         ]
         if len(keys) != len(set(keys)):
             raise ValueError("scoped observation keys must be unique")
@@ -146,10 +161,11 @@ class ScopedSourceScanner:
                     observation = self._repository_observation(repository, now=now)
                     observations.append(observation)
                     repo_descriptors.append(self._repository_descriptor(repository))
-                    github_cursors[
-                        f"repo:{observation.source_key}:metadata_sha256"
-                    ] = observation.metadata_sha256
-            except Exception:
+                    github_cursors[f"repo:{observation.source_key}:metadata_sha256"] = (
+                        observation.metadata_sha256
+                    )
+            except Exception as error:
+                _log_source_failure("github:trustless-ai", error)
                 failures.append("github:trustless-ai")
 
         for target in registry.ercs:
@@ -163,10 +179,9 @@ class ScopedSourceScanner:
                     now=now,
                 )
                 observations.append(observation)
-                magicians_cursors[
-                    f"topic:{topic_id}:metadata_sha256"
-                ] = observation.metadata_sha256
-            except Exception:
+                magicians_cursors[f"topic:{topic_id}:metadata_sha256"] = observation.metadata_sha256
+            except Exception as error:
+                _log_source_failure(f"magicians:{topic_id}", error)
                 failures.append(f"magicians:{topic_id}")
 
             if target.proposal_pr_url is None:
@@ -182,20 +197,17 @@ class ScopedSourceScanner:
                     now=now,
                 )
                 observations.append(observation)
-                github_cursors[
-                    f"ethereum-ercs-pr:{pull_number}:metadata_sha256"
-                ] = observation.metadata_sha256
-            except Exception:
+                github_cursors[f"ethereum-ercs-pr:{pull_number}:metadata_sha256"] = (
+                    observation.metadata_sha256
+                )
+            except Exception as error:
+                _log_source_failure(f"ethereum-ercs-pr:{pull_number}", error)
                 failures.append(f"ethereum-ercs-pr:{pull_number}")
 
-        ordered = tuple(
-            sorted(observations, key=lambda item: (item.source_kind, item.source_key))
-        )
+        ordered = tuple(sorted(observations, key=lambda item: (item.source_kind, item.source_key)))
         return ScopedScanResult(
             observations=ordered,
-            repositories=tuple(
-                sorted(repo_descriptors, key=lambda item: item.name)
-            ),
+            repositories=tuple(sorted(repo_descriptors, key=lambda item: item.name)),
             github_cursors=github_cursors,
             magicians_cursors=magicians_cursors,
             failed_sources=tuple(sorted(set(failures))),
@@ -209,10 +221,7 @@ class ScopedSourceScanner:
         cursors.magicians.update(result.magicians_cursors)
         uow.stage_json(
             self.OBSERVATIONS_PATH,
-            [
-                item.model_dump(mode="json")
-                for item in self._merged_observations(result)
-            ],
+            [item.model_dump(mode="json") for item in self._merged_observations(result)],
         )
         uow.stage_json(self.CURSORS_PATH, cursors.model_dump(mode="json"))
 
@@ -296,9 +305,7 @@ class ScopedSourceScanner:
         now: datetime,
     ) -> ScopedObservation:
         assert self.github_client is not None
-        pull = await self.github_client.get_json(
-            f"/repos/ethereum/ERCs/pulls/{pull_number}"
-        )
+        pull = await self.github_client.get_json(f"/repos/ethereum/ERCs/pulls/{pull_number}")
         if not isinstance(pull, dict) or pull.get("number") != pull_number:
             raise ScopedScanRejected("proposal PR metadata is invalid")
         streams: dict[str, list[dict[str, Any]]] = {}
@@ -339,9 +346,7 @@ class ScopedSourceScanner:
                 path,
                 {**params, "per_page": 100, "page": page},
             )
-            if not isinstance(payload, list) or not all(
-                isinstance(item, dict) for item in payload
-            ):
+            if not isinstance(payload, list) or not all(isinstance(item, dict) for item in payload):
                 raise ScopedScanRejected("GitHub metadata page is invalid")
             items.extend(payload)
             if len(payload) < 100:
@@ -483,23 +488,22 @@ class ScopedSourceScanner:
         retained: dict[tuple[str, str], ScopedObservation] = {}
         for item in existing:
             keep = (
-                item.source_kind == "github_repository"
-                and "github:trustless-ai" in failures
-            ) or (
-                item.source_kind == "magicians_topic"
-                and f"magicians:{item.source_key.rsplit('-', 1)[-1]}" in failures
-            ) or (
-                item.source_kind == "ethereum_ercs_pr"
-                and f"ethereum-ercs-pr:{item.source_key.rsplit('-', 1)[-1]}"
-                in failures
+                (item.source_kind == "github_repository" and "github:trustless-ai" in failures)
+                or (
+                    item.source_kind == "magicians_topic"
+                    and f"magicians:{item.source_key.rsplit('-', 1)[-1]}" in failures
+                )
+                or (
+                    item.source_kind == "ethereum_ercs_pr"
+                    and f"ethereum-ercs-pr:{item.source_key.rsplit('-', 1)[-1]}" in failures
+                )
             )
             if keep:
                 retained[(item.source_kind, item.source_key)] = item
         for item in result.observations:
             retained[(item.source_kind, item.source_key)] = item
         return tuple(
-            retained[key]
-            for key in sorted(retained, key=lambda value: (value[0], value[1]))
+            retained[key] for key in sorted(retained, key=lambda value: (value[0], value[1]))
         )
 
     @staticmethod
