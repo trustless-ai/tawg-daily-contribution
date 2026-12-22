@@ -8,6 +8,7 @@ from typing import Any
 import pytest
 from pydantic import ValidationError
 
+from tawg_bot.github_source import GitHubSourceError
 from tawg_bot.models import SourceCursors
 from tawg_bot.scoped_scanner import (
     RepositoryDescriptor,
@@ -141,9 +142,7 @@ async def test_scan_uses_all_org_repos_and_only_registered_erc_sources(
 
     result = await scanner.scan(since=NOW - timedelta(minutes=30), now=NOW)
 
-    assert {
-        observation.source_locator for observation in result.observations
-    } == {
+    assert {observation.source_locator for observation in result.observations} == {
         "https://github.com/trustless-ai/active",
         "https://github.com/trustless-ai/archive",
         MAGICIANS,
@@ -152,8 +151,7 @@ async def test_scan_uses_all_org_repos_and_only_registered_erc_sources(
     assert result.failed_sources == ()
     assert topics.paths == ["/t/27902.json"]
     assert not any(
-        "/repos/ethereum/ERCs/pulls/" in path and "1081" not in path
-        for path, _ in github.calls
+        "/repos/ethereum/ERCs/pulls/" in path and "1081" not in path for path, _ in github.calls
     )
 
 
@@ -176,9 +174,7 @@ async def test_scanner_persists_only_metadata_and_cursors(tmp_path: Path) -> Non
         "data/state/scoped-source-observations.json",
         "data/state/source-cursors.json",
     )
-    payload = json.loads(
-        (tmp_path / "data/state/scoped-source-observations.json").read_text()
-    )
+    payload = json.loads((tmp_path / "data/state/scoped-source-observations.json").read_text())
     rendered = json.dumps(payload)
     assert "must not persist" not in rendered
     assert not (tmp_path / "data/github").exists()
@@ -224,9 +220,7 @@ def _repository_index(*links: str) -> str:
         "updated: '2026-08-23'\n"
         "---\n\n"
         "# TAWG Knowledge Index\n\n"
-        "## Repositories\n\n"
-        + "".join(f"{link}\n" for link in links)
-        + "\n## Topics\n\n"
+        "## Repositories\n\n" + "".join(f"{link}\n" for link in links) + "\n## Topics\n\n"
     )
 
 
@@ -394,9 +388,7 @@ async def test_partial_scan_retains_last_verified_metadata_for_failed_source(
     scanner.stage(partial, retry_uow)
     retry_uow.publish()
 
-    persisted = json.loads(
-        (tmp_path / "data/state/scoped-source-observations.json").read_text()
-    )
+    persisted = json.loads((tmp_path / "data/state/scoped-source-observations.json").read_text())
     assert topic_before.model_dump(mode="json") in persisted
 
 
@@ -473,3 +465,35 @@ def test_existing_cursor_state_must_be_a_regular_file(tmp_path: Path) -> None:
 
     with pytest.raises(ScopedScanRejected, match="cursor state"):
         scanner.stage(result, uow)
+
+
+class _FailingProposalClient(GitHubClient):
+    """Fails the proposal PR lookup the way a live 503 did on 2026-12-22."""
+
+    async def get_json(self, path: str, params=None) -> list[Any] | dict[str, Any]:
+        if path == "/repos/ethereum/ERCs/pulls/1081":
+            raise GitHubSourceError("GitHub HTTP request returned status 503")
+        return await super().get_json(path, params)
+
+
+@pytest.mark.asyncio
+async def test_failed_source_logs_exception_class_and_status(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    _scaffold(tmp_path)
+    scanner = ScopedSourceScanner(
+        tmp_path,
+        github_client=_FailingProposalClient(),
+        topic_client=TopicClient(),
+    )
+
+    result = await scanner.scan(since=NOW - timedelta(minutes=30), now=NOW)
+
+    assert result.failed_sources == ("ethereum-ercs-pr:1081",)
+    logged = capsys.readouterr().out
+    assert (
+        "tawg_event=scoped_source_failed source=ethereum-ercs-pr:1081 "
+        "exception=GitHubSourceError status=503" in logged
+    )
+    assert "must never be persisted" not in logged
