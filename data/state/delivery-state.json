@@ -18821,6 +18821,25 @@
     "updated_at": "2026-12-08T14:40:18.039036Z"
   },
   {
+    "content_sha256": "187472bacb85dd43bc347d687c918b53024cfb5e9a968f6c39ed2d9bf38f87ec",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:e3472af9b5d337071aa147dc",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:e3472af9b5d337071aa147dc",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-23T21:40:04.529495Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#115 bin/lean-kernel-crosscheck: nanoda and con-leche check a Lean project, each with its own controls and verdict](https://github.com/trustless-ai/recompute-kit/pull/115)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T21:40:04.529495Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:e3d4f10c98e25b0b97006907",
