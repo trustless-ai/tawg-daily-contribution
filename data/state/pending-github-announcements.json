@@ -11,17 +11,6 @@
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
   },
   {
-    "author_login": "pipavlo82",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:225b56c41268e5fee7502a34",
-    "kind": "pr_opened",
-    "number": 19,
-    "occurred_at": "2026-12-23T21:06:08Z",
-    "repository": "trustless-ai/verifiable-execution-claim-authorization",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "ERC-8378 × VECA V2 — Calculate Agentic settlement from verified observations"
-  },
-  {
     "author_login": "Echo-Merlini",
     "commit_authors": [
       "Echo-Merlini"
