@@ -9,18 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
-    "event_id": "github-announcement:pr_updated:ce2af2ead309547ceaaabf4f",
-    "kind": "pr_updated",
-    "number": 114,
-    "occurred_at": "2026-12-23T11:11:32Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "bin/recompute-drift: do our pins still agree with upstream? UNREACHABLE is never UNCHANGED"
   }
 ]
