@@ -23949,5 +23949,24 @@
       8600
     ],
     "updated_at": "2026-12-22T23:17:48.964308Z"
+  },
+  {
+    "content_sha256": "32a6769bee1ff7715791f1d13c017d930cf846063626f78067e7f0cf666c573f",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8613",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8613",
+    "message_count": 1,
+    "message_thread_id": 7034,
+    "prepared_at": "2026-12-23T03:51:39.625674Z",
+    "reply_text": "Per Merlini's description, the 46,038-gas path is commitment-only but still works from the raw bytes: the contract enforces a byte-length bound and computes `sha256(raw)` on chain, leaving JCS shape rules to a bounded fraud proof. It is the raw-bytes-and-length-check route, not a precomputed-digest admission, and not the 184k path that rebuilds the JSON on chain [tg:tawg:8598] [tg:tawg:8552]. 💡",
+    "reply_to_message_id": 8613,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T03:51:39.625674Z"
   }
 ]
