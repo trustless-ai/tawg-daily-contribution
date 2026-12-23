@@ -12,17 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:c83356ac54fbfd555793c208",
-    "kind": "pr_opened",
-    "number": 9,
-    "occurred_at": "2026-12-23T13:37:45Z",
-    "repository": "trustless-ai/.github",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "profile: list lean-replay-watch and Trusty-Wallet"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [
       "Echo-Merlini"
     ],
