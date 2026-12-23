@@ -4784,6 +4784,25 @@
     "updated_at": "2026-09-08T15:15:18.201630Z"
   },
   {
+    "content_sha256": "189784f4dafd6a6beaa77038d0a3040f43b4e778e2bf5e05239c663039568fbe",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:8155c06d8ef6d814e95defa8",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:8155c06d8ef6d814e95defa8",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-23T00:20:13.227187Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#39 Log which source failed and why in scoped source check](https://github.com/trustless-ai/tawg-daily-contribution/pull/39)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T00:20:13.227187Z"
+  },
+  {
     "content_sha256": "53503538641c0e78e83105d8625cdaa52fccca10dbfd84eee6adbb15e7c23d5f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:829e556b08e4bb6381c66f45",
