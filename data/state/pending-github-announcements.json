@@ -12,19 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
-    "event_id": "github-announcement:pr_updated:1c7643b5209470c0c5e40a6f",
-    "kind": "pr_updated",
-    "number": 113,
-    "occurred_at": "2026-12-23T13:42:46Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "bin/explain-binary-diff: where two builds of one program differ, and whether given paths explain it"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [],
     "event_id": "github-announcement:pr_opened:13c0f8636fd39ea4c7339d9a",
     "kind": "pr_opened",
