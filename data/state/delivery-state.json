@@ -15761,6 +15761,25 @@
     "updated_at": "2026-11-09T00:45:13.479610Z"
   },
   {
+    "content_sha256": "3c89c34e385a2785476237f00d9732f3f84076151fa03fee213186c6d6a0c778",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:94341a7d3481f706a7b6f791",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:94341a7d3481f706a7b6f791",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-23T11:50:04.598980Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#53 zkIE V2: core framework development](https://github.com/trustless-ai/zkIE/pull/53)\nNew commits from [Terra](https://github.com/Terra)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T11:50:04.598980Z"
+  },
+  {
     "content_sha256": "ba31c843c33e417e13b5d37f88569019a9d9e8571bf2301b556d4d4de1029a4d",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:948fd1c716cdbcd5c45c5a67",
