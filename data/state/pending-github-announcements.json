@@ -9,5 +9,40 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:c83356ac54fbfd555793c208",
+    "kind": "pr_opened",
+    "number": 9,
+    "occurred_at": "2026-12-23T13:37:45Z",
+    "repository": "trustless-ai/.github",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "profile: list lean-replay-watch and Trusty-Wallet"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:1c7643b5209470c0c5e40a6f",
+    "kind": "pr_updated",
+    "number": 113,
+    "occurred_at": "2026-12-23T13:42:46Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/explain-binary-diff: where two builds of one program differ, and whether given paths explain it"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:13c0f8636fd39ea4c7339d9a",
+    "kind": "pr_opened",
+    "number": 115,
+    "occurred_at": "2026-12-23T13:43:13Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/lean-kernel-crosscheck: nanoda and con-leche check a Lean project, each with its own controls and verdict"
   }
 ]
