@@ -49177,5 +49177,38 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-23T13:29:14.071224Z",
+    "job_id": "reply:tg:tawg:8727",
+    "message_thread_id": 3788,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:8725",
+      "tg:tawg:8726",
+      "tg:tawg:3789"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Hi Merlini — I don't have anything recorded about commits to ZKie attributed to github.com/Terra, and no GitHub evidence came along with this mention, so I can't confirm who that account is or whether the commits are an error [tg:tawg:8725] [tg:tawg:8726].\n\nFrom the thread so far, the question is still open — the earlier messages in this chain were only about pushing PR notes here, and nothing in them identifies Terra or ties it to anyone's side [tg:tawg:3789].\n\nWhat would let us answer this properly instead of guessing:\n- the exact commit, repository, or PR URL(s) involved, so their current GitHub state can be checked;\n- which ZKie repository and branch you're looking at (the name in the message isn't enough to pin it down).\n\nOne general note, not a finding about this case: a GitHub commit page lists separate author and committer identity fields with linked accounts and emails, so checking one commit link usually settles quickly whether it's a real contributor account or an author-setting mix-up. Paste the link here and we can take it from there. 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 8727,
+    "routed_at": "2026-12-23T13:29:14.071224Z",
+    "router_context_scope": "conversation",
+    "router_context_sha256": "b6e08673940fd12eceb588594083ae42f45231630ad210351cb42459d208ba2f",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "mention",
+    "trigger_record_id": "tg:tawg:8727",
+    "updated_at": "2026-12-23T13:29:14.071224Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
