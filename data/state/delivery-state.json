@@ -24054,5 +24054,24 @@
       8614
     ],
     "updated_at": "2026-12-23T03:51:39.625674Z"
+  },
+  {
+    "content_sha256": "5bb57a7d8ee9f9f37cc7ee2c0a02f7c3748a5e55bb4406d80c8ae1905073ad87",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8727",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8727",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-23T13:29:14.071224Z",
+    "reply_text": "Hi Merlini — I don't have anything recorded about commits to ZKie attributed to github.com/Terra, and no GitHub evidence came along with this mention, so I can't confirm who that account is or whether the commits are an error [tg:tawg:8725] [tg:tawg:8726].\n\nFrom the thread so far, the question is still open — the earlier messages in this chain were only about pushing PR notes here, and nothing in them identifies Terra or ties it to anyone's side [tg:tawg:3789].\n\nWhat would let us answer this properly instead of guessing:\n- the exact commit, repository, or PR URL(s) involved, so their current GitHub state can be checked;\n- which ZKie repository and branch you're looking at (the name in the message isn't enough to pin it down).\n\nOne general note, not a finding about this case: a GitHub commit page lists separate author and committer identity fields with linked accounts and emails, so checking one commit link usually settles quickly whether it's a real contributor account or an author-setting mix-up. Paste the link here and we can take it from there. 💡",
+    "reply_to_message_id": 8727,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T13:29:14.071224Z"
   }
 ]
