@@ -24075,5 +24075,24 @@
       8728
     ],
     "updated_at": "2026-12-23T13:29:14.071224Z"
+  },
+  {
+    "content_sha256": "3413e98b809926f9ae435fae8ba2188718ec6ed43f3f9bf250b632762551bff9",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8729",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8729",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-23T13:30:41.176808Z",
+    "reply_text": "Right — that link comes from the PR update message itself, not from any TAWG lookup on my side: the commit author on PR #53 came through as \"Terra\" and it was rendered pointing at github.com/Terra.\n\nI have no \"Terra\" in the TAWG people or handle records, so I can't tell you whether that's someone on Jimmy's side or a mis-attributed commit (commit authorship on GitHub is matched by the author email tied to that account). The cleanest check is to look at the commits on #53 directly, or have @Jimmyshi confirm whether anyone on his side pushed under that handle — nothing in what I have here pins down the identity.",
+    "reply_to_message_id": 8729,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T13:30:41.176808Z"
   }
 ]
