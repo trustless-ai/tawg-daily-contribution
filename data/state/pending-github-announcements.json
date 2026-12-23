@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:13c0f8636fd39ea4c7339d9a",
-    "kind": "pr_opened",
-    "number": 115,
-    "occurred_at": "2026-12-23T13:43:13Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "bin/lean-kernel-crosscheck: nanoda and con-leche check a Lean project, each with its own controls and verdict"
   }
 ]
