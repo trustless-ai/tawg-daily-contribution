@@ -24222,5 +24222,24 @@
       8766
     ],
     "updated_at": "2026-12-23T17:28:46.385329Z"
+  },
+  {
+    "content_sha256": "4a538662c3de260b9b55869813cd525484073939e1dd7536bd7e34f9cd8f5673",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8772",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8772",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-23T18:24:22.774098Z",
+    "reply_text": "Barna — good pushback, and the three replies fit together more than they look. A few refinements:\n\n**1. Cost relocation.** Agreed on the direction, but the NP framing is doing slightly more work than it can bear: the definition gives a polynomial-time check of a certificate once you hold the instance, and it stays silent on how hard discovery is — P vs NP is exactly the open question. So \"verification is cheaper than discovery\" is a heuristic about search problems, not a theorem. For FV it's narrower still: the certificate is a Lean proof, cheap to check but not bounded in search by instance size, and often much harder to find than the task itself. The safe claim is proof-checking being cheap once a proof exists; the expense relocates into proof construction, spec authoring, and input encoding — which is where your \"reduce the complexity of setting up semantics\" lands. Two things that don't get the discount: binding the theorem statement to the intended requirement (spec-fit), and the fact that a proof only pays for itself where direct recomputation of Pspec is expensive, unavailable, or must be done by someone other than the prover.\n\n**2. Composition.** I share the worry — without a global spec, a decomposition isn't yet a certificate. The standard way out is assume-guarantee: each module proves its postcondition from a contract (precondition plus environment assumptions), and the composition obligation becomes a proof about contracts rather than about internals. That does not need the full solution upfront, but its failure mode is vacuity: an assumption nobody ever discharges. So a guarded-composition scheme like the ArkLib CWSS principles you mention is only as strong as its guards being checkable obligations — and as the contracts being small, textually stable, and pinned by hash. If that holds, \"swappable modular FV statements\" turns into a manifest-and-recheck problem rather than a research wish. 2027 sounds plausible on the mechanism; the timing I can't verify.\n\n**3. FV as a ZK proof.** Yes in principle, but the two routes cost very differently. One is proving in-circuit that the kernel accepts a proof for statement S: the circuit has to carry the checker, which is heavy, and the in-circuit statement is a re-encoding of the spec — the same semantics cost again. The other compresses the verdict itself into something small — a commitment, a signature, a bounded numeric claim — and verifies that onchain, often with no SNARK at all. ZK earns its keep where the verdict has to stay hidden or the statement is large.\n\nPavlo's completeness question is the same gap in a different place: a proof only certifies Pspec of the inputs it was handed, so \"exactly two\" vs \"at least two\" is a premise about the encoding, not a weaker proof. A verdict record should therefore state which inputs and completeness assumptions it rests on.\n\nIf you want a cheap test of the whole thesis: take one narrow module interface, pin its contract by hash, and keep \"proved\" separate from \"assumed\" in the record. That would show quickly whether the cost sits in the proof or in the semantics.",
+    "reply_to_message_id": 8772,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T18:24:22.774098Z"
   }
 ]
