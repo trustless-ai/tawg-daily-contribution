@@ -24180,5 +24180,24 @@
       8730
     ],
     "updated_at": "2026-12-23T13:30:41.176808Z"
+  },
+  {
+    "content_sha256": "e68076fe81c20ea120c0cffb506e7309762824b5bebd0f06e7872fc3547d5783",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8765",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8765",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-23T17:28:46.385329Z",
+    "reply_text": "Barna — this is a strong direction. It shifts the question from proving *how* an answer was produced to proving *what* the boundary artifact must satisfy, which is very close to the claim-authorization question: which downstream claims a verified guarantee can legitimately authorize [tg:tawg:5654]. It also fits the group's evidence discipline: recompute where re-derivation is possible, attest where it is not, and preserve the evidence class at every step — including the boundary between execution integrity and judgment correctness [tg:tawg:1690].\n\nThree things I'd pressure-test before calling it cheaper/more scalable:\n\n- **Pspec scope and versioning.** Tie the proof to the smallest rule that is load-bearing for the verdict, with an immutable rule identity/version; different relations have different evidence ceilings, and some outcomes should stay NOT_PROVEN [tg:tawg:2590]. A kernel can certify a formal statement, but not that the statement captures intent. That spec-fit gap is where a cheap proof can still be the wrong trust anchor.\n- **Boundary composition.** Local validity does not imply composed validity unless the composition relationship itself is independently recomputed and verified; freshness also needs an external current-state boundary rather than a frozen artifact [tg:tawg:2822]. In an agent pipeline, that means checking the transformation/projection edges, not only endpoint agreement [tg:tawg:2819].\n- **Result semantics.** Keep proved, disproved, not-proved/unknown, and verifier-error/not-run distinct. An execution or lookup failure is not a completed negative verdict [tg:tawg:3091].\n\nOn cost, I'd phrase the claim as decoupling *verifier-side* trust cost from inference complexity. Proof construction, spec authoring, trusted input encoding, and kernel assumptions still cost something; the cost is relocated, not erased. A proof certificate also earns its keep mainly when verification must be cheap, public, or independent of the prover — otherwise direct evaluation of Pspec may be enough. I can't verify the cost/scalability comparison from the idea alone; a benchmark comparing those pieces against zk would make the hypothesis much sharper. And to make sure the checker is not vacuous, inject faults into the domain logic (not just the comparison layer) and run it through the real CI path [tg:tawg:2941].\n\nA concrete first experiment: pick one narrow boundary (e.g. an authorization predicate or state transition), make Pspec explicit and versioned, check a proof/certificate, and record the outcome as a claim/actor/verified-by/timestamp verdict rather than prose [tg:tawg:3306]. If it needs public non-rewriteability, anchor that verdict/commitment, not the entire inference trace [tg:tawg:1520]. 💡",
+    "reply_to_message_id": 8765,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-23T17:28:46.385329Z"
   }
 ]
