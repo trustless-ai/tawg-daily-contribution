@@ -49203,7 +49203,7 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "mention",
     "trigger_record_id": "tg:tawg:8727",
     "updated_at": "2026-12-23T13:29:14.071224Z",
