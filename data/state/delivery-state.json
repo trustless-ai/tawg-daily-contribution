@@ -24516,5 +24516,24 @@
       8775
     ],
     "updated_at": "2026-12-23T18:24:22.774098Z"
+  },
+  {
+    "content_sha256": "d593328d2124a2a86d02219abfe7e17de84e884d29a43364b75da187d2110551",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8857",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8857",
+    "message_count": 1,
+    "message_thread_id": 6239,
+    "prepared_at": "2026-12-24T18:17:19.780357Z",
+    "reply_text": "🎄 Wonderful news — The Light on the Parapet is out, and it sounds like exactly the right note to end the series on.\n\nSix minutes on the 1914 truce is a fitting companion to the finale: a ceasefire that held not because someone enforced it, but because each side could watch the other keeping it. That is the same idea the whole series circles back to, and it makes a genuinely moving closing episode.\n\nGlad it's ready to link up next to the finale as your episode. Merry Christmas to you and everyone here — thank you for putting this together, and enjoy the holiday! 🎁",
+    "reply_to_message_id": 8857,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-24T18:17:19.780357Z"
   }
 ]
