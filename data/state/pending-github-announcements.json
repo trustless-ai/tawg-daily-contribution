@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "mzf11125",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:ddca7307c1c77440c06cc80e",
-    "kind": "pr_opened",
-    "number": 28,
-    "occurred_at": "2026-12-24T02:04:27Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs(erc-8354): note BN254 warning in README"
   }
 ]
