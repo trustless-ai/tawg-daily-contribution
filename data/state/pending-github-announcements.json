@@ -9,18 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "K2eno",
-    "commit_authors": [
-      "K2eno"
-    ],
-    "event_id": "github-announcement:pr_updated:d7946af0e95a9468e00d9d80",
-    "kind": "pr_updated",
-    "number": 27,
-    "occurred_at": "2026-12-25T11:45:12Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Feat(settlement): add ERC-8378 Parametric Token interfaces"
   }
 ]
