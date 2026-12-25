@@ -11,17 +11,6 @@
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
   },
   {
-    "author_login": "zexoverz",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:66b22fb9ac3821628b66c644",
-    "kind": "pr_merged",
-    "number": 107,
-    "occurred_at": "2026-12-25T11:20:40Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "conformance: ERC-8301 reply-hash, reply-digest and operation-key vectors"
-  },
-  {
     "author_login": "JimmyShi22",
     "commit_authors": [
       "JimmyShi22"
