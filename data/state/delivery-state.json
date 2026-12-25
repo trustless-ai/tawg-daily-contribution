@@ -7346,6 +7346,25 @@
     "updated_at": "2026-09-22T23:10:17.895505Z"
   },
   {
+    "content_sha256": "2a71b3bc0867dc116b7214f188db602f36dd4004ade2b1e9de8d03d93fe12f7c",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:09ddb02301da80c502349ff1",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:09ddb02301da80c502349ff1",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-25T07:55:12.838434Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#29 sync\\(erc-8004\\): match the merged events](https://github.com/trustless-ai/agent-ercs/pull/29)\nOpened by [mzf11125](https://github.com/mzf11125)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-25T07:55:12.838434Z"
+  },
+  {
     "content_sha256": "a7a799cd9badedc77588f19ec463361d7b1a8a4bb68b1a1be2cd4479d80b6da6",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:0a5c8f339de73e1d42ec7648",
