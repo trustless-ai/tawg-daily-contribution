@@ -1,6 +1,6 @@
 {
   "attempts": 2,
-  "in_flight_at": "2026-12-25T23:06:39Z",
+  "in_flight_at": null,
   "schema_version": "tawg.daily-attempt-limit.v2",
   "window_id": "daily:2026-12-25T23:00:00Z"
 }
