@@ -11,17 +11,6 @@
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
   },
   {
-    "author_login": "mzf11125",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:89f9ff6997f91b22317ab512",
-    "kind": "pr_opened",
-    "number": 32,
-    "occurred_at": "2026-12-25T09:21:41Z",
-    "repository": "trustless-ai/agent-sdk",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "sync(erc-8299): carry commitmentHash through the SDK"
-  },
-  {
     "author_login": "JimmyShi22",
     "commit_authors": [
       "JimmyShi22"
