@@ -5666,6 +5666,25 @@
     "updated_at": "2026-08-29T17:45:12.460696Z"
   },
   {
+    "content_sha256": "a25fa51b49955c3c99ab831b8a5a59a5846b22aa3a6064c222109dc0a56e9f78",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:a94e5af61f08bac6a8020ea0",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:a94e5af61f08bac6a8020ea0",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-27T17:35:09.399796Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#53 zkIE V2: core framework development](https://github.com/trustless-ai/zkIE/pull/53)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-27T17:35:09.399796Z"
+  },
+  {
     "content_sha256": "67c30d0bb70f48c7fe60a45c9aa8257e3a32ec41c4f83ea0a8b6073f139cffb5",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:aa6f3091e4eb441aed94eb61",
