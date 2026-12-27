@@ -91,6 +91,13 @@
     "updated_at": "2026-11-30T16:31:10Z"
   },
   {
+    "metadata_sha256": "76aacf785092a41a0ec03ca1adf85ab3174c0dbece9c265894a94e620359193f",
+    "source_key": "independent-runs",
+    "source_kind": "github_repository",
+    "source_locator": "https://github.com/trustless-ai/independent-runs",
+    "updated_at": "2026-12-27T22:37:57Z"
+  },
+  {
     "metadata_sha256": "2c1ecf3ae5c16ec2c2e0b32d301d9a870babd70a8ca6b0a10f95437ca99a2824",
     "source_key": "lean-replay-watch",
     "source_kind": "github_repository",
