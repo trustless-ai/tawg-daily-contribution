@@ -12132,6 +12132,25 @@
     "updated_at": "2026-10-05T11:30:54.219727Z"
   },
   {
+    "content_sha256": "64b36b806251914c90462ca15cbebcda0195b0b6a2d6eaa04b77e6a19ad3023a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:26bf129be0ecafef3975f983",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:26bf129be0ecafef3975f983",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-27T09:35:09.108309Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#53 zkIE V2: core framework development](https://github.com/trustless-ai/zkIE/pull/53)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-27T09:35:09.108309Z"
+  },
+  {
     "content_sha256": "8e8ccdef42bdd409f00d45806efef1d93aeffa54b6c6244f4ea63b11f9f1478b",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:2714ad6453a7a66e177f3a7c",
