@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:afb8dd23d9c97da68900d3a5",
-    "kind": "pr_opened",
-    "number": 55,
-    "occurred_at": "2026-12-27T17:05:57Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Step 4.2.16: single-block proof optimization research"
   }
 ]
