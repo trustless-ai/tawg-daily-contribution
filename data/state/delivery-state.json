@@ -25377,5 +25377,24 @@
       8858
     ],
     "updated_at": "2026-12-24T18:17:19.780357Z"
+  },
+  {
+    "content_sha256": "942f896b078d2fe0c0936ba16496f97d5598dd6fb4b13e1033d9f70411933be7",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:8935",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:8935",
+    "message_count": 1,
+    "message_thread_id": 7498,
+    "prepared_at": "2026-12-27T10:11:20.685285Z",
+    "reply_text": "Thanks Raul — that's a sharp edge case, and the offline model makes the ambiguity concrete.\n\nYour run shows the core issue plainly: under a persistent 15% fee, `Refunded(100)` and what lands are different quantities. The escrow closed on the event, the recipient saw 85, and the strict alternative — requiring a net credit of 100 — removes the shortfall but turns the fee into a liveness problem, since the refund can never complete while the fee persists. That's the seam the profile deliberately leaves to the escrow and token layer.\n\nI can't confirm what the profile normatively says `Refunded(amount)` carries (debited or received) or who is expected to absorb the fee: the escrow profile text and an ERC-8378 spec snapshot aren't in the evidence I can see here. The only ERC-8378 thread I can see nearby is about inbound permissions as a re-funding lock and allowance discoverability, not refund accounting [tg:tawg:8463]. So take the following as a documentation suggestion, not a reading of the spec.\n\nYes — a short, clearly non-normative example would help, mostly because it forces the two questions into the open: which quantity the event names, and who bears the fee. Two compact cases cover it:\n- Fee taken out of the refund: the escrow transfers 100, emits `Refunded(100)`, closes; the recipient nets 85; the 15 difference is the token's fee, not an escrow shortfall.\n- Net-credit requirement: the escrow insists the recipient's net credit equals the obligation. With a fee-on-transfer token that can't hold from the escrow balance alone — either the escrow funds the fee on top, or the operation stays open until someone does.\n\nTwo guardrails when wording it: keep it explicitly illustrative (no MUST/SHOULD so it can't harden into a requirement), and say plainly that fee-bearer policy is intentionally left to the escrow/token layer, so the example shows one valid choice rather than the only one. 💡",
+    "reply_to_message_id": 8935,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-27T10:11:20.685285Z"
   }
 ]
