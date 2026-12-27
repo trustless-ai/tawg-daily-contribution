@@ -13,17 +13,6 @@
   {
     "author_login": "JimmyShi22",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:a94e5af61f08bac6a8020ea0",
-    "kind": "pr_merged",
-    "number": 53,
-    "occurred_at": "2026-12-27T17:04:20Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "zkIE V2: core framework development"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_opened:afb8dd23d9c97da68900d3a5",
     "kind": "pr_opened",
     "number": 55,
