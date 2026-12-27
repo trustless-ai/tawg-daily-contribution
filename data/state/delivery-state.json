@@ -12048,6 +12048,25 @@
     "updated_at": "2026-09-10T03:45:14.082522Z"
   },
   {
+    "content_sha256": "2771e2855933cf6b6523a69ea295cfb39fb8ff05e81d2e0de9347700c1c54c2e",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:24a4be0a80fabb04f0108cc8",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:24a4be0a80fabb04f0108cc8",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-27T18:05:12.002835Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#55 Step 4.2.16: single-block proof optimization research](https://github.com/trustless-ai/zkIE/pull/55)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-27T18:05:12.002835Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:25465807ad83a5734b50c49e",
