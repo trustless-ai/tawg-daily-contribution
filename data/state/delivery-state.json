@@ -11985,6 +11985,25 @@
     "updated_at": "2026-12-22T16:10:12.404376Z"
   },
   {
+    "content_sha256": "ebdcb94a8fa46ce7a65358c1d0d30067e20d667cc34f8873456076fd4095c720",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:22efac50bb4f7cbda19955df",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:22efac50bb4f7cbda19955df",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-27T19:45:12.507281Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#55 perf: establish T512 baseline and optimize native-row LayerNorm](https://github.com/trustless-ai/zkIE/pull/55)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-27T19:45:12.507281Z"
+  },
+  {
     "content_sha256": "3e83404f0e0d39979d07c3f82e77ec2e7429f373c8232264eb2fa5edaea2aefe",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:231dcf5c26452689c924e025",
