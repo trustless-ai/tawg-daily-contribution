@@ -2455,6 +2455,25 @@
     "updated_at": "2026-08-28T05:28:07.780897Z"
   },
   {
+    "content_sha256": "2a5baf4b342b3138b9187926710e2492e5d0ea11e10f452b49628681b100fab0",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:issue_opened:031a7be4e421c2fc901a9603",
+    "destination": "tawg",
+    "job_id": "github-announcement:issue_opened:031a7be4e421c2fc901a9603",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T12:15:10.705726Z",
+    "reply_text": "🆕 **New issue** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#119 test\\_recompute\\_sp1\\_proof\\_decode.py: two plonk checks flaked to exit 2 on main \\(passed on rerun\\)](https://github.com/trustless-ai/recompute-kit/issues/119)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T12:15:10.705726Z"
+  },
+  {
     "content_sha256": "ae88ab94541f99dc642ddff42342fefa0748333e284b6652854494a079265e2d",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:issue_opened:0a756640862408bc0188c4e4",
