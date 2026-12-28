@@ -126,11 +126,11 @@
     "updated_at": "2026-09-04T10:52:25Z"
   },
   {
-    "metadata_sha256": "06a5b7d231f5a322810adf956dc9ddebe55f0e4126d62fc08074d140b9472063",
+    "metadata_sha256": "3d3f6c6ac6e510c5356db8b8bdf7c7e476d2c7959d1a4f2cdb2bca884cf8f558",
     "source_key": "recompute-kit",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/recompute-kit",
-    "updated_at": "2026-11-30T16:28:45Z"
+    "updated_at": "2026-12-28T03:15:06Z"
   },
   {
     "metadata_sha256": "e5beb057ce393f54ea6894dd782c5c3e91e755e14052e0725d23bb1c77cb750f",
@@ -189,11 +189,11 @@
     "updated_at": "2026-10-30T17:16:50Z"
   },
   {
-    "metadata_sha256": "e4dd3e8801a1ea48c518406967b84ab154e81560fdafad92012ac17c3a0655d2",
+    "metadata_sha256": "b5836d163e2349b0ea649a0b4434ac167a195c3cc0da957152e1fe168c7cc21c",
     "source_key": "zkIE",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/zkIE",
-    "updated_at": "2026-11-30T16:30:53Z"
+    "updated_at": "2026-12-28T03:20:28Z"
   },
   {
     "metadata_sha256": "e694eabc9ee02f2ea22470da2743f73a115c1798e7c13463c9cf8a7a5aaf7e5a",

@@ -19,7 +19,7 @@
     "repo:observation-conditions-note:metadata_sha256": "8f584058b935d11bd58556e6b4845a9adb312621c1aef40ba2b1e963fcdf281e",
     "repo:pq-agent-binding:metadata_sha256": "48c16aa9edb2de30d32d407ce9edb4a609451749830aa695fd235fd054f14f73",
     "repo:primitives:metadata_sha256": "6aa50998372a2fefc861ddd7556102d90acd9788a4c8258f6d592d1eaf263575",
-    "repo:recompute-kit:metadata_sha256": "06a5b7d231f5a322810adf956dc9ddebe55f0e4126d62fc08074d140b9472063",
+    "repo:recompute-kit:metadata_sha256": "3d3f6c6ac6e510c5356db8b8bdf7c7e476d2c7959d1a4f2cdb2bca884cf8f558",
     "repo:recompute-lens:metadata_sha256": "e5beb057ce393f54ea6894dd782c5c3e91e755e14052e0725d23bb1c77cb750f",
     "repo:semantic-abi:metadata_sha256": "ece1e475af6f8511e81c50dd8fcf10cd43f32d479fbafc341d387bd2075d983e",
     "repo:tawg-daily-contribution:metadata_sha256": "c17ecd101832f746b6f6814107bdf3c4677a06bdf4dd8da7a086979af3d4baa8",
@@ -28,7 +28,7 @@
     "repo:verifiable-execution-claim-authorization:metadata_sha256": "b79dc85005631f600eb745a538607c0a76f5ea304b63022e0404fb29fdd84df0",
     "repo:verify-layer:metadata_sha256": "0e893941906b396322aafbe1c6a769a1c18d8809eee8fc443b7d3bbcb7d8a897",
     "repo:wyriwe-signing:metadata_sha256": "2180e8c8f867940812525cb569195caba5ac81e6858b1e14831e6fc2d02507c0",
-    "repo:zkIE:metadata_sha256": "e4dd3e8801a1ea48c518406967b84ab154e81560fdafad92012ac17c3a0655d2"
+    "repo:zkIE:metadata_sha256": "b5836d163e2349b0ea649a0b4434ac167a195c3cc0da957152e1fe168c7cc21c"
   },
   "knowledge_record_id": null,
   "knowledge_updated_at": null,
