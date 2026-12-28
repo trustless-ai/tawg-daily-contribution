@@ -12,17 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:43ded1a33bbd0d4e4e31ef84",
-    "kind": "pr_opened",
-    "number": 4,
-    "occurred_at": "2026-12-28T02:15:52Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: rattle-foundation v0.1.0-preview.4 on x86_64 and aarch64"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [
       "TMerlini"
     ],
