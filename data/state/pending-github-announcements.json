@@ -12,17 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:d675ff2bb2b5e87ac3725058",
-    "kind": "pr_merged",
-    "number": 109,
-    "occurred_at": "2026-12-28T14:52:18Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "conformance: lean-replay-record.v0, a checker for Lean proof-replay records"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [
       "Echo-Merlini",
       "TMerlini",
