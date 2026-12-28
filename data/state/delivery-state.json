@@ -6674,6 +6674,25 @@
     "updated_at": "2026-09-07T22:55:10.000540Z"
   },
   {
+    "content_sha256": "dfe9ff4451f117d4dad5d0a4dd9b121f3e4564eeff2fd5c3e51ac5bf66ecf0ea",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:de1dca8a7905152135a53db0",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:de1dca8a7905152135a53db0",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T08:55:09.029720Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/lean-replay-watch](https://github.com/trustless-ai/lean-replay-watch)\n[#1 README: point to trustless-ai/independent-runs for the hand-run reports](https://github.com/trustless-ai/lean-replay-watch/pull/1)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T08:55:09.029720Z"
+  },
+  {
     "content_sha256": "62def323a0a95732edf8cce83f43b0a2555c962e2843482facce27d32afff864",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:df166df50fb49965610aa522",
