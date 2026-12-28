@@ -10328,6 +10328,25 @@
     "updated_at": "2026-12-06T14:20:16.887462Z"
   },
   {
+    "content_sha256": "c23ad57d4dc31940156c9ca671cae5318d3fd32bcc723dbed0a83c17133e8608",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:c5639df438d650e907ba1dc0",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:c5639df438d650e907ba1dc0",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T11:40:17.156431Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#32 ERC-8281 README: 36 conformance vectors, not 33](https://github.com/trustless-ai/agent-ercs/pull/32)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T11:40:17.156431Z"
+  },
+  {
     "content_sha256": "53b27ef1a93c58e9409e36c4c658ae06b5c4e0ee19083b2d5978b8add0b2bdb9",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:c80ff8f1ec57114056758ba2",
