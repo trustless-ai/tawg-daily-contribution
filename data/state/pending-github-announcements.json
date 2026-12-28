@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "ThoughtProof",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:071920d555ff74b6ce95bd03",
+    "kind": "pr_opened",
+    "number": 34,
+    "occurred_at": "2026-12-28T13:35:44Z",
+    "repository": "trustless-ai/agent-ercs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "docs: illustrate fee-on-transfer refunds in the escrow profile"
   }
 ]
