@@ -9404,6 +9404,25 @@
     "updated_at": "2026-10-12T23:30:19.470623Z"
   },
   {
+    "content_sha256": "10412d5bb8b25d432b388a13e56acda5c4d01d9d41606a2bd0a19bd44fccf3e9",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:8d30130ca62e942cbba6282b",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:8d30130ca62e942cbba6282b",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T11:40:17.156431Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/Trusty-Wallet](https://github.com/trustless-ai/Trusty-Wallet)\n[#8 Add impl-02: PQ migration Pod with an on-chain SLH-DSA verifier](https://github.com/trustless-ai/Trusty-Wallet/pull/8)\nOpened by [mzf11125](https://github.com/mzf11125)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T11:40:17.156431Z"
+  },
+  {
     "content_sha256": "8a42acee5d33bc0928b0a1305af3363688c420985cf4d7c5159c8660a403688a",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:8e2587171a9c747c96544275",
