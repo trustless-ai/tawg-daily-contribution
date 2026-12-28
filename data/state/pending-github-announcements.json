@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:3d0ebeeea9343cb3d022cc19",
-    "kind": "pr_merged",
-    "number": 4,
-    "occurred_at": "2026-12-28T08:19:10Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: rattle-foundation v0.1.0-preview.4 on x86_64 and aarch64"
   }
 ]
