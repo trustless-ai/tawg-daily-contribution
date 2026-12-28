@@ -9,5 +9,41 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:f146e44a9f4feac1ab446a58",
+    "kind": "pr_merged",
+    "number": 113,
+    "occurred_at": "2026-12-28T20:16:05Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/explain-binary-diff: where two builds of one program differ, and whether given paths explain it"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini",
+      "TMerlini"
+    ],
+    "event_id": "github-announcement:pr_updated:7dc65e8166bd5471f69eb691",
+    "kind": "pr_updated",
+    "number": 114,
+    "occurred_at": "2026-12-28T20:16:38Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/recompute-drift: do our pins still agree with upstream? UNREACHABLE is never UNCHANGED"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:3fa5521c0eedc7e344df7fe8",
+    "kind": "pr_opened",
+    "number": 120,
+    "occurred_at": "2026-12-28T20:21:19Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "explain-binary-diff: don't claim the build ID tracks the content"
   }
 ]
