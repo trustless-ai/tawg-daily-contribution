@@ -9,5 +9,38 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:bce0e565fd7874ac610776ec",
+    "kind": "pr_opened",
+    "number": 1,
+    "occurred_at": "2026-12-28T01:28:39Z",
+    "repository": "trustless-ai/lean-replay-watch",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "README: point to trustless-ai/independent-runs for the hand-run reports"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:01b2d0ae0dc0d0974e4908a8",
+    "kind": "pr_opened",
+    "number": 116,
+    "occurred_at": "2026-12-28T01:29:34Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "test_recompute_sp1_proof: print the checker's output on an unexpected exit"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:8ec2917f62ee4a6e63346c1a",
+    "kind": "pr_opened",
+    "number": 117,
+    "occurred_at": "2026-12-28T01:33:01Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/replay-meter: a read-only resource record beside any proof-check job"
   }
 ]
