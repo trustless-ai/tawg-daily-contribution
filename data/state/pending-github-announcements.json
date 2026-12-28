@@ -12,19 +12,6 @@
   },
   {
     "author_login": "mzf11125",
-    "commit_authors": [
-      "mzf11125"
-    ],
-    "event_id": "github-announcement:pr_updated:ed5fc57c91ab0406d7c3610e",
-    "kind": "pr_updated",
-    "number": 31,
-    "occurred_at": "2026-12-28T12:52:41Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "docs: add an ERC-8380 variant to the escrow profile"
-  },
-  {
-    "author_login": "mzf11125",
     "commit_authors": [],
     "event_id": "github-announcement:pr_opened:156973411508bec7d8d70c5f",
     "kind": "pr_opened",
