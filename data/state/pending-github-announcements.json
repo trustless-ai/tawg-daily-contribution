@@ -9,5 +9,42 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:ad7f0e48d4e00c061eda7d56",
+    "kind": "pr_merged",
+    "number": 112,
+    "occurred_at": "2026-12-28T14:52:09Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/lean-kernel-replay: kernel replay of a built Lean project, negative control first, tri-state verdict"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:d675ff2bb2b5e87ac3725058",
+    "kind": "pr_merged",
+    "number": 109,
+    "occurred_at": "2026-12-28T14:52:18Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: lean-replay-record.v0, a checker for Lean proof-replay records"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini",
+      "TMerlini",
+      "mzf11125"
+    ],
+    "event_id": "github-announcement:pr_updated:e6dc376f878dd2d3e5504e0f",
+    "kind": "pr_updated",
+    "number": 114,
+    "occurred_at": "2026-12-28T14:59:36Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/recompute-drift: do our pins still agree with upstream? UNREACHABLE is never UNCHANGED"
   }
 ]
