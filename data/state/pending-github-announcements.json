@@ -9,5 +9,20 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "mzf11125",
+    "commit_authors": [
+      "Echo-Merlini",
+      "TMerlini",
+      "mzf11125"
+    ],
+    "event_id": "github-announcement:pr_updated:3c2bac8f2a542d6a411a2f44",
+    "kind": "pr_updated",
+    "number": 118,
+    "occurred_at": "2026-12-28T09:48:40Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: ERC-8354 action-commitment and verdict-digest vectors"
   }
 ]
