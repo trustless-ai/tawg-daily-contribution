@@ -10307,6 +10307,25 @@
     "updated_at": "2026-09-01T09:30:15.131321Z"
   },
   {
+    "content_sha256": "061f8a7783dd9ed025975434ea07c14e9d327e6d08f20da65dcfe86d73613eb2",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:b92c899c9a96f8f916ac7e00",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:b92c899c9a96f8f916ac7e00",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T16:10:09.871513Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#56 Step 4.2.17: PCS engine and native WHIR batch openings](https://github.com/trustless-ai/zkIE/pull/56)\nOpened by [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T16:10:09.871513Z"
+  },
+  {
     "content_sha256": "d3598b187ec0754a85040a21d31d9b728de0451274bf2badaa7571af4c7f9dc6",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:b99a21c6072f81d56f645123",
