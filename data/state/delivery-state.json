@@ -9971,6 +9971,25 @@
     "updated_at": "2026-10-09T03:40:14.208169Z"
   },
   {
+    "content_sha256": "c7b272b6d4428a9aab348980d2b8f7f2372e5e8c2d3865faf236d3b386f91bcb",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:9aa9de739ca2b02dd3dfb5c5",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:9aa9de739ca2b02dd3dfb5c5",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T22:45:16.101829Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#5 runs: RVR #22 ERC-8404 ordered adapters, predictions frozen before the run](https://github.com/trustless-ai/independent-runs/pull/5)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T22:45:16.101829Z"
+  },
+  {
     "content_sha256": "4eb5406ba9e36880cc38228d5fe9bcb372b58a8ae41c5de813ef6410eb5dda38",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:9bc9b3e8d191a4e911b20f1c",
