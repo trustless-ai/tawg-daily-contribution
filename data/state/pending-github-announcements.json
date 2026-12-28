@@ -9,5 +9,38 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "mzf11125",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:8d30130ca62e942cbba6282b",
+    "kind": "pr_opened",
+    "number": 8,
+    "occurred_at": "2026-12-28T11:30:56Z",
+    "repository": "trustless-ai/Trusty-Wallet",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Add impl-02: PQ migration Pod with an on-chain SLH-DSA verifier"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:c5639df438d650e907ba1dc0",
+    "kind": "pr_opened",
+    "number": 32,
+    "occurred_at": "2026-12-28T11:31:52Z",
+    "repository": "trustless-ai/agent-ercs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "ERC-8281 README: 36 conformance vectors, not 33"
+  },
+  {
+    "author_login": "mzf11125",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:8fe21d6c222f988f6ee32104",
+    "kind": "pr_merged",
+    "number": 118,
+    "occurred_at": "2026-12-28T11:35:49Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "conformance: ERC-8354 action-commitment and verdict-digest vectors"
   }
 ]
