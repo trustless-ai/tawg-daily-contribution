@@ -10937,6 +10937,25 @@
     "updated_at": "2026-10-14T13:45:47.316925Z"
   },
   {
+    "content_sha256": "f21e80f24b49a09afee8b5fb28fa14a7682084c1bfa82edbfdc06e2e51bc52fe",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:f68ee82fad627a666f46e32c",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:f68ee82fad627a666f46e32c",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T03:00:27.026393Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#31 docs: add an ERC-8380 variant to the escrow profile](https://github.com/trustless-ai/agent-ercs/pull/31)\nOpened by [mzf11125](https://github.com/mzf11125)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T03:00:27.026393Z"
+  },
+  {
     "content_sha256": "3c7ea92a7dbcfa9eb8d430402399311e2e5c1f3e379cbac19f22a73a4eaff9ad",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:f76bcc9fa0474911601f22a3",
