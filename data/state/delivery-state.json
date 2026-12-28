@@ -5876,6 +5876,25 @@
     "updated_at": "2026-09-06T14:20:14.415490Z"
   },
   {
+    "content_sha256": "12070efae5ddb887f29217eccc2395765edff1c976451437b9c742cc7521b246",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:ad7f0e48d4e00c061eda7d56",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:ad7f0e48d4e00c061eda7d56",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T15:00:22.888890Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/recompute-kit](https://github.com/trustless-ai/recompute-kit)\n[#112 bin/lean-kernel-replay: kernel replay of a built Lean project, negative control first, tri-state verdict](https://github.com/trustless-ai/recompute-kit/pull/112)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T15:00:22.888890Z"
+  },
+  {
     "content_sha256": "ad68facab69c6044bae77329957fb458da56760eec56e6ad23ec0fa4c4d5cf2e",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:add0a0bc66335201aa9edf0b",
