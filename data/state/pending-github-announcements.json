@@ -11,17 +11,6 @@
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
   },
   {
-    "author_login": "mzf11125",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:8d30130ca62e942cbba6282b",
-    "kind": "pr_opened",
-    "number": 8,
-    "occurred_at": "2026-12-28T11:30:56Z",
-    "repository": "trustless-ai/Trusty-Wallet",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Add impl-02: PQ migration Pod with an on-chain SLH-DSA verifier"
-  },
-  {
     "author_login": "Echo-Merlini",
     "commit_authors": [],
     "event_id": "github-announcement:pr_opened:c5639df438d650e907ba1dc0",
