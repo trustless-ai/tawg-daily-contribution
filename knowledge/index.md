@@ -46,6 +46,7 @@ This vault compiles current, source-cited knowledge for the Daily Contribution a
 - [[repos/agent-ercs|agent-ercs]]
 - [[repos/agent-sdk|agent-sdk]]
 - [[repos/ccip-router|ccip-router]]
+- [[repos/client-egress-note|client-egress-note]]
 - [[repos/collapsed-state-note|collapsed-state-note]]
 - [[repos/composed-attestation-note|composed-attestation-note]]
 - [[repos/cross-reference-console|cross-reference-console]]
