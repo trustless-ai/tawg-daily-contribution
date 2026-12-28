@@ -9,5 +9,29 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:43ded1a33bbd0d4e4e31ef84",
+    "kind": "pr_opened",
+    "number": 4,
+    "occurred_at": "2026-12-28T02:15:52Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: rattle-foundation v0.1.0-preview.4 on x86_64 and aarch64"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "TMerlini"
+    ],
+    "event_id": "github-announcement:pr_updated:e94bf724ac5c10c4b383391b",
+    "kind": "pr_updated",
+    "number": 117,
+    "occurred_at": "2026-12-28T02:22:43Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "bin/replay-meter: a read-only resource record beside any proof-check job"
   }
 ]
