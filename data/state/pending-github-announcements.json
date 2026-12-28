@@ -13,17 +13,6 @@
   {
     "author_login": "Echo-Merlini",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:ad7f0e48d4e00c061eda7d56",
-    "kind": "pr_merged",
-    "number": 112,
-    "occurred_at": "2026-12-28T14:52:09Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "bin/lean-kernel-replay: kernel replay of a built Lean project, negative control first, tri-state verdict"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_merged:d675ff2bb2b5e87ac3725058",
     "kind": "pr_merged",
     "number": 109,
