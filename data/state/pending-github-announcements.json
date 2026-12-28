@@ -13,17 +13,6 @@
   {
     "author_login": "Echo-Merlini",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:01b2d0ae0dc0d0974e4908a8",
-    "kind": "pr_opened",
-    "number": 116,
-    "occurred_at": "2026-12-28T01:29:34Z",
-    "repository": "trustless-ai/recompute-kit",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "test_recompute_sp1_proof: print the checker's output on an unexpected exit"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_opened:8ec2917f62ee4a6e63346c1a",
     "kind": "pr_opened",
     "number": 117,
