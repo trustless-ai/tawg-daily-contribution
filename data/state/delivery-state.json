@@ -3778,6 +3778,25 @@
     "updated_at": "2026-10-06T00:55:25.587703Z"
   },
   {
+    "content_sha256": "cb39952146a1a6da9331fd17f379348bcb6bda28a6efc9700670ab1ee587ce19",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:3d0ebeeea9343cb3d022cc19",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:3d0ebeeea9343cb3d022cc19",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T08:20:13.479614Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#4 runs: rattle-foundation v0.1.0-preview.4 on x86\\_64 and aarch64](https://github.com/trustless-ai/independent-runs/pull/4)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T08:20:13.479614Z"
+  },
+  {
     "content_sha256": "d6e28145645cf8f5e95009a20cd65b774fca488e8498cda80f0242da0fe3afa0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:3d8348dfae37f7ff48254c25",
