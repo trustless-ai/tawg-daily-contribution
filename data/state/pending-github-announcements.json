@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:9aa9de739ca2b02dd3dfb5c5",
-    "kind": "pr_opened",
-    "number": 5,
-    "occurred_at": "2026-12-28T22:14:11Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: RVR #22 ERC-8404 ordered adapters, predictions frozen before the run"
   }
 ]
