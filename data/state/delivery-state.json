@@ -26154,5 +26154,24 @@
       8936
     ],
     "updated_at": "2026-12-27T10:11:20.685285Z"
+  },
+  {
+    "content_sha256": "7d0696cc0481b371404573bb3f4605d9067b3d9307df6b587c00714698c054c6",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9014",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9014",
+    "message_count": 1,
+    "message_thread_id": 7498,
+    "prepared_at": "2026-12-28T13:37:21.739084Z",
+    "reply_text": "Always happy to help, Raul — thanks for keeping this moving. Making the §2.7 example explicitly non-normative is the right call: walking through the 100-debited vs. 85-received refund and the retryability question under a persistent fee should make the boundary much easier for implementers to apply, while leaving who bears the difference to the escrow and token implementations stays consistent with §2.1. I'll take a look at PR #34.",
+    "reply_to_message_id": 9014,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T13:37:21.739084Z"
   }
 ]
