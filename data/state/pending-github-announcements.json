@@ -9,5 +9,27 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:37174bcdd8de5c8611324611",
+    "kind": "pr_merged",
+    "number": 55,
+    "occurred_at": "2026-12-28T11:51:20Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "perf: establish T512 baseline and optimize native-row LayerNorm"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:issue_opened:031a7be4e421c2fc901a9603",
+    "kind": "issue_opened",
+    "number": 119,
+    "occurred_at": "2026-12-28T11:52:01Z",
+    "repository": "trustless-ai/recompute-kit",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "test_recompute_sp1_proof_decode.py: two plonk checks flaked to exit 2 on main (passed on rerun)"
   }
 ]
