@@ -7493,6 +7493,25 @@
     "updated_at": "2026-11-16T14:00:46.294572Z"
   },
   {
+    "content_sha256": "b97574ea437c8f4832201d2515c971b3b5a38ac0f13d9d8c5db62c66aa3154f8",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:071920d555ff74b6ce95bd03",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:071920d555ff74b6ce95bd03",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-28T13:55:09.520622Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/agent-ercs](https://github.com/trustless-ai/agent-ercs)\n[#34 docs: illustrate fee-on-transfer refunds in the escrow profile](https://github.com/trustless-ai/agent-ercs/pull/34)\nOpened by [ThoughtProof](https://github.com/ThoughtProof)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-28T13:55:09.520622Z"
+  },
+  {
     "content_sha256": "86102b10a63b52815d73e46124c209893e0c76edc2809751fe9a7a1831cf971f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:081aac1d7d5315659c2301c1",
