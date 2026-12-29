@@ -13850,6 +13850,25 @@
     "updated_at": "2026-09-23T16:15:37.299010Z"
   },
   {
+    "content_sha256": "01e894193b4cb6e2f5467577f59acae436a7463f8900023deaaf90e931256b6f",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:41589b697d0fb78a2d041b49",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:41589b697d0fb78a2d041b49",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-29T00:25:03.525006Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#56 Step 4.2.17.3: stacking capacity and minimal physical openings](https://github.com/trustless-ai/zkIE/pull/56)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-29T00:25:03.525006Z"
+  },
+  {
     "content_sha256": "0836a276288346376357eb8ac107518539a4b817d5884dc476efa40d6101735f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:4218166dbe22095f0b193bbb",
