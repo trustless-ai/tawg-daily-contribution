@@ -5918,6 +5918,25 @@
     "updated_at": "2026-10-12T18:15:49.986518Z"
   },
   {
+    "content_sha256": "2b34303ffa7782d6d0e8f7981d75b840f26b848885931908ecf49af76705a214",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:aec44cac84a1c883a10975c3",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:aec44cac84a1c883a10975c3",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-29T00:25:03.525006Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/tawg-daily-contribution](https://github.com/trustless-ai/tawg-daily-contribution)\n[#40 fix\\(privacy\\): do not treat step/version labels as IPv4 addresses](https://github.com/trustless-ai/tawg-daily-contribution/pull/40)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-29T00:25:03.525006Z"
+  },
+  {
     "content_sha256": "65c69fc78a04fe4ed59ba94302205980796f867dd29dd76a20feb72a192bc469",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:b0142cfa74fd5b93f62bb8ef",
