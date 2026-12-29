@@ -9,5 +9,27 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:f303e1f2f1a1ec9033b01d88",
+    "kind": "pr_merged",
+    "number": 56,
+    "occurred_at": "2026-12-29T22:05:14Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Step 4.2.17.4: stacking capacity, PoW tradeoffs and native PCS grinding"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:9ce7afe4f2ae6afeeb1115a5",
+    "kind": "pr_opened",
+    "number": 57,
+    "occurred_at": "2026-12-29T22:21:15Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Step 4.2.19 — Architecture Cleanup & Full Model Numeric Research"
   }
 ]
