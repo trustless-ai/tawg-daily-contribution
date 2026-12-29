@@ -12,19 +12,6 @@
   },
   {
     "author_login": "JimmyShi22",
-    "commit_authors": [
-      "JimmyShi22"
-    ],
-    "event_id": "github-announcement:pr_updated:41589b697d0fb78a2d041b49",
-    "kind": "pr_updated",
-    "number": 56,
-    "occurred_at": "2026-12-29T00:06:32Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Step 4.2.17.3: stacking capacity and minimal physical openings"
-  },
-  {
-    "author_login": "JimmyShi22",
     "commit_authors": [],
     "event_id": "github-announcement:pr_merged:aec44cac84a1c883a10975c3",
     "kind": "pr_merged",
