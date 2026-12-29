@@ -35,6 +35,22 @@ cases:
     input: "node 192.168.10.20 failed"
     accepted: true
     output: "node [REDACTED_IP] failed"
+  - name: step number is not an ip
+    input: "PR #56 Step 4.2.17.2: LogUp GKR and global PCS collection"
+    accepted: true
+    output: "PR #56 Step 4.2.17.2: LogUp GKR and global PCS collection"
+  - name: version label is not an ip
+    input: "shipped in v1.10.2.4 today"
+    accepted: true
+    output: "shipped in v1.10.2.4 today"
+  - name: private ip after a step label stays redacted
+    input: "step 10.2.17.2 is the node"
+    accepted: true
+    output: "step [REDACTED_IP] is the node"
+  - name: ip with long octet after a step label stays redacted
+    input: "step 4.2.117.2 is the node"
+    accepted: true
+    output: "step [REDACTED_IP] is the node"
   - name: local path is redacted
     input: "opened /Users/alice/private/export.json"
     accepted: true

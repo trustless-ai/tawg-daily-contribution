@@ -71,6 +71,15 @@ class PrivacyFilter:
         r"(?<!\d)(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}"
         r"(?:25[0-5]|2[0-4]\d|1?\d?\d)(?!\d)"
     )
+    # A dotted release/step number such as "Step 4.2.17.2" is not a network address.
+    # Keep the IPv4 gate fail-closed, but let a quad through when it can only be a
+    # version label: every octet is short, it does not start with a private/loopback
+    # prefix, and it is introduced by an explicit version word.
+    _IPV4_VERSION_PREFIX = re.compile(
+        r"(?i)(?<![A-Za-z0-9])"
+        r"(?:step|substep|stage|phase|round|version|ver|sec|section|slice|level|v)\s*$"
+    )
+    _IPV4_PRIVATE_LEADS = frozenset({"10", "172", "192", "127", "100", "169"})
     _IPV6 = re.compile(r"(?<![\w:])(?:[A-F0-9]{0,4}:){2,7}[A-F0-9]{0,4}(?![\w:])", re.I)
     _LOCAL_PATH = re.compile(
         r"(?:/(?:Users|home|private|var/folders)/[^\s]+|[A-Z]:\\(?:Users|Documents)\\[^\s]+)",
@@ -250,7 +259,20 @@ class PrivacyFilter:
             return "[REDACTED_PHONE]"
 
         sanitized = self._PHONE.sub(replace_phone, sanitized)
-        sanitized = self._IPV4.sub("[REDACTED_IP]", sanitized)
+
+        def replace_ipv4(match: re.Match[str]) -> str:
+            quad = match.group(0)
+            octets = quad.split(".")
+            prefix = sanitized[max(0, match.start() - 32) : match.start()]
+            is_version_label = (
+                len(octets) == 4
+                and not any(len(octet) >= 3 for octet in octets)
+                and octets[0] not in self._IPV4_PRIVATE_LEADS
+                and self._IPV4_VERSION_PREFIX.search(prefix) is not None
+            )
+            return quad if is_version_label else "[REDACTED_IP]"
+
+        sanitized = self._IPV4.sub(replace_ipv4, sanitized)
 
         def replace_ipv6(match: re.Match[str]) -> str:
             try:
