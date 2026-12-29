@@ -11756,6 +11756,25 @@
     "updated_at": "2026-12-24T18:45:11.778098Z"
   },
   {
+    "content_sha256": "37b434bc1eadb8cc5c69fa72bc9528d8c8b2e80acf635ba312d997a783bb0c52",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:0c3f4dded640ba7878a5ad89",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:0c3f4dded640ba7878a5ad89",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-29T06:55:12.288261Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#56 Step 4.2.17.4: stacking capacity, PoW tradeoffs and native PCS grinding](https://github.com/trustless-ai/zkIE/pull/56)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-29T06:55:12.288261Z"
+  },
+  {
     "content_sha256": "21d74db887b81fd4cfcc70c9b3c94543981278f193cdd6414d2c8731c980c77d",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:0ccc79d58624ad358fa720a5",
