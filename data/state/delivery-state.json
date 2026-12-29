@@ -2434,6 +2434,25 @@
     "updated_at": "2026-12-25T23:06:16.961759Z"
   },
   {
+    "content_sha256": "2ad740c1a3d953376de152a53bb7192099a43c19d158433148bbbafa497db273",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-12-29T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-12-29T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-29T23:00:23.263014Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-12-28 23:00 → 2026-12-29 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **ERC-8281 revision passed independent re-checks** — after folding in earlier review feedback, the revised diff cleared the runner and a separately written Python verifier matched it case for case. [tg:tawg:9051]\n\n> **ERC-8183 thread gained live-escrow evidence** — a live-escrow measurement was called out as exactly what a rule had been lacking. [ERC-8183 post](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/539)\n\n> **An independent run froze its predictions before execution** — RVR #22, covering ERC-8404 ordered adapters, put its inputs and predictions on record before the run. [independent-runs PR #5](https://github.com/trustless-ai/independent-runs/pull/5)\n\n## 🤝 **What moved**\n\n### ERC-8281\n\n_Review feedback folded into a revision that stood up to independent checking._\n\n- Damon Zwicker (@damonzwicker) **Revised** the ERC-8281 diff against master ceb9c40, folding both prior reviews into three files covering the conformance text and test cases, so the review thread can converge on one consolidated artifact. [tg:tawg:9047]\n- CryptoGeekPT (@cryptogeekpt) **Re-ran** the revised diff after applying it, confirmed it behaves as described, and reported nothing blocking, giving the group a clean signal that the revision holds. [tg:tawg:9052]\n\n### ERC-8183 escrow composition\n\n_The escrow composition thread leaned further into measured evidence._\n\n- Raul ThoughtProof (@raulj1980) **Raised** a narrow follow-up to §2.5 of the escrow composition profile, prompted by the recent ERC-8183 discussion, so the profile stays aligned with what the thread has been learning. [tg:tawg:9077]\n- Raul ThoughtProof **Ran** a separate local EVM comparison against the reference implementation, adding an independent data point to the same ERC-8183 thread. [ERC-8183 post](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/541)\n\n### independent runs\n\n_A prediction-first run format picked up an outside replay._\n\n- Pavlo (@pavlentyy82) **Replayed** commit 6f88f36 and reviewed the RVR #22 ERC-8404 ordered-adapters run, giving the run a check from outside its author. [PR #5 review](https://github.com/trustless-ai/independent-runs/pull/5#pullrequestreview-6545953649)\n\n### zkIE\n\n_A cleanup-and-research step opened on the implementation track._\n\n- Jimmy Shi **Opened** PR #57 for Step 4.2.19, pairing an architecture cleanup with full model numeric research on an upstream V2 base, which keeps the zkIE track moving forward. [zkIE PR #57](https://github.com/trustless-ai/zkIE/pull/57)\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n\n- Whether the §2.5 escrow composition follow-up settles once the live-escrow measurement and the local EVM comparison are read side by side.\n- Whether prediction-first run records become the default shape for independent runs.\n\n### ✅ **TODOs**\n\n- Give the ERC-8281 revision a final pass so the consolidated diff can move ahead.\n- Add a second replay to the ERC-8404 ordered-adapters run review.\n- Catch returning members up on the ERC-8281 revision and the ERC-8183 measurement thread. [tg:tawg:9073]\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** A revised diff carried feedback back around the loop and came out holding up under a runner and a freshly written verifier.\n>\n> Keep that rhythm rolling this week — hand work around twice and it starts checking itself ✨",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-29T23:00:23.263014Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
