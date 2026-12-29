@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:aec44cac84a1c883a10975c3",
-    "kind": "pr_merged",
-    "number": 40,
-    "occurred_at": "2026-12-29T00:13:13Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "fix(privacy): do not treat step/version labels as IPv4 addresses"
   }
 ]
