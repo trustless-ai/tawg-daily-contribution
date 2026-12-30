@@ -27015,5 +27015,24 @@
       9015
     ],
     "updated_at": "2026-12-28T13:37:21.739084Z"
+  },
+  {
+    "content_sha256": "1ef5d2c8cc2852bbc986f2f71dac555ece3fc5d31a3d10a2faa942fa43ec3084",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9103",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9103",
+    "message_count": 1,
+    "message_thread_id": 9099,
+    "prepared_at": "2026-12-30T09:32:17.262169Z",
+    "reply_text": "Good morning, Alexander! 👋\n\nYou replied to Merlini's message [tg:tawg:9099], but on my side it arrived as an empty message — no text and no attachment details — so I can't tell what it was about. The other nearby messages are only a quick thank-you [tg:tawg:9101] and a playful good-morning line [tg:tawg:9102], which don't give the topic away either.\n\nIf you paste the text or describe what was posted, I'll gladly explain what it's about and point you to the relevant discussion or specs. 💡",
+    "reply_to_message_id": 9103,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T09:32:17.262169Z"
   }
 ]
