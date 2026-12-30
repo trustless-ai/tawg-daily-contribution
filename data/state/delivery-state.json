@@ -27057,5 +27057,24 @@
       9106
     ],
     "updated_at": "2026-12-30T09:34:09.763642Z"
+  },
+  {
+    "content_sha256": "e0f7d72f316fa1777693828f2119d989e7b82445e617a7338029d4109cda2538",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9107",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9107",
+    "message_count": 1,
+    "message_thread_id": 9099,
+    "prepared_at": "2026-12-30T09:35:41.073453Z",
+    "reply_text": "Thanks — that's the name I was missing: the topic is called **WintrVault** [tg:tawg:9107]. That covers the naming part of your question [tg:tawg:9105], but not yet what it's actually about.\n\nRight now I have no description, link, or announcement for WintrVault in what's available to me — the thread's root message carries no text [tg:tawg:9099], and a name on its own doesn't tell me whether it's a repo, a product, or a working group.\n\nIf you share a repo or site link, or even one line on what WintrVault is and who's behind it, I can give you a proper rundown and record a page for it in the knowledge base instead of guessing. ✏️",
+    "reply_to_message_id": 9107,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T09:35:41.073453Z"
   }
 ]
