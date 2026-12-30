@@ -27226,5 +27226,24 @@
       9162
     ],
     "updated_at": "2026-12-30T12:47:26.854246Z"
+  },
+  {
+    "content_sha256": "ee570696ee4c68f5eee6fad0565b18c4d3cdce2b0262fab60c6060102cbdace3",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9179",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9179",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-30T20:50:27.603573Z",
+    "reply_text": "Love that — \"living under these rules without knowing they were rules\" is exactly the spirit of it: they're habits the group already had, now written down so newcomers can borrow them without the month of inference. Points 6 and 8 stay front and center: saying what a reviewer knew beforehand and naming what a check didn't cover are what make a result readable by anyone else. With Pavlo, Jimmy and Chuggie already on board, that's a clear yes — good to pin.",
+    "reply_to_message_id": 9179,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T20:50:27.603573Z"
   }
 ]
