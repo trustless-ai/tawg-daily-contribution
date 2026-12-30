@@ -54362,5 +54362,38 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_correction",
+    "created_at": "2026-12-30T09:35:41.073453Z",
+    "job_id": "reply:tg:tawg:9107",
+    "message_thread_id": 9099,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:9107",
+      "tg:tawg:9105",
+      "tg:tawg:9099"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Thanks — that's the name I was missing: the topic is called **WintrVault** [tg:tawg:9107]. That covers the naming part of your question [tg:tawg:9105], but not yet what it's actually about.\n\nRight now I have no description, link, or announcement for WintrVault in what's available to me — the thread's root message carries no text [tg:tawg:9099], and a name on its own doesn't tell me whether it's a repo, a product, or a working group.\n\nIf you share a repo or site link, or even one line on what WintrVault is and who's behind it, I can give you a proper rundown and record a page for it in the knowledge base instead of guessing. ✏️",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 9107,
+    "routed_at": "2026-12-30T09:35:41.073453Z",
+    "router_context_scope": "conversation",
+    "router_context_sha256": "eb96895771ce55758f6f180ecced81c99bfad4d7f25c2bdb6109b4641c2e5e07",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "reply_to_bot",
+    "trigger_record_id": "tg:tawg:9107",
+    "updated_at": "2026-12-30T09:35:41.073453Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
