@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "JimmyShi22",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:f08d043fb1d6efd62bf4544d",
+    "kind": "pr_merged",
+    "number": 57,
+    "occurred_at": "2026-12-29T23:38:15Z",
+    "repository": "trustless-ai/zkIE",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "Step 4.2.19 — Architecture Cleanup & Full Model Numeric Research"
   }
 ]
