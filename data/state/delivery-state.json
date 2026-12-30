@@ -16832,6 +16832,25 @@
     "updated_at": "2026-11-06T00:00:19.977994Z"
   },
   {
+    "content_sha256": "f2a78e75236ba3b9de9c693f33311f680c00d537c9821fd84c18eaedd8228f72",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:7a971f7b2b5e0fe878770a09",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:7a971f7b2b5e0fe878770a09",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-30T12:36:08.458552Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#58 Step 4.2.20 — Rotated LayerNorm \\& Full GPT-2 Numeric Research](https://github.com/trustless-ai/zkIE/pull/58)\nNew commits from [JimmyShi22](https://github.com/JimmyShi22)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T12:36:08.458552Z"
+  },
+  {
     "content_sha256": "2914a98647f2f7e762f67743de45abf0be7a96abba9af0623365a1827dbae2cc",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:7c0f79cf4457373dd7121933",
