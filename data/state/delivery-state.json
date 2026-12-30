@@ -22492,6 +22492,25 @@
     "updated_at": "2026-12-25T00:20:11.326243Z"
   },
   {
+    "content_sha256": "7e0c963eb125afa402e507a9526511c8f73eb660a20e0d15fba4440e3eaf7a1a",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:fda6420df7c3c7e79cdbabeb",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:fda6420df7c3c7e79cdbabeb",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-30T13:10:17.375470Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#6 runs: abc-lean 6b1a33c1 \\(x86\\_64 + aarch64\\) and sausage-conjecture-lean cac44f89 \\(partial\\); #1542 fixed upstream](https://github.com/trustless-ai/independent-runs/pull/6)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T13:10:17.375470Z"
+  },
+  {
     "content_sha256": "35f2d417ad1669bb1df42ff7a504cf4f1d3a6dbf44a6cf36cd1f75ede7901bc0",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:fe0268305633f5cb344e9471",
