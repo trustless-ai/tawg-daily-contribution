@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:36c08f9854f9eb0e44a3d62c",
+    "kind": "pr_opened",
+    "number": 6,
+    "occurred_at": "2026-12-30T09:12:57Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: abc-lean 6b1a33c1 (x86_64 + aarch64) and sausage-conjecture-lean cac44f89 (partial); #1542 fixed upstream"
   }
 ]
