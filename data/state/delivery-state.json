@@ -27099,5 +27099,24 @@
       9145
     ],
     "updated_at": "2026-12-30T12:32:52.528862Z"
+  },
+  {
+    "content_sha256": "3c36fb095b5cfa4402b110763bb563c4965a9c3c004dcf20e1d936126f614e8f",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9146",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9146",
+    "message_count": 1,
+    "message_thread_id": 7750,
+    "prepared_at": "2026-12-30T12:34:32.535579Z",
+    "reply_text": "🔍 **Verification result**\n\n**Claim verified:**\n> Wintr TLDR\n\nA normal crypto wallet has one key. Leak it, or get tricked into using it once, and everything can be gone in a single transaction. Wintr is a self-custody smart contract vault for tokens and NFTs that takes two keys to send, and just one to stop a pending transfer.\n\nHow it works\n• Key 1 is the wallet you already use. Key 2 is a separate 24-word phrase you write on paper. A thief with only one can't send your funds.\n• Big sends wait. You choose the delay and an everyday limit. Either key can cancel a send while it's waiting.\n• Freeze: either key, or a guardian you choose, can freeze the vault.\n• Ways back: recovery for a lost phrase, a panic exit to your own safe address, and an heir who can take over after long inactivity. Set up the guardian, safe address and heir in advance.\n• No company key. Wintr never sees your phrase and can't move your funds.\n\nBuilt with quantum computers in mind: the second key uses one-time, hash-based signatures, designed to resist quantum attacks. Our proposed standard for these keys is ERC-8553.\n\nFor developers: an SDK \\(npm i wintr-vault\\) and a skill that gives AI agents a vault with spending limits.\n\n\nSite: wintrvault.com | X: @wintrvault\n\n**Verdict:** approve\\_with\\_concerns (confidence 0.90)\n\nThe description communicates a plausible two-key vault model, but it makes security-critical assurances without defining or proving the recovery, upgrade, and asset-coverage paths that can bypass that model. Do not present this as a complete protection guarantee until those paths and their trust assumptions are explicit and independently verifiable.\n\n**Proof artifact:**\n- decision_ref: `sha256:c2eb106870ed9c82b567e3d0eff9cd6df52fc56c373670370f724d8be881e640`\n- artifact sha256: `519f6c507d9d443234cbab944dfa0404935e32452094a4c841cc71a46c222033`\n\n**Verify it yourself (free, no auth):**\nDownload the attached proof file `invinoveritas-proof-c2eb106870ed.json` and run this command to re-check the signed proof against this exact claim:\n\n```bash\ncurl -sS -X POST 'https://api.babyblueviper.com/verify-proof' \\\n  -H 'Content-Type: application/json' \\\n  -d @invinoveritas-proof-c2eb106870ed.json\n```",
+    "reply_to_message_id": 9146,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T12:34:32.535579Z"
   }
 ]
