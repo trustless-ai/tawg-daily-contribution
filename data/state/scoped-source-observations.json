@@ -210,11 +210,11 @@
     "updated_at": "2026-12-27T17:47:52.104000Z"
   },
   {
-    "metadata_sha256": "2ffcb5914f48c7fb426b165b045920624bfb100b5e39a04d172c7f165ea07827",
+    "metadata_sha256": "e16b3b6efb52011a6a9d41446e9bf30d4d820b75f2c0d4d82deab5fcb1b2e105",
     "source_key": "magicians-27902",
     "source_kind": "magicians_topic",
     "source_locator": "https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902",
-    "updated_at": "2026-12-29T20:34:30.211000Z"
+    "updated_at": "2026-12-30T20:34:15.221000Z"
   },
   {
     "metadata_sha256": "877cdce1850c48442db647f2b04e9a4d5286e6e04434b4aca1fb7eda1ab88f1a",
