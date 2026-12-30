@@ -27078,5 +27078,24 @@
       9108
     ],
     "updated_at": "2026-12-30T09:35:41.073453Z"
+  },
+  {
+    "content_sha256": "ebd35dfc4899eac373344da70c6bac12822897d746a0b1d2103d1852705de94b",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9141",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9141",
+    "message_count": 1,
+    "message_thread_id": 7750,
+    "prepared_at": "2026-12-30T12:32:52.528862Z",
+    "reply_text": "Honest answer up front: I can't reproduce that wrap — the WintrVault mechanics summary from the other chat isn't in the retained evidence supplied for this reply. Reconstructing it from memory would mean inventing details and presenting them as agreed mechanics, which I'd rather not do.\n\nWhat I can see from here: your request is threaded to [tg:tawg:7750], and that record is retained without text in local evidence, so the thread root doesn't carry the mechanics either.\n\nTwo easy ways to get you a good wrap:\n- Paste the wrap (or point me at the chat/link, if it's reachable from my sources) and I'll turn it into a clean, structured summary in this thread.\n- Or give me the pieces you remember — what WintrVault holds, how a vault is created and unwound, who can trigger what, and which parts are recomputable versus attested — and I'll write the wrap here from those starting points.\n\nHappy to go the second route right away; it just needs your starting points. 💡",
+    "reply_to_message_id": 9141,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T12:32:52.528862Z"
   }
 ]
