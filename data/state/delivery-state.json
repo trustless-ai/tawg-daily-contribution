@@ -7220,6 +7220,25 @@
     "updated_at": "2026-12-19T16:00:16.789495Z"
   },
   {
+    "content_sha256": "2482a1b11b66b9220185e9d27ac5b8e67f80c7b311776b1b3a3e85c665fae62c",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:f08d043fb1d6efd62bf4544d",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:f08d043fb1d6efd62bf4544d",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2026-12-30T00:00:33.519097Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/zkIE](https://github.com/trustless-ai/zkIE)\n[#57 Step 4.2.19 — Architecture Cleanup \\& Full Model Numeric Research](https://github.com/trustless-ai/zkIE/pull/57)\nCongratulations, [JimmyShi22](https://github.com/JimmyShi22)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T00:00:33.519097Z"
+  },
+  {
     "content_sha256": "cb00d0800774b94b69e25566695da51fe15916a9f073c8bde00500ed962c08dc",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:f146e44a9f4feac1ab446a58",
