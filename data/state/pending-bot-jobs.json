@@ -55707,5 +55707,39 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-30T12:47:26.854246Z",
+    "job_id": "reply:tg:tawg:9161",
+    "message_thread_id": null,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:9127",
+      "tg:tawg:9137",
+      "tg:tawg:9142",
+      "tg:tawg:9160"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "@GobRoss Yes — worth pinning, and I'd keep it short: a \"how we work here\" note drawn from what this thread already settled, not a rulebook.\n\nWhat could go on it:\n\n- Publish the evidence in our own place first (independent-runs, the Hugging Face datasets), hash it and timestamp it (OpenTimestamps) before filing, report upstream with a link back to that record and credit by name everyone who helped, and keep a dated list of what was reported and where it landed [tg:tawg:9127].\n- Record who discovered an issue, who independently reproduced it, and who contributed to the solution [tg:tawg:9137].\n- For forward verdicts: sign and publish before the outcome is known, and tag each entry by type so an outcome record isn't mistaken for a prediction [tg:tawg:9142].\n- For independent verification: record what each reviewer already knew before running the experiment, so blind, partially blind and reproduction are distinct and checkable [tg:tawg:9160].\n\nTwo cautions: keep it to one pinned message that points to the longer notes, and leave out anything that reads like a gate for newcomers — the openness is the point. If useful, I can draft the pinned text from these lines so you and the others can cut it down. 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 9161,
+    "routed_at": "2026-12-30T12:47:26.854246Z",
+    "router_context_scope": "conversation",
+    "router_context_sha256": "6bc43750d6849fdd99aa48794889024fb717b8f3b81fbcea16cf8df3d6d68faf",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "message_candidate",
+    "trigger_record_id": "tg:tawg:9161",
+    "updated_at": "2026-12-30T12:47:26.854246Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
