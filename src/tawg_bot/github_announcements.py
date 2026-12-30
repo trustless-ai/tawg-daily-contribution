@@ -27,6 +27,7 @@ _AnnouncementEventId = Annotated[str, Field(pattern=_ANNOUNCEMENT_EVENT_ID_PATTE
 _LOGIN = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?(?:\[bot\])?$")
 _GIT_SHA = re.compile(r"^[a-f0-9]{40,64}$")
 _MAX_GITHUB_PAGES = 10
+_GITHUB_STATUS = re.compile(r"status (\d{3})(?![0-9])")
 # Bounded fan-out for the per-repository snapshot calls: enough to keep the whole
 # L2 snapshot well inside the 60s source_check budget, small enough to stay polite
 # to the GitHub API on the org's public repositories.
@@ -99,6 +100,24 @@ def _require_utc(value: datetime) -> datetime:
     if value.tzinfo is None or value.utcoffset() != UTC.utcoffset(value):
         raise ValueError("GitHub announcement timestamps must use UTC")
     return value.astimezone(UTC)
+
+
+def _log_scan_failure(phase: str, error: BaseException) -> None:
+    """Say which snapshot phase failed and why, without quoting provider bodies.
+
+    A live tick on 2026-12-30 died on ``code=source_check_failed
+    exception=GitHubAnnouncementRejected detail=<redacted>``: the wrapper message
+    was redacted as unknown text and the original error was dropped with
+    ``from None``, so an operator had no way to tell a rate-limited run from a
+    malformed page. Only the exception class and the HTTP status we format
+    ourselves are known to be content-free, so nothing else is echoed.
+    """
+
+    facts = f"tawg_event=announcement_scan_failed phase={phase} exception={type(error).__name__}"
+    status = _GITHUB_STATUS.search(str(error))
+    if status is not None:
+        facts += f" status={status.group(1)}"
+    print(facts, flush=True)
 
 
 class GitHubAnnouncementKind(StrEnum):
@@ -358,7 +377,8 @@ class GitHubAnnouncementScanner:
             state = bootstrap_announcement_state(snapshot, now=now)
         except GitHubAnnouncementRejected:
             raise
-        except Exception:
+        except Exception as error:
+            _log_scan_failure("bootstrap", error)
             raise GitHubAnnouncementRejected("GitHub announcement bootstrap incomplete") from None
         return GitHubAnnouncementBatch(state=state, pending=())
 
@@ -381,7 +401,8 @@ class GitHubAnnouncementScanner:
             return GitHubAnnouncementBatch(state=reconciled.state, pending=pending)
         except GitHubAnnouncementRejected:
             raise
-        except Exception:
+        except Exception as error:
+            _log_scan_failure("scan", error)
             raise GitHubAnnouncementRejected("GitHub announcement scan incomplete") from None
 
     async def _attribute_commit_authors(

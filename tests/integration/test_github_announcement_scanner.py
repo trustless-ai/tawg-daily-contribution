@@ -14,6 +14,7 @@ from tawg_bot.github_announcements import (
     GitHubAnnouncementRejected,
     GitHubAnnouncementScanner,
 )
+from tawg_bot.github_source import GitHubSourceError
 from tawg_bot.unit_of_work import RepositoryUnitOfWork
 
 NOW = datetime(2026, 8, 29, 15, tzinfo=UTC)
@@ -662,3 +663,52 @@ async def test_snapshot_fetches_repositories_with_bounded_concurrency(
     ]
     assert client.max_in_flight > 1
     assert client.max_in_flight <= _SNAPSHOT_CONCURRENCY
+
+
+@pytest.mark.asyncio
+async def test_snapshot_failure_logs_class_and_status_but_not_the_body(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    client = GitHubClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+
+    async def rate_limited(path: str, params=None):
+        del path, params
+        raise GitHubSourceError("GitHub HTTP request returned status 403")
+
+    client.get_json = rate_limited  # type: ignore[method-assign]
+
+    with pytest.raises(GitHubAnnouncementRejected, match="incomplete"):
+        await scanner.scan(now=NOW + timedelta(minutes=30))
+
+    output = capsys.readouterr().out
+    assert (
+        "tawg_event=announcement_scan_failed phase=scan "
+        "exception=GitHubSourceError status=403" in output
+    )
+    assert "secret-body-should-not-appear" not in output
+
+
+@pytest.mark.asyncio
+async def test_snapshot_failure_without_a_status_leaks_no_body(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    client = GitHubClient()
+    scanner = GitHubAnnouncementScanner(tmp_path, client=client)
+    publish(tmp_path, scanner, await scanner.bootstrap(now=NOW))
+
+    async def broken(path: str, params=None):
+        del path, params
+        raise GitHubSourceError("GitHub HTTP request failed: secret-body-should-not-appear")
+
+    client.get_json = broken  # type: ignore[method-assign]
+
+    with pytest.raises(GitHubAnnouncementRejected, match="incomplete"):
+        await scanner.scan(now=NOW + timedelta(minutes=30))
+
+    output = capsys.readouterr().out
+    assert "exception=GitHubSourceError" in output
+    assert "secret-body-should-not-appear" not in output
