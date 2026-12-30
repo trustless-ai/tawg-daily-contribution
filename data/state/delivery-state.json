@@ -27102,7 +27102,7 @@
   },
   {
     "content_sha256": "3c36fb095b5cfa4402b110763bb563c4965a9c3c004dcf20e1d936126f614e8f",
-    "delivery_format": "rich_markdown_v1",
+    "delivery_format": "mixed_v1",
     "delivery_id": "reply:tg:tawg:9146",
     "destination": "tawg",
     "job_id": "reply:tg:tawg:9146",
@@ -27113,10 +27113,13 @@
     "reply_to_message_id": 9146,
     "safe_error_code": null,
     "schema_version": "tawg.delivery-attempt.v1",
-    "sent_at": null,
-    "status": "sending",
-    "telegram_chat_id": null,
-    "telegram_message_ids": [],
+    "sent_at": "2026-12-30T12:34:32.535579Z",
+    "status": "delivered",
+    "telegram_chat_id": -1004384669042,
+    "telegram_message_ids": [
+      9148,
+      9149
+    ],
     "updated_at": "2026-12-30T12:34:32.535579Z"
   }
 ]
