@@ -9,18 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [
-      "JimmyShi22"
-    ],
-    "event_id": "github-announcement:pr_updated:59f03fa67a566b73bcae9ffc",
-    "kind": "pr_updated",
-    "number": 58,
-    "occurred_at": "2026-12-30T16:46:23Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Step 4.2.20 — Rotated LayerNorm & Full GPT-2 Numeric Research"
   }
 ]
