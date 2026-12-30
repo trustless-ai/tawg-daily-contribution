@@ -15,19 +15,6 @@
     "commit_authors": [
       "Echo-Merlini"
     ],
-    "event_id": "github-announcement:pr_updated:fda6420df7c3c7e79cdbabeb",
-    "kind": "pr_updated",
-    "number": 6,
-    "occurred_at": "2026-12-30T12:53:15Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: abc-lean 6b1a33c1 (x86_64 + aarch64) and sausage-conjecture-lean cac44f89 (partial); #1542 fixed upstream"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
     "event_id": "github-announcement:pr_updated:f340e144483406ffbcd2cc2e",
     "kind": "pr_updated",
     "number": 5,
