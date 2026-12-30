@@ -27036,5 +27036,24 @@
       9104
     ],
     "updated_at": "2026-12-30T09:32:17.262169Z"
+  },
+  {
+    "content_sha256": "c4ef2afc461c4a90e0753fefea3760e244508c9b79db625475126b1212d57091",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9105",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9105",
+    "message_count": 1,
+    "message_thread_id": 9099,
+    "prepared_at": "2026-12-30T09:34:09.763642Z",
+    "reply_text": "Honestly, I can't tell from what I have here. The message this thread replies to carries no text at all, so there is no topic title or description in it [tg:tawg:9099], and the rest of the thread so far is just morning greetings [tg:tawg:9102]. Nothing visible to me explains what the new topic is for.\n\nIf you tell me the topic name, or point me at the announcement that opened it, I can give you a rundown of what it's about. 💡",
+    "reply_to_message_id": 9105,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-30T09:34:09.763642Z"
   }
 ]
