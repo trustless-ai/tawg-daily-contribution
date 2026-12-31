@@ -12,19 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
-    "event_id": "github-announcement:pr_updated:f9f344b668fddc0b85364199",
-    "kind": "pr_updated",
-    "number": 7,
-    "occurred_at": "2026-12-31T10:48:36Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: X Layer mainnet ML-DSA-65 precompile yes/no control"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [],
     "event_id": "github-announcement:pr_opened:e23fa83fa373f8be0bbd358b",
     "kind": "pr_opened",
