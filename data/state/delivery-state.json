@@ -2476,6 +2476,25 @@
     "updated_at": "2026-12-30T23:07:22.823914Z"
   },
   {
+    "content_sha256": "4033ec3c5e830268fc7f064f0e1a4bad3fd507240dd5782b308c9727b1d8b1f5",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "daily:2026-12-31T23:00:00Z",
+    "destination": "tawg",
+    "job_id": "daily:2026-12-31T23:00:00Z",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-31T23:00:31.714688Z",
+    "reply_text": "🗓 **TAWG Daily Catch-up**\n_2026-12-30 23:00 → 2026-12-31 23:00 UTC_\n\n## ⚡ **Highlights**\n\n> **X Layer payments verified independently** — both mainnet payments confirmed, including a locally verified ML-DSA-65 approval. [tg:tawg:9228]\n\n> **ERC-8404 run locked in ahead of time** — the ordered-adapter run was published with predictions frozen before execution. [PR #5](https://github.com/trustless-ai/independent-runs/pull/5)\n\n> **Deterministic evaluation reference shared** — an open-source reference implementation for independent, deterministic ERC-8183 evaluation was shared on the Eth Magicians thread. [Magicians post 551](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/551)\n\n> **Claim list written and under team review** — the list is ready for reading with a freeze set for December 31. [tg:tawg:9192]\n\n## 🤝 **What moved**\n\n### independent-runs\n_Rerun checks kept the shared baseline reproducible._\n- Pavlo (@pavlentyy82) **Reran** the six published controls at commit 1de6018 and confirmed the expected result, keeping the independent baseline reproducible for everyone testing against it. [PR #7 comment](https://github.com/trustless-ai/independent-runs/pull/7#issuecomment-8244144741)\n\n### claims\n_Coordination moved toward a single frozen source for the work._\n- CryptoGeekPT (@cryptogeekpt) **Joined** the claim-list effort and asked for the proposal, agreeing to work from the frozen list once it is pinned to one commit so the work stays anchored to a shared source. [tg:tawg:9190]\n\n### escrow-profile\n_Profile coverage advanced on the implementation side._\n- Zidan **Added** Foundry tests covering the ERC-8380 variant of the escrow profile, giving implementers a concrete way to validate that escrow path. [PR #33](https://github.com/trustless-ai/agent-ercs/pull/33)\n\n### zkIE\n_Numeric research moved forward on the model work._\n- Jimmy Shi **Published** the rotated LayerNorm and GPT-2 numeric research step, extending the numeric verification work that grounds the group's model research. [PR #58](https://github.com/trustless-ai/zkIE/pull/58)\n\n### ecosystem\n_Conversation opened on how current work meets outside signals._\n- Chuggie T (@chuggieotis) **Opened** a group discussion on the NSA announcement, noting how current work lines up with its goals and inviting others to weigh in. [tg:tawg:9223]\n\n## 🚀 **Next up**\n\n### 💡 **Ideas to follow**\n- The ERC-8183 master text still has an open wording question about the delivery fields in the Job struct. [Magicians post 553](https://ethereum-magicians.org/t/erc-8183-agentic-commerce/27902/553)\n- A repeatable habit of publishing predictions before each independent run, so results can be compared against a fixed target.\n\n### ✅ **TODOs**\n- Review the frozen claim list at its pinned commit as soon as the freeze lands.\n- Extend the escrow-profile test coverage beyond the new variant.\n- Check the ERC-8183 reference implementation against the master text once wording settles.\n\n## 🤖 **Trusty's take**\n\n> **Today's spark:** Independent verification kept compounding through the day — rerun controls, a run published with predictions already frozen, and clean mainnet payment checks all landing on the same standard of evidence.\n>\n> One clean check at a time keeps the whole pipeline trustworthy — here's to a new year of curious minds and verified runs 🔍",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-31T23:00:31.714688Z"
+  },
+  {
     "content_sha256": "a466980af20249b60477ac2f3235c5ea85d2023ddef606a63eb3044863a8eea3",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "daily:preview-rich-v1:2026-08-27T23:00:00Z",
