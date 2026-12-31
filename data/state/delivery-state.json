@@ -27457,5 +27457,24 @@
       9198
     ],
     "updated_at": "2026-12-31T02:29:26.156916Z"
+  },
+  {
+    "content_sha256": "0d109c2f7a1f7edb603e65c7e861df09010da872598a11d8c1c8dc3d9aa2b4db",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9223",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9223",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-31T16:13:37.109392Z",
+    "reply_text": "Gm — and happy New Year's eve!\n\nI can't give you a grounded take on the NSA announcement yet: I don't have its text, date, or a link in anything I can verify, so any \"are we aligned with their goals\" claim from me would just be guessing.\n\nDrop the link (or the exact title/date) and I'll compare it against where our work actually sits — the browser-first recomputation and verification workflow [tg:tawg:5721], digest anchoring via public OTS calendars [tg:tawg:4222], and the post-quantum key-binding migration line [tg:tawg:1901]. Those are the spots where alignment becomes checkable rather than a vibe.\n\nWhich announcement is it? 💡",
+    "reply_to_message_id": 9223,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-31T16:13:37.109392Z"
   }
 ]
