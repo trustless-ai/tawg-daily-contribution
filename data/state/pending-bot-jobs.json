@@ -56640,5 +56640,38 @@
     "verification_artifact": null,
     "welcome_target_person_id": null,
     "welcome_target_record_id": null
+  },
+  {
+    "attempts": 1,
+    "classified_route": "knowledge_question",
+    "created_at": "2026-12-31T16:13:37.109392Z",
+    "job_id": "reply:tg:tawg:9223",
+    "message_thread_id": null,
+    "prepared_attachments": [],
+    "prepared_citations": [
+      "tg:tawg:5721",
+      "tg:tawg:4222",
+      "tg:tawg:1901"
+    ],
+    "prepared_language": "en",
+    "prepared_reply_text": "Gm — and happy New Year's eve!\n\nI can't give you a grounded take on the NSA announcement yet: I don't have its text, date, or a link in anything I can verify, so any \"are we aligned with their goals\" claim from me would just be guessing.\n\nDrop the link (or the exact title/date) and I'll compare it against where our work actually sits — the browser-first recomputation and verification workflow [tg:tawg:5721], digest anchoring via public OTS calendars [tg:tawg:4222], and the post-quantum key-binding migration line [tg:tawg:1901]. Those are the spots where alignment becomes checkable rather than a vibe.\n\nWhich announcement is it? 💡",
+    "prerequisite_job_id": null,
+    "refusal": false,
+    "repair_of_job_id": null,
+    "repair_reason_code": null,
+    "reply_to_message_id": 9223,
+    "routed_at": "2026-12-31T16:13:37.109392Z",
+    "router_context_scope": "knowledge",
+    "router_context_sha256": "835f1a78581663b6a7bcda473d00534cfe5f3bde2a3a60d7a2c32396559f3ea9",
+    "router_version": "contextual-ai-v6",
+    "safe_error_code": null,
+    "schema_version": "tawg.pending-bot-job.v1",
+    "status": "ready",
+    "trigger_kind": "greeting_candidate",
+    "trigger_record_id": "tg:tawg:9223",
+    "updated_at": "2026-12-31T16:13:37.109392Z",
+    "verification_artifact": null,
+    "welcome_target_person_id": null,
+    "welcome_target_record_id": null
   }
 ]
