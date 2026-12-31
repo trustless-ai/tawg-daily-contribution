@@ -56666,7 +56666,7 @@
     "router_version": "contextual-ai-v6",
     "safe_error_code": null,
     "schema_version": "tawg.pending-bot-job.v1",
-    "status": "ready",
+    "status": "delivered",
     "trigger_kind": "greeting_candidate",
     "trigger_record_id": "tg:tawg:9223",
     "updated_at": "2026-12-31T16:13:37.109392Z",
