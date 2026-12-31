@@ -9,18 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "mzf11125",
-    "commit_authors": [
-      "mzf11125"
-    ],
-    "event_id": "github-announcement:pr_updated:2f4acfc8e54009d83cf82e01",
-    "kind": "pr_updated",
-    "number": 33,
-    "occurred_at": "2026-12-31T09:41:06Z",
-    "repository": "trustless-ai/agent-ercs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "test: cover the ERC-8380 variant of the escrow profile"
   }
 ]
