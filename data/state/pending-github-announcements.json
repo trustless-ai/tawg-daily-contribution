@@ -13,17 +13,6 @@
   {
     "author_login": "Echo-Merlini",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:e23fa83fa373f8be0bbd358b",
-    "kind": "pr_opened",
-    "number": 2,
-    "occurred_at": "2026-12-31T10:51:38Z",
-    "repository": "trustless-ai/lean-replay-watch",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "floatlib: per-module budget 3000 s (root module FloatLib went over 1500 s)"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_opened:f14ce7f17351323c4e718982",
     "kind": "pr_opened",
     "number": 3,
