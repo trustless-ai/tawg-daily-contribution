@@ -27289,5 +27289,24 @@
       9180
     ],
     "updated_at": "2026-12-30T20:50:27.603573Z"
+  },
+  {
+    "content_sha256": "11435cf947b036926649a31b234c45770c1c49c22253df6387369ff2280afcf3",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "reply:tg:tawg:9197",
+    "destination": "tawg",
+    "job_id": "reply:tg:tawg:9197",
+    "message_count": 1,
+    "message_thread_id": null,
+    "prepared_at": "2026-12-31T02:29:26.156916Z",
+    "reply_text": "Hi Jimmy 👋 Good to see you — hope the year is wrapping up nicely. Happy to help with anything: reviews, receipts, ERC questions, or catching up on the threads. Just say the word.",
+    "reply_to_message_id": 9197,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2026-12-31T02:29:26.156916Z"
   }
 ]
