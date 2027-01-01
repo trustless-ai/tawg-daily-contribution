@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:516c4c37e426e3b14f08ec66",
+    "kind": "pr_opened",
+    "number": 4,
+    "occurred_at": "2027-01-01T22:55:54Z",
+    "repository": "trustless-ai/lean-replay-watch",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "tools: pinned lean4export (for Lean 4.33.1) and the v4.35.0 release kernels"
   }
 ]
