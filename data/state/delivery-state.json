@@ -4763,6 +4763,25 @@
     "updated_at": "2026-10-03T04:35:36.289768Z"
   },
   {
+    "content_sha256": "6d025daa400261a1774936de5626c7a96c285175fee3ad57202ab8804028d8ae",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_merged:6f5091c72d5a2d4b9d1ce3c8",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_merged:6f5091c72d5a2d4b9d1ce3c8",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2027-01-01T19:10:07.958643Z",
+    "reply_text": "🎉 **PR merged** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#9 runs: Navier–Stokes blowup in Lean — published hashes and statements](https://github.com/trustless-ai/independent-runs/pull/9)\nCongratulations, [Echo-Merlini](https://github.com/Echo-Merlini)!",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2027-01-01T19:10:07.958643Z"
+  },
+  {
     "content_sha256": "ccbd726ddc0cae9dbf579b9ccc0e905bd7a6cc15769873eec3ed8dac4271b384",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_merged:70d16fc8d3980802ce7cfd53",
