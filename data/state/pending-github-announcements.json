@@ -12,17 +12,6 @@
   },
   {
     "author_login": "Echo-Merlini",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:1c096d7e209daa5f0d2bb661",
-    "kind": "pr_merged",
-    "number": 10,
-    "occurred_at": "2027-01-01T15:33:02Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "CITATION.cff: how to cite this repository"
-  },
-  {
-    "author_login": "Echo-Merlini",
     "commit_authors": [
       "pipavlo82",
       "Echo-Merlini"
