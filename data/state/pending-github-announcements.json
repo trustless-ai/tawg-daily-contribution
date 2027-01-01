@@ -9,5 +9,42 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:6f5091c72d5a2d4b9d1ce3c8",
+    "kind": "pr_merged",
+    "number": 9,
+    "occurred_at": "2027-01-01T18:40:07Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: Navier–Stokes blowup in Lean — published hashes and statements"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:7791bfc3205cab23b3984282",
+    "kind": "pr_updated",
+    "number": 8,
+    "occurred_at": "2027-01-01T18:42:12Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: gln 9924a353, the reference's published export (x86_64): kernels and a statement check"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:b47645a2504545adb20ea3d6",
+    "kind": "pr_updated",
+    "number": 1,
+    "occurred_at": "2027-01-01T18:45:01Z",
+    "repository": "trustless-ai/lean-statement-match",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "lean_statement_match 0.1: the statement check that ran on gln, with tests and a spec"
   }
 ]
