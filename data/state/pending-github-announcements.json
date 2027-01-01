@@ -13,20 +13,6 @@
   {
     "author_login": "Echo-Merlini",
     "commit_authors": [
-      "pipavlo82",
-      "Echo-Merlini"
-    ],
-    "event_id": "github-announcement:pr_updated:d78e5f7948f50b563d8f1a36",
-    "kind": "pr_updated",
-    "number": 1,
-    "occurred_at": "2027-01-01T15:33:23Z",
-    "repository": "trustless-ai/lean-statement-match",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "lean_statement_match 0.1: the statement check that ran on gln, with tests and a spec"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [
       "Echo-Merlini"
     ],
     "event_id": "github-announcement:pr_updated:0a0dc27ce57017f6a23e0694",
