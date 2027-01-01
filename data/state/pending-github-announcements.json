@@ -9,5 +9,18 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:be13ec0598f9c5d5ca585995",
+    "kind": "pr_updated",
+    "number": 9,
+    "occurred_at": "2027-01-01T13:56:54Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: Navier–Stokes blowup in Lean — published hashes and statements"
   }
 ]
