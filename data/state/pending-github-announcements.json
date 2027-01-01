@@ -12,19 +12,6 @@
   },
   {
     "author_login": "JimmyShi22",
-    "commit_authors": [
-      "JimmyShi22"
-    ],
-    "event_id": "github-announcement:pr_updated:59fc13ccc132e6c29be895be",
-    "kind": "pr_updated",
-    "number": 58,
-    "occurred_at": "2027-01-01T01:05:00Z",
-    "repository": "trustless-ai/zkIE",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Step 4.2.20 — Rotated LayerNorm & Full GPT-2 Numeric Research"
-  },
-  {
-    "author_login": "JimmyShi22",
     "commit_authors": [],
     "event_id": "github-announcement:pr_merged:143f258db0ad7812473e1f1b",
     "kind": "pr_merged",
