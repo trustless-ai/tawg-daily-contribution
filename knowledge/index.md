@@ -56,6 +56,7 @@ This vault compiles current, source-cited knowledge for the Daily Contribution a
 - [[repos/flashprove|flashprove]]
 - [[repos/independent-runs|independent-runs]]
 - [[repos/lean-replay-watch|lean-replay-watch]]
+- [[repos/lean-statement-match|lean-statement-match]]
 - [[repos/observation-conditions-note|observation-conditions-note]]
 - [[repos/pq-agent-binding|pq-agent-binding]]
 - [[repos/primitives|primitives]]
