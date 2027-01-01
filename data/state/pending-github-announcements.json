@@ -9,16 +9,5 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
-  },
-  {
-    "author_login": "JimmyShi22",
-    "commit_authors": [],
-    "event_id": "github-announcement:pr_merged:143f258db0ad7812473e1f1b",
-    "kind": "pr_merged",
-    "number": 42,
-    "occurred_at": "2027-01-01T01:08:53Z",
-    "repository": "trustless-ai/tawg-daily-contribution",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "Report the Daily model attempts that used to fail silently"
   }
 ]
