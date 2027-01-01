@@ -7997,6 +7997,25 @@
     "updated_at": "2026-12-17T22:55:14.473231Z"
   },
   {
+    "content_sha256": "a2f1bba149d2d6f0bf606b0086bc447992ad7de171a3555ddb69dfd72b9a6943",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:0a93a15b2b846f91f5ba1b52",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:0a93a15b2b846f91f5ba1b52",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2027-01-01T20:10:11.786299Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#11 runs: Erdős statements in formal-conjectures, changes after a proof was linked](https://github.com/trustless-ai/independent-runs/pull/11)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2027-01-01T20:10:11.786299Z"
+  },
+  {
     "content_sha256": "95ad59532e3b80aa07f2947b6dbd653290fb524e45844a6c0cb3d431a4551ff8",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:0a9da24c072b812711eac2b0",
