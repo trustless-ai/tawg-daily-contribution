@@ -1374,8 +1374,12 @@ class _LivePipeline:
                 kind=error.kind or "none",
             )
             raise RuntimeFailure("Daily model failed") from None
-        except Exception:
+        except Exception as error:
+            # Anything else used to escape with no log at all, so a window that spent an
+            # attempt on an unexpected fault looked like one that simply never ran. Only the
+            # class name is recorded; the message may carry provider or user text.
             self.prepared_daily = None
+            _safe_log("daily_prepare", "daily_prepare_unexpected", reason=type(error).__name__)
             raise
         if prepared is None:
             return
