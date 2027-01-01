@@ -9047,6 +9047,25 @@
     "updated_at": "2026-12-20T22:10:12.656331Z"
   },
   {
+    "content_sha256": "bae3cb9511695e3c16ecf094be9566b11445c71f1704d65e52cfb11e7a175d76",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_opened:516c4c37e426e3b14f08ec66",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_opened:516c4c37e426e3b14f08ec66",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2027-01-01T23:25:07.667498Z",
+    "reply_text": "🆕 **New PR** in [trustless-ai/lean-replay-watch](https://github.com/trustless-ai/lean-replay-watch)\n[#4 tools: pinned lean4export \\(for Lean 4.33.1\\) and the v4.35.0 release kernels](https://github.com/trustless-ai/lean-replay-watch/pull/4)\nOpened by [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2027-01-01T23:25:07.667498Z"
+  },
+  {
     "content_sha256": "0c2ad7cab128743f6646796b72475c112cb7fc3ae49aee8d6cd4431d6125dd68",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_opened:521a8abb92d7ec628bd52bf4",
