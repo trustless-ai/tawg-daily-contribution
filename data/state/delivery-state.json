@@ -21026,6 +21026,25 @@
     "updated_at": "2026-11-03T16:35:16.166863Z"
   },
   {
+    "content_sha256": "50ec0c8ad50e826e1206abb0ec036c775311fcaf85df6d4ca0fcb626c178dae8",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:d78e5f7948f50b563d8f1a36",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:d78e5f7948f50b563d8f1a36",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2027-01-01T15:50:11.850592Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/lean-statement-match](https://github.com/trustless-ai/lean-statement-match)\n[#1 lean\\_statement\\_match 0.1: the statement check that ran on gln, with tests and a spec](https://github.com/trustless-ai/lean-statement-match/pull/1)\nNew commits from [pipavlo82](https://github.com/pipavlo82) and [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2027-01-01T15:50:11.850592Z"
+  },
+  {
     "content_sha256": "5ca7cabbf665e0aed3c98ff252c90fde3ea6f6147c5de5a396cb9ce8374b1f3e",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:d7946af0e95a9468e00d9d80",
