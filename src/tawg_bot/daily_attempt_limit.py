@@ -165,8 +165,17 @@ class DailyAttemptLimit:
                 max_budget_usd=max_budget_usd,
                 timeout_seconds=timeout_seconds,
             )
-        except BaseException:
+        except BaseException as error:
+            # An attempt that ends here consumed one of the three model attempts but used to
+            # leave no trace at all, so a window that silently spent an attempt looked
+            # identical to one that never started. Name the class only, never the message.
+            print(
+                f"tawg_event=daily_attempt_interrupted attempt={count} "
+                f"exception={type(error).__name__}",
+                flush=True,
+            )
             self._settle(count)
             raise
         self._settle(count)
+        print(f"tawg_event=daily_attempt_completed attempt={count}", flush=True)
         return result

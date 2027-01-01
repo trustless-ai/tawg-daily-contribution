@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from asyncio import CancelledError
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -272,3 +273,61 @@ async def test_failed_attempt_clears_in_flight_so_the_next_tick_counts(tmp_path:
     state = json.loads(path.read_text())
     assert state["attempts"] == 1
     assert state["in_flight_at"] is None
+
+
+class CancellingAi:
+    async def run(self, **kwargs: Any) -> dict[str, Any]:
+        raise CancelledError
+
+
+@pytest.mark.asyncio
+async def test_interrupted_attempt_names_its_class_and_keeps_the_state_consistent(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    # A window on 2026-12-31 spent a second attempt with no phase failure logged anywhere;
+    # this event is what makes such an attempt visible.
+    ai = CancellingAi()
+    guard = DailyAttemptLimit(
+        tmp_path,
+        window_id="daily:2026-08-23T23:00:00Z",
+        checkpoint=Checkpoint(),
+        ai=ai,
+        now=lambda: datetime(2026, 8, 23, 23, 5, tzinfo=UTC),
+    )
+    with pytest.raises(CancelledError):
+        await guard.run(
+            job_type="daily",
+            context_pack="{}",
+            operation_id="test",
+            max_budget_usd="2",
+            timeout_seconds=10,
+        )
+    out = capsys.readouterr().out
+    assert "tawg_event=daily_attempt_interrupted attempt=1 exception=CancelledError" in out
+    assert "daily_attempt_completed" not in out
+    state = json.loads((tmp_path / "data/state/daily-attempt-limit.json").read_text())
+    assert state["attempts"] == 1
+    assert state["in_flight_at"] is None
+
+
+@pytest.mark.asyncio
+async def test_completed_attempt_is_reported(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    guard = DailyAttemptLimit(
+        tmp_path,
+        window_id="daily:2026-08-23T23:00:00Z",
+        checkpoint=Checkpoint(),
+        ai=RecordingAi(),
+        now=lambda: datetime(2026, 8, 23, 23, 5, tzinfo=UTC),
+    )
+    await guard.run(
+        job_type="daily",
+        context_pack="{}",
+        operation_id="test",
+        max_budget_usd="2",
+        timeout_seconds=10,
+    )
+    out = capsys.readouterr().out
+    assert "tawg_event=daily_attempt_completed attempt=1" in out
+    assert "daily_attempt_interrupted" not in out

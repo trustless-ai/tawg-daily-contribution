@@ -1078,6 +1078,38 @@ async def test_scheduled_daily_validation_reason_is_one_collapsed_line(
 
 
 @pytest.mark.asyncio
+async def test_scheduled_daily_unexpected_failure_names_only_the_class(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    # A window on 2026-12-31 spent a second attempt and logged no phase failure at all, so an
+    # unexpected fault here used to be indistinguishable from a window that never ran.
+    scaffold(tmp_path)
+    window = DailyWindow.for_due_run(NOW)
+    async with httpx.AsyncClient() as client:
+        pipeline = _LivePipeline(tmp_path, client=client, checkpoint=Checkpoint(), now=NOW)
+
+        async def prepare_daily(selected: DailyWindow, *, dry_run: bool) -> PreparedDaily:
+            assert selected == window
+            assert not dry_run
+            raise TimeoutError("provider body token=abc")
+
+        monkeypatch.setattr(pipeline, "prepare_daily", prepare_daily)
+        with pytest.raises(TimeoutError):
+            await pipeline.daily_prepare(window.window_id)
+
+    log_lines = [
+        line for line in capsys.readouterr().out.splitlines() if "phase=daily_prepare" in line
+    ]
+    assert log_lines == [
+        "tawg_event=phase_failed phase=daily_prepare code=daily_prepare_unexpected "
+        "reason=TimeoutError"
+    ]
+    assert "token=abc" not in "".join(log_lines)
+
+
+@pytest.mark.asyncio
 async def test_scheduled_daily_citation_failure_logs_reason_and_structural_facts(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
