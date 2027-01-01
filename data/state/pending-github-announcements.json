@@ -9,5 +9,16 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:0a93a15b2b846f91f5ba1b52",
+    "kind": "pr_opened",
+    "number": 11,
+    "occurred_at": "2027-01-01T20:10:07Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: Erdős statements in formal-conjectures, changes after a proof was linked"
   }
 ]
