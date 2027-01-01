@@ -15,19 +15,6 @@
     "commit_authors": [
       "Echo-Merlini"
     ],
-    "event_id": "github-announcement:pr_updated:0a0dc27ce57017f6a23e0694",
-    "kind": "pr_updated",
-    "number": 9,
-    "occurred_at": "2027-01-01T15:33:45Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: Navier–Stokes blowup in Lean — published hashes and statements"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [
-      "Echo-Merlini"
-    ],
     "event_id": "github-announcement:pr_updated:c65f2d967b8ffd0654d3405c",
     "kind": "pr_updated",
     "number": 8,
