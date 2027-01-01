@@ -9,5 +9,56 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:1c096d7e209daa5f0d2bb661",
+    "kind": "pr_merged",
+    "number": 10,
+    "occurred_at": "2027-01-01T15:33:02Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "CITATION.cff: how to cite this repository"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "pipavlo82",
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:d78e5f7948f50b563d8f1a36",
+    "kind": "pr_updated",
+    "number": 1,
+    "occurred_at": "2027-01-01T15:33:23Z",
+    "repository": "trustless-ai/lean-statement-match",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "lean_statement_match 0.1: the statement check that ran on gln, with tests and a spec"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:0a0dc27ce57017f6a23e0694",
+    "kind": "pr_updated",
+    "number": 9,
+    "occurred_at": "2027-01-01T15:33:45Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: Navier–Stokes blowup in Lean — published hashes and statements"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [
+      "Echo-Merlini"
+    ],
+    "event_id": "github-announcement:pr_updated:c65f2d967b8ffd0654d3405c",
+    "kind": "pr_updated",
+    "number": 8,
+    "occurred_at": "2027-01-01T15:34:52Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: gln 9924a353, the reference's published export (x86_64): kernels and a statement check"
   }
 ]
