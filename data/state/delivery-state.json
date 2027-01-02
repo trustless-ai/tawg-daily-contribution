@@ -22139,6 +22139,25 @@
     "updated_at": "2026-10-29T15:10:27.866443Z"
   },
   {
+    "content_sha256": "9005b9b43fd2ff2af2c4fce3ee1876ccc782b96aaa5f99b25433f7d59431c770",
+    "delivery_format": "rich_markdown_v1",
+    "delivery_id": "github-announcement:pr_updated:e87417762190199d6b9c591f",
+    "destination": "tawg",
+    "job_id": "github-announcement:pr_updated:e87417762190199d6b9c591f",
+    "message_count": 1,
+    "message_thread_id": 3788,
+    "prepared_at": "2027-01-02T14:45:10.544793Z",
+    "reply_text": "🔄 **PR updated** in [trustless-ai/independent-runs](https://github.com/trustless-ai/independent-runs)\n[#12 runs: Navier–Stokes certificate repository rebuilt from source and checked again](https://github.com/trustless-ai/independent-runs/pull/12)\nNew commits from [Echo-Merlini](https://github.com/Echo-Merlini)",
+    "reply_to_message_id": null,
+    "safe_error_code": null,
+    "schema_version": "tawg.delivery-attempt.v1",
+    "sent_at": null,
+    "status": "prepared",
+    "telegram_chat_id": null,
+    "telegram_message_ids": [],
+    "updated_at": "2027-01-02T14:45:10.544793Z"
+  },
+  {
     "content_sha256": "88258db6f612179d9f5a44b1d19d1d5ce05ae6b9de5ff774968aa835f7db829f",
     "delivery_format": "rich_markdown_v1",
     "delivery_id": "github-announcement:pr_updated:e925e352516fed47d8c7c062",
