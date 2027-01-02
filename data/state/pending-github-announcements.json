@@ -9,5 +9,49 @@
     "repository": "trustless-ai/agent-ercs",
     "schema_version": "tawg.github-announcement.v1",
     "title": "docs: add escrow pre-execution composition profile (v0.4.4)"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:9a9fba6c378d31acf07df8a3",
+    "kind": "pr_opened",
+    "number": 12,
+    "occurred_at": "2027-01-02T09:22:09Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: Navier–Stokes certificate repository rebuilt from source and checked again"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:c6bcbc852f6dcee3085c4b32",
+    "kind": "pr_merged",
+    "number": 1,
+    "occurred_at": "2027-01-02T09:26:53Z",
+    "repository": "trustless-ai/lean-statement-match",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "lean_statement_match 0.1: the statement check that ran on gln, with tests and a spec"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_merged:bf8dc4d28b08af9fc78fbb72",
+    "kind": "pr_merged",
+    "number": 8,
+    "occurred_at": "2027-01-02T09:27:02Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "runs: gln 9924a353, the reference's published export (x86_64): kernels and a statement check"
+  },
+  {
+    "author_login": "Echo-Merlini",
+    "commit_authors": [],
+    "event_id": "github-announcement:pr_opened:dd44a48fc8cec3c27cedd89c",
+    "kind": "pr_opened",
+    "number": 13,
+    "occurred_at": "2027-01-02T09:49:21Z",
+    "repository": "trustless-ai/independent-runs",
+    "schema_version": "tawg.github-announcement.v1",
+    "title": "reports: four upstream reports from 30 Dec–1 Jan, with their manifests"
   }
 ]

@@ -112,11 +112,11 @@
     "updated_at": "2026-12-22T13:40:04Z"
   },
   {
-    "metadata_sha256": "0bf67ae4ed81123a6dbc2c56564b72d091c6207dc7a7e7be19de807e0649d3f0",
+    "metadata_sha256": "a1895feb87eafa3b3fd8ef1416b5078aca60bf53ccce521f5054351d398264e9",
     "source_key": "lean-statement-match",
     "source_kind": "github_repository",
     "source_locator": "https://github.com/trustless-ai/lean-statement-match",
-    "updated_at": "2027-01-01T04:26:44Z"
+    "updated_at": "2027-01-02T09:26:57Z"
   },
   {
     "metadata_sha256": "8f584058b935d11bd58556e6b4845a9adb312621c1aef40ba2b1e963fcdf281e",
