@@ -13,17 +13,6 @@
   {
     "author_login": "Echo-Merlini",
     "commit_authors": [],
-    "event_id": "github-announcement:pr_opened:9a9fba6c378d31acf07df8a3",
-    "kind": "pr_opened",
-    "number": 12,
-    "occurred_at": "2027-01-02T09:22:09Z",
-    "repository": "trustless-ai/independent-runs",
-    "schema_version": "tawg.github-announcement.v1",
-    "title": "runs: Navier–Stokes certificate repository rebuilt from source and checked again"
-  },
-  {
-    "author_login": "Echo-Merlini",
-    "commit_authors": [],
     "event_id": "github-announcement:pr_merged:c6bcbc852f6dcee3085c4b32",
     "kind": "pr_merged",
     "number": 1,
